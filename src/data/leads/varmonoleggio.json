@@ -14,10 +14,11 @@
     "vatNumber": "01638800233",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Varmo%20Piattaforme%20Sollevatori%20Furgoni",
     "originalLandingUrl": "http://www.varmonoleggio.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<086a270a-a757-c730-9354-de060ee9df01@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<638c13cc-1d85-7afe-7c17-e358702f209a@techpyre.eu>",
     "threadMessageIds": [
-      "<086a270a-a757-c730-9354-de060ee9df01@techpyre.eu>"
+      "<086a270a-a757-c730-9354-de060ee9df01@techpyre.eu>",
+      "<638c13cc-1d85-7afe-7c17-e358702f209a@techpyre.eu>"
     ]
   },
   "audit": {

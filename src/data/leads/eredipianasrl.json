@@ -14,10 +14,11 @@
     "vatNumber": "00426670162",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Eredi%20Piana%20%7C%20Verniciatura%20Industriale",
     "originalLandingUrl": "https://www.eredipianasrl.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1a1b6f94-bf1e-4b80-a30c-6a29e04f3f54@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e0db2b04-ea03-00cd-741c-66bf9d318f40@techpyre.eu>",
     "threadMessageIds": [
-      "<1a1b6f94-bf1e-4b80-a30c-6a29e04f3f54@techpyre.eu>"
+      "<1a1b6f94-bf1e-4b80-a30c-6a29e04f3f54@techpyre.eu>",
+      "<e0db2b04-ea03-00cd-741c-66bf9d318f40@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03409280231",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=IEM",
     "originalLandingUrl": "https://www.iemimpiantielettrici.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<36a9b5e7-35b0-c630-5c46-98ad9bd79889@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<cfecb740-cecf-59ec-c7e0-8a91f992cf19@techpyre.eu>",
     "threadMessageIds": [
-      "<36a9b5e7-35b0-c630-5c46-98ad9bd79889@techpyre.eu>"
+      "<36a9b5e7-35b0-c630-5c46-98ad9bd79889@techpyre.eu>",
+      "<cfecb740-cecf-59ec-c7e0-8a91f992cf19@techpyre.eu>"
     ]
   },
   "audit": {

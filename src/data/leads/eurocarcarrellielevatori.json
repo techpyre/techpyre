@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Euro%20Car%20Carrelli%20Elevatori",
     "originalLandingUrl": "https://eurocarcarrellielevatori.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<10d1b057-d672-d189-365c-20dc18ce6096@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<88046c01-eaa1-a8de-5466-b5b7b77d7490@techpyre.eu>",
     "threadMessageIds": [
-      "<10d1b057-d672-d189-365c-20dc18ce6096@techpyre.eu>"
+      "<10d1b057-d672-d189-365c-20dc18ce6096@techpyre.eu>",
+      "<88046c01-eaa1-a8de-5466-b5b7b77d7490@techpyre.eu>"
     ]
   },
   "audit": {

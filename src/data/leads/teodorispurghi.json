@@ -14,10 +14,11 @@
     "vatNumber": "11017870152",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Teodori%20Spurghi",
     "originalLandingUrl": "https://www.teodorispurghi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1aa5242d-af87-4bf7-4c36-4c82d23e536d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<fea2101d-51fd-446b-64c0-b95c972159d6@techpyre.eu>",
     "threadMessageIds": [
-      "<1aa5242d-af87-4bf7-4c36-4c82d23e536d@techpyre.eu>"
+      "<1aa5242d-af87-4bf7-4c36-4c82d23e536d@techpyre.eu>",
+      "<fea2101d-51fd-446b-64c0-b95c972159d6@techpyre.eu>"
     ]
   },
   "audit": {

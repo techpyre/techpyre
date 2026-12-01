@@ -14,10 +14,11 @@
     "vatNumber": "04733501219",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ingegneria%20e%20Costruzioni",
     "originalLandingUrl": "https://www.ingegneriaecostruzioni.eu",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2618b786-5396-09e7-2b11-fbc41d0ff259@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c936951c-1aa2-a687-274e-2364c19d413e@techpyre.eu>",
     "threadMessageIds": [
-      "<2618b786-5396-09e7-2b11-fbc41d0ff259@techpyre.eu>"
+      "<2618b786-5396-09e7-2b11-fbc41d0ff259@techpyre.eu>",
+      "<c936951c-1aa2-a687-274e-2364c19d413e@techpyre.eu>"
     ]
   },
   "audit": {

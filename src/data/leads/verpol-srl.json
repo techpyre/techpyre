@@ -14,10 +14,11 @@
     "vatNumber": "01371940162",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Verpol%20S.r.l.",
     "originalLandingUrl": "http://www.verpol-srl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<c59fce46-b825-893b-9719-ff8d9fd502f3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2696685f-9c25-e8cf-a4df-3959cff7a11a@techpyre.eu>",
     "threadMessageIds": [
-      "<c59fce46-b825-893b-9719-ff8d9fd502f3@techpyre.eu>"
+      "<c59fce46-b825-893b-9719-ff8d9fd502f3@techpyre.eu>",
+      "<2696685f-9c25-e8cf-a4df-3959cff7a11a@techpyre.eu>"
     ]
   },
   "audit": {

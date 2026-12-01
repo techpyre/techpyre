@@ -14,10 +14,11 @@
     "vatNumber": "00636560435",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Plasgomma",
     "originalLandingUrl": "https://plasgomma.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0dfced48-f0cd-fe64-3e6f-07c7c9485242@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<be6435b0-f3ac-b87f-d2aa-43ddc6ef998a@techpyre.eu>",
     "threadMessageIds": [
-      "<0dfced48-f0cd-fe64-3e6f-07c7c9485242@techpyre.eu>"
+      "<0dfced48-f0cd-fe64-3e6f-07c7c9485242@techpyre.eu>",
+      "<be6435b0-f3ac-b87f-d2aa-43ddc6ef998a@techpyre.eu>"
     ]
   },
   "audit": {

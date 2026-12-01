@@ -14,10 +14,11 @@
     "vatNumber": "02223460235",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=System%20Impianti",
     "originalLandingUrl": "https://www.systemimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<56f6a030-34ce-123e-ae49-ceaf5872ba71@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3a479466-cb6f-aaed-f430-dfaa7141de7e@techpyre.eu>",
     "threadMessageIds": [
-      "<56f6a030-34ce-123e-ae49-ceaf5872ba71@techpyre.eu>"
+      "<56f6a030-34ce-123e-ae49-ceaf5872ba71@techpyre.eu>",
+      "<3a479466-cb6f-aaed-f430-dfaa7141de7e@techpyre.eu>"
     ]
   },
   "audit": {

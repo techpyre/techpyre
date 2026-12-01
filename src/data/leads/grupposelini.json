@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Gruppo%20Selini%20S.p.A.",
     "originalLandingUrl": "https://www.grupposelini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<649a476c-2c35-041c-5ffc-33d539ad52dd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2d6ef978-61c3-8bd4-75ce-5eaaaeaff54f@techpyre.eu>",
     "threadMessageIds": [
-      "<649a476c-2c35-041c-5ffc-33d539ad52dd@techpyre.eu>"
+      "<649a476c-2c35-041c-5ffc-33d539ad52dd@techpyre.eu>",
+      "<2d6ef978-61c3-8bd4-75ce-5eaaaeaff54f@techpyre.eu>"
     ]
   },
   "audit": {

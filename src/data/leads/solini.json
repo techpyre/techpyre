@@ -14,10 +14,11 @@
     "vatNumber": "00873830186",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Solini%20Spedizioni",
     "originalLandingUrl": "http://www.solini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ccdb6281-8ed5-04e3-ef48-ed80b0107bb7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<6c7e603b-e6da-15f7-e95e-86cac1ca6b95@techpyre.eu>",
     "threadMessageIds": [
-      "<ccdb6281-8ed5-04e3-ef48-ed80b0107bb7@techpyre.eu>"
+      "<ccdb6281-8ed5-04e3-ef48-ed80b0107bb7@techpyre.eu>",
+      "<6c7e603b-e6da-15f7-e95e-86cac1ca6b95@techpyre.eu>"
     ]
   },
   "audit": {

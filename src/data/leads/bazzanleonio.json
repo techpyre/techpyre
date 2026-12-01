@@ -14,10 +14,11 @@
     "vatNumber": "03913310284",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BAZZAN%20LEONIO%20SNC",
     "originalLandingUrl": "https://www.bazzanleonio.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6d4e8f4c-c485-a85c-07fb-479c23e2e67f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3c2f0626-92ab-550f-b9c2-681286603d32@techpyre.eu>",
     "threadMessageIds": [
-      "<6d4e8f4c-c485-a85c-07fb-479c23e2e67f@techpyre.eu>"
+      "<6d4e8f4c-c485-a85c-07fb-479c23e2e67f@techpyre.eu>",
+      "<3c2f0626-92ab-550f-b9c2-681286603d32@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SEI%20Sistemi%20di%20Sicurezza%20S.r.l.",
     "originalLandingUrl": "https://www.sei-sicurezza.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<68d976db-ec43-20d3-00be-8a627831596e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a2cdae37-9869-8696-bf36-ff0fc34948d3@techpyre.eu>",
     "threadMessageIds": [
-      "<68d976db-ec43-20d3-00be-8a627831596e@techpyre.eu>"
+      "<68d976db-ec43-20d3-00be-8a627831596e@techpyre.eu>",
+      "<a2cdae37-9869-8696-bf36-ff0fc34948d3@techpyre.eu>"
     ]
   },
   "audit": {

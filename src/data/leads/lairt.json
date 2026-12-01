@@ -14,10 +14,11 @@
     "vatNumber": "02702641206",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Lairt",
     "originalLandingUrl": "https://lairt.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<e121ef2e-edc6-db91-ef3c-d436f04f384f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<36cd3138-1fc9-9606-c0d2-3d3d085c8781@techpyre.eu>",
     "threadMessageIds": [
-      "<e121ef2e-edc6-db91-ef3c-d436f04f384f@techpyre.eu>"
+      "<e121ef2e-edc6-db91-ef3c-d436f04f384f@techpyre.eu>",
+      "<36cd3138-1fc9-9606-c0d2-3d3d085c8781@techpyre.eu>"
     ]
   },
   "audit": {

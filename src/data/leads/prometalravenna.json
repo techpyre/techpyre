@@ -14,10 +14,11 @@
     "vatNumber": "00596690396",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Prometal",
     "originalLandingUrl": "http://www.prometalravenna.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<fa6364ce-aa00-75b9-590f-82ee366a3309@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c7edec33-69ab-b6f2-9744-63936ba4c2a9@techpyre.eu>",
     "threadMessageIds": [
-      "<fa6364ce-aa00-75b9-590f-82ee366a3309@techpyre.eu>"
+      "<fa6364ce-aa00-75b9-590f-82ee366a3309@techpyre.eu>",
+      "<c7edec33-69ab-b6f2-9744-63936ba4c2a9@techpyre.eu>"
     ]
   },
   "audit": {

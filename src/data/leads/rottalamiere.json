@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Rotta%20Lamiere%20s.r.l.",
     "originalLandingUrl": "https://rottalamiere.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<98f8cff3-c905-1623-6665-235337af113e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<4ee45b7e-a456-58ea-2080-6b3789d1664a@techpyre.eu>",
     "threadMessageIds": [
-      "<98f8cff3-c905-1623-6665-235337af113e@techpyre.eu>"
+      "<98f8cff3-c905-1623-6665-235337af113e@techpyre.eu>",
+      "<4ee45b7e-a456-58ea-2080-6b3789d1664a@techpyre.eu>"
     ]
   },
   "audit": {

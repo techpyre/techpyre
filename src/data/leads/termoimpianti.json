@@ -14,10 +14,11 @@
     "vatNumber": "00969340165",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Termo%20impianti",
     "originalLandingUrl": "http://www.termoimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3a762a86-d079-a4ec-7dbb-5d426092a5b9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2cf32fe6-34bc-306f-36a9-a20aff1b1b13@techpyre.eu>",
     "threadMessageIds": [
-      "<3a762a86-d079-a4ec-7dbb-5d426092a5b9@techpyre.eu>"
+      "<3a762a86-d079-a4ec-7dbb-5d426092a5b9@techpyre.eu>",
+      "<2cf32fe6-34bc-306f-36a9-a20aff1b1b13@techpyre.eu>"
     ]
   },
   "audit": {

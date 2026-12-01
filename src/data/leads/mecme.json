@@ -14,10 +14,11 @@
     "vatNumber": "02139570283",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Mecme%20Srl",
     "originalLandingUrl": "https://mecme.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<06566ec9-a081-79c6-fc25-5403e4263413@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3dbab31d-ece8-8fec-e796-77fda6881dc6@techpyre.eu>",
     "threadMessageIds": [
-      "<06566ec9-a081-79c6-fc25-5403e4263413@techpyre.eu>"
+      "<06566ec9-a081-79c6-fc25-5403e4263413@techpyre.eu>",
+      "<3dbab31d-ece8-8fec-e796-77fda6881dc6@techpyre.eu>"
     ]
   },
   "audit": {

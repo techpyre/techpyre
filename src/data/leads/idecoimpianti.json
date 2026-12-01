@@ -14,10 +14,11 @@
     "vatNumber": "00458480340",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ideco%20S.r.l.%20Sede%20legale",
     "originalLandingUrl": "http://www.idecoimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4f0ae0a9-0a48-c991-e42f-92e0037e57bd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<36b3c348-a380-65e2-e9a4-17dbe64cc388@techpyre.eu>",
     "threadMessageIds": [
-      "<4f0ae0a9-0a48-c991-e42f-92e0037e57bd@techpyre.eu>"
+      "<4f0ae0a9-0a48-c991-e42f-92e0037e57bd@techpyre.eu>",
+      "<36b3c348-a380-65e2-e9a4-17dbe64cc388@techpyre.eu>"
     ]
   },
   "audit": {

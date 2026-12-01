@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Powder%20Coating%20%26%20Surface%20Finishing%20Solutions",
     "originalLandingUrl": "https://www.tiger-coatings.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2ad74417-f273-8ffc-96cb-4e1f8e3c926d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c68084c9-3aad-7a04-f985-6733f876189d@techpyre.eu>",
     "threadMessageIds": [
-      "<2ad74417-f273-8ffc-96cb-4e1f8e3c926d@techpyre.eu>"
+      "<2ad74417-f273-8ffc-96cb-4e1f8e3c926d@techpyre.eu>",
+      "<c68084c9-3aad-7a04-f985-6733f876189d@techpyre.eu>"
     ]
   },
   "audit": {

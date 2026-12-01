@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Automazioni%20Industriali%20S.r.l.",
     "originalLandingUrl": "https://www.autind.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<65c10f04-a808-a571-0d69-fa61bf306232@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5a0d6b12-2152-b0d7-d5c8-2ab14fd65da9@techpyre.eu>",
     "threadMessageIds": [
-      "<65c10f04-a808-a571-0d69-fa61bf306232@techpyre.eu>"
+      "<65c10f04-a808-a571-0d69-fa61bf306232@techpyre.eu>",
+      "<5a0d6b12-2152-b0d7-d5c8-2ab14fd65da9@techpyre.eu>"
     ]
   },
   "audit": {

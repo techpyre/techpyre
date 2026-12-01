@@ -14,10 +14,11 @@
     "vatNumber": "00774230965",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Dell'Oglio%20Lorenzo%20Srl",
     "originalLandingUrl": "http://www.delloglio.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<74dc496e-fa44-561a-8b86-32fad338ca6f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<971219e8-a02d-98c8-4bd9-fb439cbbf1c1@techpyre.eu>",
     "threadMessageIds": [
-      "<74dc496e-fa44-561a-8b86-32fad338ca6f@techpyre.eu>"
+      "<74dc496e-fa44-561a-8b86-32fad338ca6f@techpyre.eu>",
+      "<971219e8-a02d-98c8-4bd9-fb439cbbf1c1@techpyre.eu>"
     ]
   },
   "audit": {

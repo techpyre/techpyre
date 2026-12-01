@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Articoli%20tecnici%20in%20gomma",
     "originalLandingUrl": "https://www.stampaggiogomma.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0dcf0206-fe84-0b46-1e62-3cec2350ebbd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7c8fa772-f9ac-3163-7b05-85ebf193d819@techpyre.eu>",
     "threadMessageIds": [
-      "<0dcf0206-fe84-0b46-1e62-3cec2350ebbd@techpyre.eu>"
+      "<0dcf0206-fe84-0b46-1e62-3cec2350ebbd@techpyre.eu>",
+      "<7c8fa772-f9ac-3163-7b05-85ebf193d819@techpyre.eu>"
     ]
   },
   "audit": {

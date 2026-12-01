@@ -14,10 +14,11 @@
     "vatNumber": "04985100264",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=VentilazioneCasa",
     "originalLandingUrl": "http://www.ventilazionecasa.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<045ca5ac-129d-6e2a-e70d-cd425c375ce5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e7046d24-ad2a-54cf-598a-7a7491f4ee3a@techpyre.eu>",
     "threadMessageIds": [
-      "<045ca5ac-129d-6e2a-e70d-cd425c375ce5@techpyre.eu>"
+      "<045ca5ac-129d-6e2a-e70d-cd425c375ce5@techpyre.eu>",
+      "<e7046d24-ad2a-54cf-598a-7a7491f4ee3a@techpyre.eu>"
     ]
   },
   "audit": {

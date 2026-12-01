@@ -14,10 +14,11 @@
     "vatNumber": "08022490968",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Elios%20Tende",
     "originalLandingUrl": "http://www.eliostenderozzano.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<643de599-f86c-c2bf-b22c-0217b664930d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e6dd557c-1bed-c93b-b90e-d34e69e45e69@techpyre.eu>",
     "threadMessageIds": [
-      "<643de599-f86c-c2bf-b22c-0217b664930d@techpyre.eu>"
+      "<643de599-f86c-c2bf-b22c-0217b664930d@techpyre.eu>",
+      "<e6dd557c-1bed-c93b-b90e-d34e69e45e69@techpyre.eu>"
     ]
   },
   "audit": {

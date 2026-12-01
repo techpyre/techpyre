@@ -14,10 +14,11 @@
     "vatNumber": "03305260980",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=DG%20Project%20s.r.l.",
     "originalLandingUrl": "https://www.dgprojectsrl.eu",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1f3b1d79-a333-470d-f21f-d85a95d68c5e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<edbb4878-e8fe-9a80-ce96-6750de549db5@techpyre.eu>",
     "threadMessageIds": [
-      "<1f3b1d79-a333-470d-f21f-d85a95d68c5e@techpyre.eu>"
+      "<1f3b1d79-a333-470d-f21f-d85a95d68c5e@techpyre.eu>",
+      "<edbb4878-e8fe-9a80-ce96-6750de549db5@techpyre.eu>"
     ]
   },
   "audit": {

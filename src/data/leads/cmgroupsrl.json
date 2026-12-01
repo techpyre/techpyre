@@ -14,10 +14,11 @@
     "vatNumber": "02156200988",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=C.M.%20GROUP",
     "originalLandingUrl": "http://www.cmgroupsrl.eu",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<099b2f9b-607a-707d-96bf-0d097bd3df01@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5ecc31ab-6c08-23bf-81e4-537a8925446a@techpyre.eu>",
     "threadMessageIds": [
-      "<099b2f9b-607a-707d-96bf-0d097bd3df01@techpyre.eu>"
+      "<099b2f9b-607a-707d-96bf-0d097bd3df01@techpyre.eu>",
+      "<5ecc31ab-6c08-23bf-81e4-537a8925446a@techpyre.eu>"
     ]
   },
   "audit": {

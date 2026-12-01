@@ -14,10 +14,11 @@
     "vatNumber": "02996260135",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Oro%20Blu",
     "originalLandingUrl": "http://www.oro-blu.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3b71d0ff-79f4-b280-ce92-d7d344cd30a9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<bf4e78c4-3c48-21b1-145d-c3630cdebbed@techpyre.eu>",
     "threadMessageIds": [
-      "<3b71d0ff-79f4-b280-ce92-d7d344cd30a9@techpyre.eu>"
+      "<3b71d0ff-79f4-b280-ce92-d7d344cd30a9@techpyre.eu>",
+      "<bf4e78c4-3c48-21b1-145d-c3630cdebbed@techpyre.eu>"
     ]
   },
   "audit": {

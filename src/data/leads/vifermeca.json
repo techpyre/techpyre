@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=VI.FER.M.E.C.A.%20SRL",
     "originalLandingUrl": "https://www.vifermeca.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<32498301-570c-4286-61ec-c0df7a07d004@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<73408e06-1d48-3d92-2d03-807eb789a245@techpyre.eu>",
     "threadMessageIds": [
-      "<32498301-570c-4286-61ec-c0df7a07d004@techpyre.eu>"
+      "<32498301-570c-4286-61ec-c0df7a07d004@techpyre.eu>",
+      "<73408e06-1d48-3d92-2d03-807eb789a245@techpyre.eu>"
     ]
   },
   "audit": {

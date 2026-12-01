@@ -14,10 +14,11 @@
     "vatNumber": "02396990422",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ov%20Spa",
     "originalLandingUrl": "https://www.ovdiluenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<73f2912c-d92e-9206-dfc2-11718ad9cd76@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<4bd6e24c-a177-af2f-21ea-a11deb5463d5@techpyre.eu>",
     "threadMessageIds": [
-      "<73f2912c-d92e-9206-dfc2-11718ad9cd76@techpyre.eu>"
+      "<73f2912c-d92e-9206-dfc2-11718ad9cd76@techpyre.eu>",
+      "<4bd6e24c-a177-af2f-21ea-a11deb5463d5@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03491850248",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Mts%20Italia%20S.r.l.",
     "originalLandingUrl": "https://www.magimexitalia.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<81b9f911-38f6-4355-c5d6-7664a83928f7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f4da96cf-e00d-2c33-c31d-6a67b24cb8dd@techpyre.eu>",
     "threadMessageIds": [
-      "<81b9f911-38f6-4355-c5d6-7664a83928f7@techpyre.eu>"
+      "<81b9f911-38f6-4355-c5d6-7664a83928f7@techpyre.eu>",
+      "<f4da96cf-e00d-2c33-c31d-6a67b24cb8dd@techpyre.eu>"
     ]
   },
   "audit": {

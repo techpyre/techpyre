@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Plasteva%20s.r.l.",
     "originalLandingUrl": "https://plasteva.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<75c76e0e-3501-99ae-3c7b-76aecf4890b8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0fa1bd3f-ad1d-a333-b966-87856a9214b3@techpyre.eu>",
     "threadMessageIds": [
-      "<75c76e0e-3501-99ae-3c7b-76aecf4890b8@techpyre.eu>"
+      "<75c76e0e-3501-99ae-3c7b-76aecf4890b8@techpyre.eu>",
+      "<0fa1bd3f-ad1d-a333-b966-87856a9214b3@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "02490300981",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Metall%20Brescia%20S.r.l.",
     "originalLandingUrl": "https://www.metall.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<756e554e-59be-3e86-e788-b012a41585f3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e38f9e30-4b71-4536-4442-cf1bdb268baa@techpyre.eu>",
     "threadMessageIds": [
-      "<756e554e-59be-3e86-e788-b012a41585f3@techpyre.eu>"
+      "<756e554e-59be-3e86-e788-b012a41585f3@techpyre.eu>",
+      "<e38f9e30-4b71-4536-4442-cf1bdb268baa@techpyre.eu>"
     ]
   },
   "audit": {

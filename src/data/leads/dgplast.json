@@ -14,10 +14,11 @@
     "vatNumber": "02108770351",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=DG%20PLAST",
     "originalLandingUrl": "https://www.dgplast.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<9a0f5635-b06c-c314-db0c-ea12de857777@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5333daf0-9d7d-ee89-4add-db5cef53141f@techpyre.eu>",
     "threadMessageIds": [
-      "<9a0f5635-b06c-c314-db0c-ea12de857777@techpyre.eu>"
+      "<9a0f5635-b06c-c314-db0c-ea12de857777@techpyre.eu>",
+      "<5333daf0-9d7d-ee89-4add-db5cef53141f@techpyre.eu>"
     ]
   },
   "audit": {

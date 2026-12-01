@@ -14,10 +14,11 @@
     "vatNumber": "08611781009",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Chrisma",
     "originalLandingUrl": "http://www.chrismasrl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6ff03e59-7ba7-0773-8808-fbfdef0b09cd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<52d793a9-a7a3-895d-87a5-e4eb7abdbc5b@techpyre.eu>",
     "threadMessageIds": [
-      "<6ff03e59-7ba7-0773-8808-fbfdef0b09cd@techpyre.eu>"
+      "<6ff03e59-7ba7-0773-8808-fbfdef0b09cd@techpyre.eu>",
+      "<52d793a9-a7a3-895d-87a5-e4eb7abdbc5b@techpyre.eu>"
     ]
   },
   "audit": {

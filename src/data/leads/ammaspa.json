@@ -14,10 +14,11 @@
     "vatNumber": "00893170282",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=AMMA%20S.P.A.",
     "originalLandingUrl": "http://www.ammaspa.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<caad6606-de71-3aa4-cd62-aea2f7c3845d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<72fbbd35-2c94-b2b7-bf05-c7e7a933b87c@techpyre.eu>",
     "threadMessageIds": [
-      "<caad6606-de71-3aa4-cd62-aea2f7c3845d@techpyre.eu>"
+      "<caad6606-de71-3aa4-cd62-aea2f7c3845d@techpyre.eu>",
+      "<72fbbd35-2c94-b2b7-bf05-c7e7a933b87c@techpyre.eu>"
     ]
   },
   "audit": {

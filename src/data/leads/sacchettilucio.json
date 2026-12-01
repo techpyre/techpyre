@@ -14,10 +14,11 @@
     "vatNumber": "01356850402",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Sacchetti%20Lucio%20e%20C.",
     "originalLandingUrl": "http://www.sacchettilucio.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6013b01f-28c3-64f5-c5f3-27545cf0a1d8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9d7eae3c-9367-ece2-4255-802c97060a6f@techpyre.eu>",
     "threadMessageIds": [
-      "<6013b01f-28c3-64f5-c5f3-27545cf0a1d8@techpyre.eu>"
+      "<6013b01f-28c3-64f5-c5f3-27545cf0a1d8@techpyre.eu>",
+      "<9d7eae3c-9367-ece2-4255-802c97060a6f@techpyre.eu>"
     ]
   },
   "audit": {

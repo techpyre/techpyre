@@ -14,10 +14,11 @@
     "vatNumber": "01026240018",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ver",
     "originalLandingUrl": "https://www.vermec.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<51a83566-43e6-0a25-753e-13a7937d7ee5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<191267e7-5fb8-ed78-c735-6188b73623d0@techpyre.eu>",
     "threadMessageIds": [
-      "<51a83566-43e6-0a25-753e-13a7937d7ee5@techpyre.eu>"
+      "<51a83566-43e6-0a25-753e-13a7937d7ee5@techpyre.eu>",
+      "<191267e7-5fb8-ed78-c735-6188b73623d0@techpyre.eu>"
     ]
   },
   "audit": {

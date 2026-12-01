@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Impresind",
     "originalLandingUrl": "https://impresind.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f3c34528-1361-3884-317f-46efce91b46e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7fad1a90-1a5a-154e-6991-d5e9c5fa77f0@techpyre.eu>",
     "threadMessageIds": [
-      "<f3c34528-1361-3884-317f-46efce91b46e@techpyre.eu>"
+      "<f3c34528-1361-3884-317f-46efce91b46e@techpyre.eu>",
+      "<7fad1a90-1a5a-154e-6991-d5e9c5fa77f0@techpyre.eu>"
     ]
   },
   "audit": {

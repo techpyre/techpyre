@@ -14,10 +14,11 @@
     "vatNumber": "03534910363",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Gial%20Elettrica",
     "originalLandingUrl": "http://www.gialelettrica.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<03425a61-eeea-2103-2bc4-357df28df1b7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2ed28674-64ab-38b4-86fe-fc008a492044@techpyre.eu>",
     "threadMessageIds": [
-      "<03425a61-eeea-2103-2bc4-357df28df1b7@techpyre.eu>"
+      "<03425a61-eeea-2103-2bc4-357df28df1b7@techpyre.eu>",
+      "<2ed28674-64ab-38b4-86fe-fc008a492044@techpyre.eu>"
     ]
   },
   "audit": {

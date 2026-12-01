@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ETI%20Srl",
     "originalLandingUrl": "https://www.eti-plastic.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<aa513d89-1463-41ba-d0b6-d470bb97a077@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5a006813-373d-2dd4-0360-b05d2a473f54@techpyre.eu>",
     "threadMessageIds": [
-      "<aa513d89-1463-41ba-d0b6-d470bb97a077@techpyre.eu>"
+      "<aa513d89-1463-41ba-d0b6-d470bb97a077@techpyre.eu>",
+      "<5a006813-373d-2dd4-0360-b05d2a473f54@techpyre.eu>"
     ]
   },
   "audit": {

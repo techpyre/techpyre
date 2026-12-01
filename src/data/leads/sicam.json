@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Sicam%20S.r.l.",
     "originalLandingUrl": "https://sicam.bo.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<79c266a6-766e-88b7-0989-df2fa7f17b82@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<223260e6-e70b-d304-333e-5189ed648f87@techpyre.eu>",
     "threadMessageIds": [
-      "<79c266a6-766e-88b7-0989-df2fa7f17b82@techpyre.eu>"
+      "<79c266a6-766e-88b7-0989-df2fa7f17b82@techpyre.eu>",
+      "<223260e6-e70b-d304-333e-5189ed648f87@techpyre.eu>"
     ]
   },
   "audit": {

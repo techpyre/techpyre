@@ -14,10 +14,11 @@
     "vatNumber": "01863870042",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=G.F.%20Aspirazioni",
     "originalLandingUrl": "http://www.gfaspirazioni.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<320ab296-27a6-77b5-eb6f-6c9ad7d50c43@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c4d55446-2fa4-1043-c264-5039f68dadfd@techpyre.eu>",
     "threadMessageIds": [
-      "<320ab296-27a6-77b5-eb6f-6c9ad7d50c43@techpyre.eu>"
+      "<320ab296-27a6-77b5-eb6f-6c9ad7d50c43@techpyre.eu>",
+      "<c4d55446-2fa4-1043-c264-5039f68dadfd@techpyre.eu>"
     ]
   },
   "audit": {

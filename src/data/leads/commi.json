@@ -14,10 +14,11 @@
     "vatNumber": "01663020160",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Commi",
     "originalLandingUrl": "https://www.commi.srl",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0b92184a-296d-10f3-02e7-2c11ba9816c3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<11cc591c-1c0e-b5db-7816-4e2dd5ff514d@techpyre.eu>",
     "threadMessageIds": [
-      "<0b92184a-296d-10f3-02e7-2c11ba9816c3@techpyre.eu>"
+      "<0b92184a-296d-10f3-02e7-2c11ba9816c3@techpyre.eu>",
+      "<11cc591c-1c0e-b5db-7816-4e2dd5ff514d@techpyre.eu>"
     ]
   },
   "audit": {

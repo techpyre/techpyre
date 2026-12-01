@@ -14,10 +14,11 @@
     "vatNumber": "02231010212",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Seab",
     "originalLandingUrl": "http://www.seab.bz.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d3af6462-cc71-bf4b-bbcc-cd3b82fcc45c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d41753c9-a326-2f77-012e-a767f44aadcb@techpyre.eu>",
     "threadMessageIds": [
-      "<d3af6462-cc71-bf4b-bbcc-cd3b82fcc45c@techpyre.eu>"
+      "<d3af6462-cc71-bf4b-bbcc-cd3b82fcc45c@techpyre.eu>",
+      "<d41753c9-a326-2f77-012e-a767f44aadcb@techpyre.eu>"
     ]
   },
   "audit": {

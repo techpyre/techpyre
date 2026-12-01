@@ -14,10 +14,11 @@
     "vatNumber": "04099090245",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Officine%20dall'Alba",
     "originalLandingUrl": "http://www.dallalba.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<e6b53616-7c73-63cd-9147-87b6978f2bbf@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<18340f82-a175-90bc-ef74-3585f9864620@techpyre.eu>",
     "threadMessageIds": [
-      "<e6b53616-7c73-63cd-9147-87b6978f2bbf@techpyre.eu>"
+      "<e6b53616-7c73-63cd-9147-87b6978f2bbf@techpyre.eu>",
+      "<18340f82-a175-90bc-ef74-3585f9864620@techpyre.eu>"
     ]
   },
   "audit": {

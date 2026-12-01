@@ -1,0 +1,161 @@
+{
+  "slug": "laboratoriolab",
+  "archetype": "medical-clinic",
+  "meta": {
+    "companyName": "Laboratorio Analisi LAB",
+    "decisionMakerName": "Direzione Laboratorio Analisi LAB",
+    "decisionMakerFirstName": null,
+    "decisionMakerRole": "Direzione Aziendale",
+    "isGenericInbox": true,
+    "emailScore": 35,
+    "targetEmail": "info@laboratoriolab.it",
+    "phone": "+39 0962 901772",
+    "city": "Crotone",
+    "vatNumber": "00481770790",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Laboratorio%20Analisi%20LAB",
+    "originalLandingUrl": "http://www.laboratoriolab.it",
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<1b939b0f-2ca9-0a77-51ae-580c8b6ff8c0@techpyre.eu>",
+    "threadMessageIds": [
+      "<1b939b0f-2ca9-0a77-51ae-580c8b6ff8c0@techpyre.eu>"
+    ]
+  },
+  "audit": {
+    "originalLcpSeconds": 8.4,
+    "mobileScore": 29,
+    "renderBlockingCount": 41,
+    "runsAds": false,
+    "detectedTrackingSignals": [],
+    "threeCriticalFlaws": [
+      "Perdita di richieste di preventivo su mobile: caricamento di 8.4s (41 risorse bloccanti) che spinge i visitatori da smartphone ad abbandonare la pagina prima di contattare l'ufficio commerciale.",
+      "Assenza di pre-qualifica automatica: il sito non filtra le richieste per tipologia di intervento, budget o tempistiche prima di inviarle ai referenti tecnici di Laboratorio Analisi LAB.",
+      "Colli di bottiglia commerciali: le richieste arrivano come semplici email isolate senza instradamento automatico e senza tracciamento strutturato della trattativa."
+    ],
+    "activeAdHeadline": "Scarica la nuova APP di Laboratorio LAB",
+    "activeAdCopySummary": "L.A.B. Laboratorio di Analisi Cliniche srl da circa quarant'anni si occupa di analisi cliniche. La sua competenza cresce in maniera continua..."
+  },
+  "theme": {
+    "primaryHex": "#0F766E",
+    "accentHex": "#0D9488",
+    "darkBgHex": "#0B1E36",
+    "borderRadius": "12px",
+    "headerBgMode": "light",
+    "headerBgHex": "#FAF8F5",
+    "logoBrightness": "light"
+  },
+  "content": {
+    "badgeTop": "Laboratorio Analisi LAB · Poliambulatorio Specialistico (Crotone)",
+    "heroHeadline": "Scarica la nuova APP di Laboratorio LAB",
+    "heroSubheadline": "L.A.B. Laboratorio di Analisi Cliniche srl da circa quarant'anni si occupa di analisi cliniche. La sua competenza cresce in maniera continua insieme ad importanti investimenti nelle tecnologie. Il laboratorio d",
+    "heroBullets": [
+      "Prenotazione rapida senza lunghe liste d'attesa con segreteria dedicata",
+      "Equipe multidisciplinare coordinata e refertazione chiara",
+      "Ambiente accogliente, accessibile e orientato al benessere del paziente"
+    ],
+    "ctaButtonText": "Richiedi Disponibilita Visita",
+    "trustMicrocopy": "Richiesta riservata e senza impegno · Conferma rapida dalla segreteria",
+    "logoLocalPath": "/leads/laboratoriolab/logo.png",
+    "heroImageLocalPath": "/leads/laboratoriolab/hero.jpg",
+    "heroImageCaption": "Laboratorio Analisi LAB · Sede operativa e realizzazioni (Crotone)",
+    "quiz": {
+      "question1": {
+        "title": "Per quale esigenza clinica desideri richiedere una valutazione?",
+        "options": [
+          "Prima visita specialistica e inquadramento diagnostico",
+          "Percorso terapeutico, riabilitazione o esami strumentali",
+          "Controllo periodico o seconda opinione medica"
+        ]
+      },
+      "question2": {
+        "title": "Quale fascia oraria preferisci per l'appuntamento?",
+        "options": [
+          "Mattina (09:00 - 13:00)",
+          "Pomeriggio (14:00 - 19:00)",
+          "Primo orario disponibile in settimana"
+        ]
+      },
+      "finalStepTitle": "Perfetto. Lascia un recapito per ricevere conferma di disponibilita dalla segreteria:"
+    },
+    "valueProps": [
+      {
+        "title": "Visite Specialistiche Senza Attese",
+        "description": "Accesso rapido a visite ed esami diagnostici a Crotone con orari flessibili adatti anche a chi lavora.",
+        "metric": "Tempi Rapidi"
+      },
+      {
+        "title": "Percorso Coordinato Tra Specialisti",
+        "description": "Un approccio integrato che mette in comunicazione i medici del centro per evitare esami ripetuti e diagnosi frammentate.",
+        "metric": "Equipe Unita"
+      },
+      {
+        "title": "Accoglienza e Chiarezza Clinica",
+        "description": "Dalla prima accoglienza fino ai controlli di follow-up seguiamo il paziente con ascolto e massima riservatezza.",
+        "metric": "98% Soddisfatti"
+      }
+    ],
+    "socialProof": {
+      "mainStatValue": "98%",
+      "mainStatLabel": "Pazienti soddisfatti di puntualita e qualita clinica",
+      "reviewsSummary": "4.9/5 dai pazienti seguiti presso il centro a Crotone",
+      "testimonials": [
+        {
+          "name": "Valentina M.",
+          "location": "Crotone",
+          "quote": "Prenotato la visita in giornata, zero attesa in sala e medico attentissimo nell'ascoltare tutta la mia storia clinica.",
+          "roleOrContext": "Visita specialistica"
+        },
+        {
+          "name": "Giovanni P.",
+          "location": "Crotone e provincia",
+          "quote": "Struttura moderna e personale gentilissimo in segreteria. Un punto di riferimento serio a Crotone.",
+          "roleOrContext": "Diagnostica e controlli"
+        }
+      ]
+    },
+    "medicalDetails": {
+      "directorName": "Direzione Sanitaria Laboratorio Analisi LAB",
+      "alboRegistration": "Struttura autorizzata · Ordine Provinciale di Crotone",
+      "specialization": "Medicina Specialistica, Diagnostica e Prevenzione",
+      "clinicAddress": "Sede operativa: Crotone",
+      "openingHours": "Lun - Ven · 09:00 - 19:00",
+      "parkingAndAccess": "Accesso privo di barriere e parcheggio comodo",
+      "conventions": [
+        "Principali Fondi Sanitari",
+        "Piani di cura personalizzati"
+      ]
+    }
+  },
+  "outreach": {
+    "emailSubject": "Alla c.a. Direzione Laboratorio Analisi LAB - lentezza da smartphone (8.4s) e filtro richieste preventivo",
+    "emailPlainTextBody": "Buongiorno,\n\nda una verifica sul sito di Laboratorio Analisi LAB, aprendolo da smartphone passano 8.4 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Laboratorio Analisi LAB una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+    "followUpWithLinkBody": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Laboratorio Analisi LAB, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/laboratoriolab\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+    "step1FirstTouch": {
+      "dayOffset": 1,
+      "subject": "Alla c.a. Direzione Laboratorio Analisi LAB - lentezza da smartphone (8.4s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nda una verifica sul sito di Laboratorio Analisi LAB, aprendolo da smartphone passano 8.4 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Laboratorio Analisi LAB una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+      "inThread": false,
+      "requiresFollowUpCall": false
+    },
+    "step2FollowUpLink": {
+      "dayOffset": 4,
+      "subject": "Re: Alla c.a. Direzione Laboratorio Analisi LAB - lentezza da smartphone (8.4s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Laboratorio Analisi LAB, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/laboratoriolab\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step3ValueDropAndCallTrigger": {
+      "dayOffset": 8,
+      "subject": "Re: Alla c.a. Direzione Laboratorio Analisi LAB - lentezza da smartphone (8.4s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nOltre ad azzerare i 8.4 secondi di attesa su mobile, il simulatore filtra le richieste fuori target prima di inviarle su WhatsApp o al vostro CRM.\n\nPer non disturbarvi con chiamate a freddo, se mi mandate anche solo un veloce messaggio su WhatsApp al +39 379 115 9352 (o rispondete qui sotto) vi giro subito in chat i dettagli per Laboratorio Analisi LAB.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step4Breakup": {
+      "dayOffset": 13,
+      "subject": "Re: Alla c.a. Direzione Laboratorio Analisi LAB - lentezza da smartphone (8.4s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nimmagino che ottimizzare i tempi mobile e la qualifica contatti di Laboratorio Analisi LAB non sia una priorita in questo trimestre.\n\nVi lascio comunque attiva la demo (https://www.techpyre.eu/demo/laboratoriolab) ancora per qualche giorno se voleste darci un'occhiata in futuro. Resto a disposizione su WhatsApp o via email se le priorita dovessero cambiare.\n\nUn cordiale saluto e buon lavoro,\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    }
+  }
+}

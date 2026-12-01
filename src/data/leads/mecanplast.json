@@ -14,10 +14,11 @@
     "vatNumber": "00533961207",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Progettazione%20e%20Realizzazione%20Stampi",
     "originalLandingUrl": "https://www.mecanplast.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<db285ef1-fd6e-7055-26f4-1cd164cd6d77@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0788fa16-a37c-26b7-6780-99a1ab1521db@techpyre.eu>",
     "threadMessageIds": [
-      "<db285ef1-fd6e-7055-26f4-1cd164cd6d77@techpyre.eu>"
+      "<db285ef1-fd6e-7055-26f4-1cd164cd6d77@techpyre.eu>",
+      "<0788fa16-a37c-26b7-6780-99a1ab1521db@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "01150220430",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=F.LLI.%20GIULIODORI",
     "originalLandingUrl": "http://www.fratelligiuliodori.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<98d052fe-a059-6440-ba88-1ecdcad5dd08@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9ddaaebf-342f-38bb-34b7-f559f89a47ee@techpyre.eu>",
     "threadMessageIds": [
-      "<98d052fe-a059-6440-ba88-1ecdcad5dd08@techpyre.eu>"
+      "<98d052fe-a059-6440-ba88-1ecdcad5dd08@techpyre.eu>",
+      "<9ddaaebf-342f-38bb-34b7-f559f89a47ee@techpyre.eu>"
     ]
   },
   "audit": {

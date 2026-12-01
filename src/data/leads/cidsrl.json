@@ -14,10 +14,11 @@
     "vatNumber": "03082780374",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=C.I.D.%20Compagnia%20Italiana%20Deflettori",
     "originalLandingUrl": "https://cidsrl.eu",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<50ecf8fd-9ee9-6956-8e02-db5029990814@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<47f338bc-fe68-c1a9-22c4-433f3bfa62dd@techpyre.eu>",
     "threadMessageIds": [
-      "<50ecf8fd-9ee9-6956-8e02-db5029990814@techpyre.eu>"
+      "<50ecf8fd-9ee9-6956-8e02-db5029990814@techpyre.eu>",
+      "<47f338bc-fe68-c1a9-22c4-433f3bfa62dd@techpyre.eu>"
     ]
   },
   "audit": {

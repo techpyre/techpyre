@@ -14,10 +14,11 @@
     "vatNumber": "03210701201",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Plastik%20srl",
     "originalLandingUrl": "http://www.plastiksrl.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0a7f8c35-c318-74b2-43f3-c4025cb796c5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<eb92ee29-f16d-b825-23a1-c8ac2e22a69b@techpyre.eu>",
     "threadMessageIds": [
-      "<0a7f8c35-c318-74b2-43f3-c4025cb796c5@techpyre.eu>"
+      "<0a7f8c35-c318-74b2-43f3-c4025cb796c5@techpyre.eu>",
+      "<eb92ee29-f16d-b825-23a1-c8ac2e22a69b@techpyre.eu>"
     ]
   },
   "audit": {

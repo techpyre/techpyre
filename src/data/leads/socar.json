@@ -14,10 +14,11 @@
     "vatNumber": "01979720172",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Socar%20Spa",
     "originalLandingUrl": "http://www.socar.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2280fa46-8729-826e-51b3-cf34d9f3cfb7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<05d1c9d4-af09-64ba-7716-f2b26c7d8b07@techpyre.eu>",
     "threadMessageIds": [
-      "<2280fa46-8729-826e-51b3-cf34d9f3cfb7@techpyre.eu>"
+      "<2280fa46-8729-826e-51b3-cf34d9f3cfb7@techpyre.eu>",
+      "<05d1c9d4-af09-64ba-7716-f2b26c7d8b07@techpyre.eu>"
     ]
   },
   "audit": {

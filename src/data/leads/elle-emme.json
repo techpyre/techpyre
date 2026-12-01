@@ -14,10 +14,11 @@
     "vatNumber": "02663530281",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ELLE%20EMME%20S.r.l.",
     "originalLandingUrl": "http://www.elle-emme.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d2cbcadd-2bcb-3f55-d0a8-0d932ecdb657@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<77353ef5-4881-069e-4499-b6903f2beef2@techpyre.eu>",
     "threadMessageIds": [
-      "<d2cbcadd-2bcb-3f55-d0a8-0d932ecdb657@techpyre.eu>"
+      "<d2cbcadd-2bcb-3f55-d0a8-0d932ecdb657@techpyre.eu>",
+      "<77353ef5-4881-069e-4499-b6903f2beef2@techpyre.eu>"
     ]
   },
   "audit": {

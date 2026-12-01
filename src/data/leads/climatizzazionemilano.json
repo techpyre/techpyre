@@ -14,10 +14,11 @@
     "vatNumber": "07567700963",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Climatizzazione%20Milano",
     "originalLandingUrl": "https://www.climatizzazionemilano.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d1730323-9e9a-335e-c2ac-a50646ba89bc@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<77b4a12c-b77e-b21a-9082-65f9815bbf31@techpyre.eu>",
     "threadMessageIds": [
-      "<d1730323-9e9a-335e-c2ac-a50646ba89bc@techpyre.eu>"
+      "<d1730323-9e9a-335e-c2ac-a50646ba89bc@techpyre.eu>",
+      "<77b4a12c-b77e-b21a-9082-65f9815bbf31@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "04422610164",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vetraria%20Seriana%20S.r.l.",
     "originalLandingUrl": "https://www.vetrariaseriana.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7501916d-ef5b-825a-c017-f89c3f6eb5de@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<39532033-c2e7-3976-c995-29621d4a6d3c@techpyre.eu>",
     "threadMessageIds": [
-      "<7501916d-ef5b-825a-c017-f89c3f6eb5de@techpyre.eu>"
+      "<7501916d-ef5b-825a-c017-f89c3f6eb5de@techpyre.eu>",
+      "<39532033-c2e7-3976-c995-29621d4a6d3c@techpyre.eu>"
     ]
   },
   "audit": {

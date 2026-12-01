@@ -14,10 +14,11 @@
     "vatNumber": "00544070642",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Belardo%20Ecologia",
     "originalLandingUrl": "http://www.belardoecologia.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d56e9981-44e9-3be5-5afd-b301811bcc99@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0a19d7e8-341a-0c30-83f8-323b9815ca90@techpyre.eu>",
     "threadMessageIds": [
-      "<d56e9981-44e9-3be5-5afd-b301811bcc99@techpyre.eu>"
+      "<d56e9981-44e9-3be5-5afd-b301811bcc99@techpyre.eu>",
+      "<0a19d7e8-341a-0c30-83f8-323b9815ca90@techpyre.eu>"
     ]
   },
   "audit": {

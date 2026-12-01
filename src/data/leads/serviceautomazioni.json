@@ -14,10 +14,11 @@
     "vatNumber": "03532910365",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Service%20Automazioni%20di%20Enrico%20Scurani",
     "originalLandingUrl": "https://www.serviceautomazioni.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<88ee3cdf-dc93-fda4-500b-514682f2d1a1@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0a3488ea-8885-9138-83f6-f3a9718dcd7f@techpyre.eu>",
     "threadMessageIds": [
-      "<88ee3cdf-dc93-fda4-500b-514682f2d1a1@techpyre.eu>"
+      "<88ee3cdf-dc93-fda4-500b-514682f2d1a1@techpyre.eu>",
+      "<0a3488ea-8885-9138-83f6-f3a9718dcd7f@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03463990261",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Impresa%20Visentin%20Case",
     "originalLandingUrl": "http://www.visentincase.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<355d63a6-d6b1-a643-feea-d159208a437f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<53a24a70-055f-e095-a583-3281a74542ba@techpyre.eu>",
     "threadMessageIds": [
-      "<355d63a6-d6b1-a643-feea-d159208a437f@techpyre.eu>"
+      "<355d63a6-d6b1-a643-feea-d159208a437f@techpyre.eu>",
+      "<53a24a70-055f-e095-a583-3281a74542ba@techpyre.eu>"
     ]
   },
   "audit": {

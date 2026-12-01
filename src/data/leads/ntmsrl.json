@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=NTM%20srl",
     "originalLandingUrl": "https://ntmsrl.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<68e8de9b-2718-0916-af01-faf521f37572@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<4ced5eed-aeca-07a6-f7bb-832c27d1c1b2@techpyre.eu>",
     "threadMessageIds": [
-      "<68e8de9b-2718-0916-af01-faf521f37572@techpyre.eu>"
+      "<68e8de9b-2718-0916-af01-faf521f37572@techpyre.eu>",
+      "<4ced5eed-aeca-07a6-f7bb-832c27d1c1b2@techpyre.eu>"
     ]
   },
   "audit": {
