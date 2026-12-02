@@ -17,8 +17,9 @@
       "<4365183a-a4e6-df87-d694-af2b864dff32@techpyre.eu>",
       "<9ceba104-3476-fe97-2e58-a353321712c5@techpyre.eu>"
     ],
-    "status": "INVALID_TICKET_INBOX",
-    "emailScore": 0
+    "status": "CONTACTED_STEP_2",
+    "emailScore": 0,
+    "isGenericInbox": true
   },
   "audit": {
     "originalLcpSeconds": 2.3,

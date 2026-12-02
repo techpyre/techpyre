@@ -7,8 +7,8 @@
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,
-    "emailScore": 58,
-    "targetEmail": "maie@maie.it",
+    "emailScore": 38,
+    "targetEmail": "ufficiomarketing@maie.it",
     "phone": "0544296711",
     "city": "Fornace Zarattini",
     "vatNumber": "00800441206",
@@ -20,7 +20,7 @@
       "<8d4930be-5d43-2233-663a-fafef9fc6ea3@techpyre.eu>",
       "<b1a683ba-ce4e-f34e-6e88-a3fa3d4973bb@techpyre.eu>"
     ],
-    "notes": "Reindirizzato da maie@maie.it a ufficiomarketing@maie.it come indicato in auto-reply del 17/11."
+    "notes": "Reindirizzato da maie@maie.it a ufficiomarketing@maie.it come indicato in auto-reply del 17/11 e 30/11."
   },
   "audit": {
     "originalLcpSeconds": 19.4,

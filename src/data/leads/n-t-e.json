@@ -2,8 +2,8 @@
   "slug": "n-t-e",
   "archetype": "b2b-authority",
   "meta": {
-    "companyName": "N.T.E.",
-    "decisionMakerName": "Direzione N.T.E.",
+    "companyName": "N.T.E",
+    "decisionMakerName": "Direzione N.T.E",
     "targetEmail": "n.t.e.coccaglio@gmail.com",
     "phone": "+39 030 7722282",
     "city": "Coccaglio",
@@ -14,7 +14,7 @@
     "emailScore": 0,
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
-    "status": "INVALID_TICKET_INBOX"
+    "status": "CONTACTED_STEP_1"
   },
   "audit": {
     "originalLcpSeconds": 1.1,

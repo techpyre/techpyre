@@ -14,10 +14,11 @@
     "vatNumber": "00454430273",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=CO.SE.MA.%20snc",
     "originalLandingUrl": "https://cosemainfissi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<e906f8a3-9e63-f31c-d44a-afb3006b9545@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9835276f-79d6-4d9a-b86d-d07b5bd385bb@techpyre.eu>",
     "threadMessageIds": [
-      "<e906f8a3-9e63-f31c-d44a-afb3006b9545@techpyre.eu>"
+      "<e906f8a3-9e63-f31c-d44a-afb3006b9545@techpyre.eu>",
+      "<9835276f-79d6-4d9a-b86d-d07b5bd385bb@techpyre.eu>"
     ]
   },
   "audit": {

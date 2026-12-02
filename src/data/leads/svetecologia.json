@@ -14,10 +14,11 @@
     "vatNumber": "02134970280",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=S.V.E.T.%20Srl",
     "originalLandingUrl": "http://www.svetecologia.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<98d78c08-718f-c9c7-80b5-6a98a90b7e72@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<448df168-f679-a582-e5b2-bea883850169@techpyre.eu>",
     "threadMessageIds": [
-      "<98d78c08-718f-c9c7-80b5-6a98a90b7e72@techpyre.eu>"
+      "<98d78c08-718f-c9c7-80b5-6a98a90b7e72@techpyre.eu>",
+      "<448df168-f679-a582-e5b2-bea883850169@techpyre.eu>"
     ]
   },
   "audit": {

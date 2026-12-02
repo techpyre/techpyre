@@ -2,8 +2,8 @@
   "slug": "rel",
   "archetype": "b2b-authority",
   "meta": {
-    "companyName": "Rel -",
-    "decisionMakerName": "Direzione Rel -",
+    "companyName": "Rel",
+    "decisionMakerName": "Direzione Rel",
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,

@@ -7,18 +7,19 @@
     "decisionMakerFirstName": "Carlo",
     "decisionMakerRole": "Direzione Tecnica",
     "isGenericInbox": true,
-    "emailScore": -37,
-    "targetEmail": "garante@gpdp.it",
+    "emailScore": 20,
+    "targetEmail": "drcarlo.longhi@gmail.com",
     "phone": "038631052",
     "city": "Ostiglia",
     "vatNumber": "00683960207",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Studio%20Dentistico%20Longhi%20Dr.%20Carlo",
     "originalLandingUrl": "http://www.studioodontoiatricolonghi.com",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<8f63563c-e8e6-2aa3-8a2e-0bfc82e743d3@techpyre.eu>",
     "threadMessageIds": [
       "<8f63563c-e8e6-2aa3-8a2e-0bfc82e743d3@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Mon, 30 Nov 2026 09:52:15 +0100) su garante@gpdp.it."
   },
   "audit": {
     "originalLcpSeconds": 5.4,

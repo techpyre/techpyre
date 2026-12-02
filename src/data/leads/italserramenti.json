@@ -14,10 +14,11 @@
     "vatNumber": "02021610981",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Italserramenti",
     "originalLandingUrl": "https://www.italserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<764aa896-7b49-65b1-66e1-b1bffaa67502@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<11c3f9e4-4ec7-804e-736a-545ce7bba7e7@techpyre.eu>",
     "threadMessageIds": [
-      "<764aa896-7b49-65b1-66e1-b1bffaa67502@techpyre.eu>"
+      "<764aa896-7b49-65b1-66e1-b1bffaa67502@techpyre.eu>",
+      "<11c3f9e4-4ec7-804e-736a-545ce7bba7e7@techpyre.eu>"
     ]
   },
   "audit": {

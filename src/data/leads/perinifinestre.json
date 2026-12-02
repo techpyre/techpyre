@@ -14,10 +14,11 @@
     "vatNumber": "04175490236",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Perini%20Finestre",
     "originalLandingUrl": "https://perinifinestre.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<675db8e8-be5e-5d3a-0f47-3ba03b661d1e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<679dd40d-562e-298a-f7e3-8c5a81b78de5@techpyre.eu>",
     "threadMessageIds": [
-      "<675db8e8-be5e-5d3a-0f47-3ba03b661d1e@techpyre.eu>"
+      "<675db8e8-be5e-5d3a-0f47-3ba03b661d1e@techpyre.eu>",
+      "<679dd40d-562e-298a-f7e3-8c5a81b78de5@techpyre.eu>"
     ]
   },
   "audit": {

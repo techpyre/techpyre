@@ -13,7 +13,9 @@
     "isGenericInbox": true,
     "emailScore": -2,
     "decisionMakerFirstName": null,
-    "decisionMakerRole": "Direzione Aziendale"
+    "decisionMakerRole": "Direzione Aziendale",
+    "status": "INVALID_TICKET_INBOX",
+    "notes": "URL PagineGialle e LCP 4.2s (< 5.0s) - chiuso."
   },
   "audit": {
     "originalLcpSeconds": 4.2,

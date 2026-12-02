@@ -14,7 +14,11 @@
     "vatNumber": "01028500161",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vedadent%20Cornago%20Dott.%20Dario",
     "originalLandingUrl": "http://www.dentistacornagodario.it",
-    "status": "INVALID_TICKET_INBOX"
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<b6cba041-aaba-7d9e-5444-6c91876b7d82@techpyre.eu>",
+    "threadMessageIds": [
+      "<b6cba041-aaba-7d9e-5444-6c91876b7d82@techpyre.eu>"
+    ]
   },
   "audit": {
     "originalLcpSeconds": 9,

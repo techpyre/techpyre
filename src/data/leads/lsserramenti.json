@@ -10,7 +10,7 @@
     "vatNumber": "09786290016",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=L.S.%20Serramenti",
     "originalLandingUrl": "https://www.lsserramenti.com",
-    "isGenericInbox": false,
+    "isGenericInbox": true,
     "emailScore": 0,
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
@@ -19,7 +19,7 @@
       "<2e387b54-d0ca-9f13-9954-1fa5227f2cd6@techpyre.eu>",
       "<b059595c-8c32-8010-fae5-48b83afdc874@techpyre.eu>"
     ],
-    "status": "INVALID_TICKET_INBOX"
+    "status": "CONTACTED_STEP_2"
   },
   "audit": {
     "originalLcpSeconds": 6.3,

@@ -10,7 +10,7 @@
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&media_type=all&q=infissi%20milano%20preventivo&search_type=keyword_unordered",
     "originalLandingUrl": "https://oknamilano.it/preventivo/",
     "isGenericInbox": true,
-    "emailScore": 38,
+    "emailScore": 0,
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "lastSentMessageId": "<ac76d90e-3283-41fe-f347-fd858a4c91ff@techpyre.eu>",
@@ -19,7 +19,7 @@
       "<318f1edf-f223-ec7d-e573-0497948b0020@techpyre.eu>",
       "<ac76d90e-3283-41fe-f347-fd858a4c91ff@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_3"
+    "status": "INVALID_TICKET_INBOX"
   },
   "audit": {
     "originalLcpSeconds": 9.3,

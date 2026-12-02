@@ -14,10 +14,11 @@
     "vatNumber": "02165300175",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SPG%20Laboratorio%20Odontotecnico%20a%20Brescia",
     "originalLandingUrl": "https://www.spgodontotecnico.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<de8a2555-6662-f82d-d9f3-f9d462d12e69@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<09f66804-6066-92e1-7265-cb630682d615@techpyre.eu>",
     "threadMessageIds": [
-      "<de8a2555-6662-f82d-d9f3-f9d462d12e69@techpyre.eu>"
+      "<de8a2555-6662-f82d-d9f3-f9d462d12e69@techpyre.eu>",
+      "<09f66804-6066-92e1-7265-cb630682d615@techpyre.eu>"
     ]
   },
   "audit": {

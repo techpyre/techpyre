@@ -2,8 +2,8 @@
   "slug": "omb-stampi",
   "archetype": "b2b-authority",
   "meta": {
-    "companyName": "O.M.B.",
-    "decisionMakerName": "Direzione O.M.B.",
+    "companyName": "O.M.B",
+    "decisionMakerName": "Direzione O.M.B",
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,

@@ -14,10 +14,11 @@
     "vatNumber": "04561010234",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Verona%20Consulting",
     "originalLandingUrl": "https://www.veronaconsulting.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<65da9316-5367-0ac3-e523-665fbd29c954@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<bf75d168-b8ac-17b8-62d9-718d98777353@techpyre.eu>",
     "threadMessageIds": [
-      "<65da9316-5367-0ac3-e523-665fbd29c954@techpyre.eu>"
+      "<65da9316-5367-0ac3-e523-665fbd29c954@techpyre.eu>",
+      "<bf75d168-b8ac-17b8-62d9-718d98777353@techpyre.eu>"
     ]
   },
   "audit": {

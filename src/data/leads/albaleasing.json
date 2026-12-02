@@ -14,10 +14,11 @@
     "vatNumber": "06707270960",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Alba%20Leasing%20S.p.a.",
     "originalLandingUrl": "https://www.albaleasing.eu",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<725e4f7e-7d85-49e5-df63-80a5ff40dba4@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<55b46df4-1fab-6b08-161b-2bb31be058b0@techpyre.eu>",
     "threadMessageIds": [
-      "<725e4f7e-7d85-49e5-df63-80a5ff40dba4@techpyre.eu>"
+      "<725e4f7e-7d85-49e5-df63-80a5ff40dba4@techpyre.eu>",
+      "<55b46df4-1fab-6b08-161b-2bb31be058b0@techpyre.eu>"
     ]
   },
   "audit": {

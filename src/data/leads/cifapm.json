@@ -2,8 +2,8 @@
   "slug": "cifapm",
   "archetype": "local-leadgen",
   "meta": {
-    "companyName": "C.I.F.A",
-    "decisionMakerName": "Direzione C.I.F.A",
+    "companyName": "C.I.F.A.",
+    "decisionMakerName": "Direzione C.I.F.A.",
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": false,
@@ -14,10 +14,11 @@
     "vatNumber": "00707590428",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=C.I.F.A",
     "originalLandingUrl": "http://www.cifapm.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<44e0c793-5ead-7b51-dc5d-dc54c06780f7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2fb92dd6-75e8-18a7-f467-9f1846f7208e@techpyre.eu>",
     "threadMessageIds": [
-      "<44e0c793-5ead-7b51-dc5d-dc54c06780f7@techpyre.eu>"
+      "<44e0c793-5ead-7b51-dc5d-dc54c06780f7@techpyre.eu>",
+      "<2fb92dd6-75e8-18a7-f467-9f1846f7208e@techpyre.eu>"
     ]
   },
   "audit": {

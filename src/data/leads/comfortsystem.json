@@ -2,8 +2,8 @@
   "slug": "comfortsystem",
   "archetype": "b2b-authority",
   "meta": {
-    "companyName": "Comfort System.",
-    "decisionMakerName": "Direzione Comfort System.",
+    "companyName": "Comfort System",
+    "decisionMakerName": "Direzione Comfort System",
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,
@@ -14,7 +14,7 @@
     "vatNumber": "00903970424",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Comfort%20System.",
     "originalLandingUrl": "https://www.comfortsystem.it",
-    "status": "INVALID_TICKET_INBOX",
+    "status": "CONTACTED_STEP_1",
     "lastSentMessageId": "<d431335e-27dc-ebda-12bb-11a8c050763e@techpyre.eu>",
     "threadMessageIds": [
       "<d431335e-27dc-ebda-12bb-11a8c050763e@techpyre.eu>"

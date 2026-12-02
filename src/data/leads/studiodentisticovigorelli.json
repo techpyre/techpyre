@@ -14,11 +14,12 @@
     "vatNumber": "06129140965",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Studio%20Dentistico%20Vigorelli",
     "originalLandingUrl": "http://www.studiodentisticovigorelli.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<cfeccad5-b80e-44d4-6a83-c4cfcd9f8289@techpyre.eu>",
     "threadMessageIds": [
       "<cfeccad5-b80e-44d4-6a83-c4cfcd9f8289@techpyre.eu>"
-    ]
+    ],
+    "notes": "Bounce 550 5.1.1 User unknown su info@studiodentisticovigorelli.it il 27/11."
   },
   "audit": {
     "originalLcpSeconds": 12.5,

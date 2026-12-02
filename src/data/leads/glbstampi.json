@@ -2,8 +2,8 @@
   "slug": "glbstampi",
   "archetype": "b2b-authority",
   "meta": {
-    "companyName": "G.L.B.",
-    "decisionMakerName": "Direzione G.L.B.",
+    "companyName": "G.L.B",
+    "decisionMakerName": "Direzione G.L.B",
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,

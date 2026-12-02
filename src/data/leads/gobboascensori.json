@@ -20,7 +20,8 @@
       "<d82a42b4-00be-974c-ddcd-53c21115d09a@techpyre.eu>",
       "<17cac0f3-ef8a-b47f-5bcc-8a0cf989ad29@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_3"
+    "status": "BLACKLISTED",
+    "notes": "Richiesta disiscrizione esplicita ('cancellami') ricevuta il 30/11 da aeg@gobboascensori.it."
   },
   "audit": {
     "originalLcpSeconds": 10.6,

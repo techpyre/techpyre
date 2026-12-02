@@ -7,17 +7,18 @@
     "decisionMakerFirstName": "Alberto",
     "decisionMakerRole": "Titolare",
     "isGenericInbox": true,
-    "emailScore": 38,
-    "targetEmail": "contabilita@sistemifotovoltaici.com",
+    "emailScore": 35,
+    "targetEmail": "contatti@sistemifotovoltaici.com",
     "phone": "+390547380210",
     "city": "Bologna",
     "vatNumber": "03564700403",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SistemiFotovoltaici",
     "originalLandingUrl": "https://www.sistemifotovoltaici.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6a4b9097-d13d-2929-1843-7f61986d2dc5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<613184f2-1d37-1add-8ae1-3e83312ed273@techpyre.eu>",
     "threadMessageIds": [
-      "<6a4b9097-d13d-2929-1843-7f61986d2dc5@techpyre.eu>"
+      "<6a4b9097-d13d-2929-1843-7f61986d2dc5@techpyre.eu>",
+      "<613184f2-1d37-1add-8ae1-3e83312ed273@techpyre.eu>"
     ]
   },
   "audit": {

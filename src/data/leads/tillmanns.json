@@ -14,10 +14,11 @@
     "vatNumber": "00754250157",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Tillmanns",
     "originalLandingUrl": "http://www.tillmanns.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8bc43222-6f0c-aa1d-9ae9-6c19506f83f3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<17032bc8-01b3-4b3a-c567-d7e4ae755173@techpyre.eu>",
     "threadMessageIds": [
-      "<8bc43222-6f0c-aa1d-9ae9-6c19506f83f3@techpyre.eu>"
+      "<8bc43222-6f0c-aa1d-9ae9-6c19506f83f3@techpyre.eu>",
+      "<17032bc8-01b3-4b3a-c567-d7e4ae755173@techpyre.eu>"
     ]
   },
   "audit": {

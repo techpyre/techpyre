@@ -14,10 +14,11 @@
     "vatNumber": "03102930405",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=C.O.A.A.%20INFISSI",
     "originalLandingUrl": "http://www.coaainfissi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d0cbb193-bf21-0f0a-57d9-949acfc691e0@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a19e2e3c-5b20-47a1-9f1d-f08c49f05298@techpyre.eu>",
     "threadMessageIds": [
-      "<d0cbb193-bf21-0f0a-57d9-949acfc691e0@techpyre.eu>"
+      "<d0cbb193-bf21-0f0a-57d9-949acfc691e0@techpyre.eu>",
+      "<a19e2e3c-5b20-47a1-9f1d-f08c49f05298@techpyre.eu>"
     ]
   },
   "audit": {

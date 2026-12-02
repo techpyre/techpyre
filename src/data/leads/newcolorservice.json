@@ -19,7 +19,7 @@
       "<9de44ba0-1087-7aeb-79dd-215b7162b2d2@techpyre.eu>",
       "<290052ae-f861-84c7-b51a-b223d60760e3@techpyre.eu>"
     ],
-    "status": "INVALID_TICKET_INBOX"
+    "status": "CONTACTED_STEP_2"
   },
   "audit": {
     "originalLcpSeconds": 4.9,

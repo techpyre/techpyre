@@ -14,10 +14,11 @@
     "vatNumber": "00775490287",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Isocaf",
     "originalLandingUrl": "http://www.isocaf.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<9b55da19-910a-41ad-b779-8febd9270e55@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<736c8beb-b77a-fae3-057d-7baaec6fd501@techpyre.eu>",
     "threadMessageIds": [
-      "<9b55da19-910a-41ad-b779-8febd9270e55@techpyre.eu>"
+      "<9b55da19-910a-41ad-b779-8febd9270e55@techpyre.eu>",
+      "<736c8beb-b77a-fae3-057d-7baaec6fd501@techpyre.eu>"
     ]
   },
   "audit": {

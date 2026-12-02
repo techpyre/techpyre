@@ -14,12 +14,13 @@
     "emailScore": 90,
     "decisionMakerFirstName": "Airtech",
     "decisionMakerRole": "Direzione",
-    "lastSentMessageId": "<40dd3709-06c3-bbab-ea39-b42be03ddb23@techpyre.eu>",
+    "lastSentMessageId": "<721005fe-d84d-5b9c-b3d6-a6688cf0560e@techpyre.eu>",
     "threadMessageIds": [
       "<89734a93-9f52-0491-09d2-ab9bcd3e619d@techpyre.eu>",
-      "<40dd3709-06c3-bbab-ea39-b42be03ddb23@techpyre.eu>"
+      "<40dd3709-06c3-bbab-ea39-b42be03ddb23@techpyre.eu>",
+      "<721005fe-d84d-5b9c-b3d6-a6688cf0560e@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_2"
+    "status": "CONTACTED_STEP_3"
   },
   "audit": {
     "originalLcpSeconds": 15.8,

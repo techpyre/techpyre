@@ -14,10 +14,11 @@
     "vatNumber": "01627310269",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Astec",
     "originalLandingUrl": "http://www.astec.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<16426203-a304-5d6e-8f88-427357a1ed39@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7b664cc0-073c-7c7a-ffb4-d55069bc06c6@techpyre.eu>",
     "threadMessageIds": [
-      "<16426203-a304-5d6e-8f88-427357a1ed39@techpyre.eu>"
+      "<16426203-a304-5d6e-8f88-427357a1ed39@techpyre.eu>",
+      "<7b664cc0-073c-7c7a-ffb4-d55069bc06c6@techpyre.eu>"
     ]
   },
   "audit": {

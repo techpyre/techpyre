@@ -2,8 +2,8 @@
   "slug": "eostudio",
   "archetype": "b2b-authority",
   "meta": {
-    "companyName": "E.O.S.",
-    "decisionMakerName": "Direzione E.O.S.",
+    "companyName": "E.O.S",
+    "decisionMakerName": "Direzione E.O.S",
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,

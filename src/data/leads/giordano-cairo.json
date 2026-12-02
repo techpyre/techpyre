@@ -11,7 +11,7 @@
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Giordano%20Cairo",
     "originalLandingUrl": "https://www.giordano-cairo.com/trattori-gommati-con-applicazioni/9812-trattore-kioti-dk-6020-cabinato-con-forca-pallet.html",
     "isGenericInbox": false,
-    "emailScore": 80,
+    "emailScore": 0,
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
     "lastSentMessageId": "<eb7d307b-dd17-4d5f-c615-351453cad8e8@techpyre.eu>",
@@ -19,7 +19,7 @@
       "<a821760a-c61d-8dc1-1b43-6b16217fb95a@techpyre.eu>",
       "<eb7d307b-dd17-4d5f-c615-351453cad8e8@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_2"
+    "status": "INVALID_TICKET_INBOX"
   },
   "audit": {
     "originalLcpSeconds": 6.3,

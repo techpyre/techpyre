@@ -14,11 +14,12 @@
     "vatNumber": "02572500235",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Studio%20Dentistico%20Geraci%20Dr.%20Diego",
     "originalLandingUrl": "https://diegogeraci.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<b3efa4b9-9f91-2246-802a-df5a172bbbb9@techpyre.eu>",
     "threadMessageIds": [
       "<b3efa4b9-9f91-2246-802a-df5a172bbbb9@techpyre.eu>"
-    ]
+    ],
+    "notes": "Bounce 552 5.2.0 spam detected su studio@diegogeraci.it il 27/11."
   },
   "audit": {
     "originalLcpSeconds": 7.2,

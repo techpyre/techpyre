@@ -14,10 +14,11 @@
     "vatNumber": "09788660968",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=RIenergia",
     "originalLandingUrl": "https://www.rienergia.net",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b1aeae58-e2e5-4958-a044-4c0ff861ad03@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f125c434-2a73-9577-d247-a5f4ded528c1@techpyre.eu>",
     "threadMessageIds": [
-      "<b1aeae58-e2e5-4958-a044-4c0ff861ad03@techpyre.eu>"
+      "<b1aeae58-e2e5-4958-a044-4c0ff861ad03@techpyre.eu>",
+      "<f125c434-2a73-9577-d247-a5f4ded528c1@techpyre.eu>"
     ]
   },
   "audit": {

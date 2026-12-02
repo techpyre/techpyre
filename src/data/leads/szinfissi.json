@@ -2,7 +2,7 @@
   "slug": "szinfissi",
   "archetype": "local-leadgen",
   "meta": {
-    "companyName": "SZ INFISSI | Serramenti Verona",
+    "companyName": "SZ INFISSI",
     "decisionMakerName": "Stefano Che",
     "decisionMakerFirstName": "Stefano",
     "decisionMakerRole": "Titolare",
@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SZ%20INFISSI%20%7C%20Serramenti%20Verona",
     "originalLandingUrl": "https://www.szinfissi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<dbe5d0db-5db8-079b-fece-4791e1b7ceec@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e1e0dacb-39a2-4980-f3ef-1dff17cb90f6@techpyre.eu>",
     "threadMessageIds": [
-      "<dbe5d0db-5db8-079b-fece-4791e1b7ceec@techpyre.eu>"
+      "<dbe5d0db-5db8-079b-fece-4791e1b7ceec@techpyre.eu>",
+      "<e1e0dacb-39a2-4980-f3ef-1dff17cb90f6@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "04896110238",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=AT%20ENERGY%20srl",
     "originalLandingUrl": "https://atenergy.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<94b6af12-e64b-6ca2-d848-a93cea951411@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<668bba90-2d89-12f7-2c4c-52c7e26d7a92@techpyre.eu>",
     "threadMessageIds": [
-      "<94b6af12-e64b-6ca2-d848-a93cea951411@techpyre.eu>"
+      "<94b6af12-e64b-6ca2-d848-a93cea951411@techpyre.eu>",
+      "<668bba90-2d89-12f7-2c4c-52c7e26d7a92@techpyre.eu>"
     ]
   },
   "audit": {

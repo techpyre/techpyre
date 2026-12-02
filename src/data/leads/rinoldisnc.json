@@ -3,9 +3,9 @@
   "archetype": "local-leadgen",
   "meta": {
     "companyName": "Falegnameria Artigiana Rinoldi",
-    "decisionMakerName": "Direzione Falegnameria Artigiana Rinoldi",
-    "decisionMakerFirstName": null,
-    "decisionMakerRole": "Direzione Aziendale",
+    "decisionMakerName": "Rino Falegnameria",
+    "decisionMakerFirstName": "Rino",
+    "decisionMakerRole": "Direzione",
     "isGenericInbox": true,
     "emailScore": 0,
     "targetEmail": "falegnameria.rino@gmail.com",
@@ -14,10 +14,11 @@
     "vatNumber": "01660380203",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Falegnameria%20Artigiana%20Rinoldi",
     "originalLandingUrl": "https://www.rinoldisnc.it",
-    "status": "INVALID_TICKET_INBOX",
-    "lastSentMessageId": "<e67f6456-9380-ebc1-e06c-87f33c7ca930@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b0d9dc84-d912-fefe-fe79-4cf997a6a917@techpyre.eu>",
     "threadMessageIds": [
-      "<e67f6456-9380-ebc1-e06c-87f33c7ca930@techpyre.eu>"
+      "<e67f6456-9380-ebc1-e06c-87f33c7ca930@techpyre.eu>",
+      "<b0d9dc84-d912-fefe-fe79-4cf997a6a917@techpyre.eu>"
     ]
   },
   "audit": {

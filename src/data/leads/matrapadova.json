@@ -2,7 +2,7 @@
   "slug": "matrapadova",
   "archetype": "local-leadgen",
   "meta": {
-    "companyName": "Ma.Tra.",
+    "companyName": "Ma.Tra",
     "decisionMakerName": "Giulio Matra",
     "targetEmail": "giulio.matra@gmail.com",
     "phone": "+39 049 600731",
@@ -19,7 +19,7 @@
       "<f012b370-c665-3be6-f1a2-0e8b06b19109@techpyre.eu>",
       "<3afcc3f2-94eb-7787-6ac4-36ad7b4d88dd@techpyre.eu>"
     ],
-    "status": "INVALID_TICKET_INBOX"
+    "status": "CONTACTED_STEP_2"
   },
   "audit": {
     "originalLcpSeconds": 12.8,

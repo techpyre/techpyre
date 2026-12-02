@@ -10,7 +10,7 @@
     "vatNumber": "00571850346",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=FB%20FURLOTTI%20SRL",
     "originalLandingUrl": "http://fbfresalesatura.it",
-    "isGenericInbox": false,
+    "isGenericInbox": true,
     "emailScore": 0,
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
@@ -19,7 +19,7 @@
       "<a0df9b83-3555-622c-4c49-a300e5f43883@techpyre.eu>",
       "<45129e61-a4e7-324c-d41b-95f828825eb0@techpyre.eu>"
     ],
-    "status": "INVALID_TICKET_INBOX"
+    "status": "CONTACTED_STEP_2"
   },
   "audit": {
     "originalLcpSeconds": 1.6,
