@@ -14,10 +14,11 @@
     "vatNumber": "01678100247",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Caminox",
     "originalLandingUrl": "https://www.caminox.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<79d89995-1556-4c34-718b-f1a5d5f60696@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<af026eba-4863-0db4-633c-b4a241e40ca6@techpyre.eu>",
     "threadMessageIds": [
-      "<79d89995-1556-4c34-718b-f1a5d5f60696@techpyre.eu>"
+      "<79d89995-1556-4c34-718b-f1a5d5f60696@techpyre.eu>",
+      "<af026eba-4863-0db4-633c-b4a241e40ca6@techpyre.eu>"
     ]
   },
   "audit": {

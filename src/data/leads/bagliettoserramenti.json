@@ -14,10 +14,11 @@
     "vatNumber": "00477730097",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Baglietto%20Serramenti%20dal%201961",
     "originalLandingUrl": "http://www.bagliettoserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<92122f54-a5be-8ed8-7375-906d99d2d919@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<65c1a865-89f7-1c2e-c387-04abc7770646@techpyre.eu>",
     "threadMessageIds": [
-      "<92122f54-a5be-8ed8-7375-906d99d2d919@techpyre.eu>"
+      "<92122f54-a5be-8ed8-7375-906d99d2d919@techpyre.eu>",
+      "<65c1a865-89f7-1c2e-c387-04abc7770646@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,9 +14,12 @@
     "vatNumber": "13771640961",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Dalflex",
     "originalLandingUrl": "https://www.dalflex.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "",
-    "threadMessageIds": [],
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a9ed0859-37e8-06eb-43d7-6e6ff1a190c8@techpyre.eu>",
+    "threadMessageIds": [
+      "<18115708-3ec3-d3e7-1df5-b04749d6b110@techpyre.eu>",
+      "<a9ed0859-37e8-06eb-43d7-6e6ff1a190c8@techpyre.eu>"
+    ],
     "notes": "Sostituita email placeholder mario.rossi@gmail.com con info@dalflex.it (MX verificato)."
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "02361300268",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Br%201%20Infissi",
     "originalLandingUrl": "http://www.br1infissi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<07b50b7f-c3e3-03ab-d156-76b734722bb2@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<71fedb80-3a26-ddb0-5368-480c586581e1@techpyre.eu>",
     "threadMessageIds": [
-      "<07b50b7f-c3e3-03ab-d156-76b734722bb2@techpyre.eu>"
+      "<07b50b7f-c3e3-03ab-d156-76b734722bb2@techpyre.eu>",
+      "<71fedb80-3a26-ddb0-5368-480c586581e1@techpyre.eu>"
     ]
   },
   "audit": {

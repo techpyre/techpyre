@@ -14,10 +14,11 @@
     "vatNumber": "03143820235",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Studio%20Dentistico%20Venturi%202024",
     "originalLandingUrl": "https://www.studioventuri.net",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ad3cb6db-1b1a-855b-0748-de0e842a8c73@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<83786098-3e78-424c-02bb-6548d289b0db@techpyre.eu>",
     "threadMessageIds": [
-      "<ad3cb6db-1b1a-855b-0748-de0e842a8c73@techpyre.eu>"
+      "<ad3cb6db-1b1a-855b-0748-de0e842a8c73@techpyre.eu>",
+      "<83786098-3e78-424c-02bb-6548d289b0db@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,11 +14,12 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BAAP.",
     "originalLandingUrl": "https://www.baap.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<6cf1b833-52b1-ded3-6d65-ac14f87fb0e8@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<3737d8b0-e255-a03c-9ba5-2efd899193b4@techpyre.eu>",
     "threadMessageIds": [
       "<626c3aa8-f358-3f46-6638-850c7ff9a695@techpyre.eu>",
-      "<6cf1b833-52b1-ded3-6d65-ac14f87fb0e8@techpyre.eu>"
+      "<6cf1b833-52b1-ded3-6d65-ac14f87fb0e8@techpyre.eu>",
+      "<3737d8b0-e255-a03c-9ba5-2efd899193b4@techpyre.eu>"
     ]
   },
   "audit": {

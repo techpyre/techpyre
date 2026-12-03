@@ -14,10 +14,11 @@
     "vatNumber": "05547330877",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Centro%20Tenda%20di%20Ricciolini",
     "originalLandingUrl": "https://www.centrotendadiricciolini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<5b7fc3d0-15c2-cb76-c588-d7bac21c5344@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2e5981dc-b627-31e5-b845-3e0de7e2638e@techpyre.eu>",
     "threadMessageIds": [
-      "<5b7fc3d0-15c2-cb76-c588-d7bac21c5344@techpyre.eu>"
+      "<5b7fc3d0-15c2-cb76-c588-d7bac21c5344@techpyre.eu>",
+      "<2e5981dc-b627-31e5-b845-3e0de7e2638e@techpyre.eu>"
     ]
   },
   "audit": {

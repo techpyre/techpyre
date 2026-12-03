@@ -14,9 +14,12 @@
     "vatNumber": "05047760235",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Serramenti%20Zumerle",
     "originalLandingUrl": "https://serramentizumerle.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "",
-    "threadMessageIds": [],
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e144a48e-9cd8-37ff-c7f3-db8e36de7c22@techpyre.eu>",
+    "threadMessageIds": [
+      "<e8d1dd44-2dda-93a1-fd55-57346c52fa3a@techpyre.eu>",
+      "<e144a48e-9cd8-37ff-c7f3-db8e36de7c22@techpyre.eu>"
+    ],
     "notes": "Sostituita email placeholder tua@email.com con info@zumerleserramenti.it (MX verificato)."
   },
   "audit": {

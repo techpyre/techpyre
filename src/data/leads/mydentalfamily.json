@@ -14,10 +14,11 @@
     "vatNumber": "11150940010",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=My%20Dental%20Family",
     "originalLandingUrl": "https://www.mydentalfamily.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<57bd2656-fd3c-38cd-6e7e-6db6ffe39e13@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5143e7f9-73bb-7093-9131-7d9eb21f8441@techpyre.eu>",
     "threadMessageIds": [
-      "<57bd2656-fd3c-38cd-6e7e-6db6ffe39e13@techpyre.eu>"
+      "<57bd2656-fd3c-38cd-6e7e-6db6ffe39e13@techpyre.eu>",
+      "<5143e7f9-73bb-7093-9131-7d9eb21f8441@techpyre.eu>"
     ]
   },
   "audit": {

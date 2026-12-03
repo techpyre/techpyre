@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T09:01:33.702Z",
+  "updatedAt": "2026-12-03T11:01:29.524Z",
   "keywords": {
     "serramenti legno alluminio bergamo": {
       "lastRunAt": "2026-12-02T08:47:30.802Z",
@@ -44,6 +44,81 @@
     "impianti depurazione acque reggio emilia": {
       "lastRunAt": "2026-12-02T09:01:33.702Z",
       "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "vetrate panoramiche brescia": {
+      "lastRunAt": "2026-12-03T10:43:24.982Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "tende da sole motorizzate brescia": {
+      "lastRunAt": "2026-12-03T10:44:34.540Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "climatizzazione industriale firenze": {
+      "lastRunAt": "2026-12-03T10:45:27.586Z",
+      "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "serramenti legno alluminio brescia": {
+      "lastRunAt": "2026-12-03T10:47:38.503Z",
+      "discoveredCount": 8,
+      "emptyStreak": 0
+    },
+    "noleggio carrelli elevatori milano": {
+      "lastRunAt": "2026-12-03T10:49:46.113Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "porte blindate showroom brescia": {
+      "lastRunAt": "2026-12-03T10:51:36.577Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "installazione condizionatori firenze": {
+      "lastRunAt": "2026-12-03T10:52:45.480Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "portoni sezionali brescia": {
+      "lastRunAt": "2026-12-03T10:53:13.467Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "impianti depurazione acque milano": {
+      "lastRunAt": "2026-12-03T10:54:16.072Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "facciate continue alluminio brescia": {
+      "lastRunAt": "2026-12-03T10:54:58.859Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "scaffalature industriali milano": {
+      "lastRunAt": "2026-12-03T10:55:41.889Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "persiane oscuranti alluminio brescia": {
+      "lastRunAt": "2026-12-03T10:56:40.410Z",
+      "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "efficientamento energetico aziende firenze": {
+      "lastRunAt": "2026-12-03T10:59:01.164Z",
+      "discoveredCount": 4,
+      "emptyStreak": 0
+    },
+    "serramenti pvc showroom brescia": {
+      "lastRunAt": "2026-12-03T11:00:41.094Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "automazione industriale parma": {
+      "lastRunAt": "2026-12-03T11:01:29.524Z",
+      "discoveredCount": 2,
       "emptyStreak": 0
     }
   }

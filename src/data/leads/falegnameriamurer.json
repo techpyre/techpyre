@@ -14,10 +14,11 @@
     "vatNumber": "00689780260",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=S.%20Murer%20Falegnameria",
     "originalLandingUrl": "http://www.falegnameriamurer.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1ca19162-2c8f-56ab-7cef-3d915cb9e447@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c604beb7-953f-12bf-97b7-7087cb92fdc3@techpyre.eu>",
     "threadMessageIds": [
-      "<1ca19162-2c8f-56ab-7cef-3d915cb9e447@techpyre.eu>"
+      "<1ca19162-2c8f-56ab-7cef-3d915cb9e447@techpyre.eu>",
+      "<c604beb7-953f-12bf-97b7-7087cb92fdc3@techpyre.eu>"
     ]
   },
   "audit": {

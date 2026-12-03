@@ -14,10 +14,11 @@
     "vatNumber": "03180760237",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Bonadiman%20Serramenti",
     "originalLandingUrl": "http://www.bonadiman-serramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<20525aae-926e-57fb-3ef0-c2fb719c4e4f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<486ecbb2-9c74-1f21-3fb7-818dabd1f792@techpyre.eu>",
     "threadMessageIds": [
-      "<20525aae-926e-57fb-3ef0-c2fb719c4e4f@techpyre.eu>"
+      "<20525aae-926e-57fb-3ef0-c2fb719c4e4f@techpyre.eu>",
+      "<486ecbb2-9c74-1f21-3fb7-818dabd1f792@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "00419230164",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Bmi",
     "originalLandingUrl": "http://www.bmiserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<bf248883-fb6e-244b-9315-2219f4b77a04@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<15cb0f39-5ad5-6796-52f8-963732f40a7b@techpyre.eu>",
     "threadMessageIds": [
-      "<bf248883-fb6e-244b-9315-2219f4b77a04@techpyre.eu>"
+      "<bf248883-fb6e-244b-9315-2219f4b77a04@techpyre.eu>",
+      "<15cb0f39-5ad5-6796-52f8-963732f40a7b@techpyre.eu>"
     ]
   },
   "audit": {

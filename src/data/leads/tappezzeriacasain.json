@@ -14,10 +14,11 @@
     "vatNumber": "05088651004",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ARLATI%20ALESSANDRA",
     "originalLandingUrl": "http://www.tappezzeriacasain.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<495a7aa1-02f9-a872-17a1-cc28875b8785@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f5bfc07b-ea30-e48c-b2ba-7b6741aa0d79@techpyre.eu>",
     "threadMessageIds": [
-      "<495a7aa1-02f9-a872-17a1-cc28875b8785@techpyre.eu>"
+      "<495a7aa1-02f9-a872-17a1-cc28875b8785@techpyre.eu>",
+      "<f5bfc07b-ea30-e48c-b2ba-7b6741aa0d79@techpyre.eu>"
     ]
   },
   "audit": {

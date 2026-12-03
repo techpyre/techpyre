@@ -3,9 +3,9 @@
   "archetype": "b2b-authority",
   "meta": {
     "companyName": "FTA Frati Trattamento acque",
-    "decisionMakerName": "Titolare FTA Frati Trattamento acque",
+    "decisionMakerName": "Direzione FTA Frati Trattamento acque",
     "decisionMakerFirstName": null,
-    "decisionMakerRole": null,
+    "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,
     "emailScore": 35,
     "targetEmail": "info@fratifta.it",
@@ -14,7 +14,11 @@
     "vatNumber": "02820000350",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=FTA%20Frati%20Trattamento%20acque",
     "originalLandingUrl": "https://fratifta.it",
-    "status": "NEW"
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<7e591445-b16e-5681-bfff-7b9e850a9469@techpyre.eu>",
+    "threadMessageIds": [
+      "<7e591445-b16e-5681-bfff-7b9e850a9469@techpyre.eu>"
+    ]
   },
   "audit": {
     "originalLcpSeconds": 11.4,

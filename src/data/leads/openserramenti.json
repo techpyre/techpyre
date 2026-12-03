@@ -14,10 +14,11 @@
     "vatNumber": "04017930266",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Open%20-%20Infissi%20e%20Serramenti",
     "originalLandingUrl": "http://www.openserramenti.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<54745da8-7347-7f1d-6174-81736cb6f87b@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<84812e3c-ca7f-2d01-2e6e-08be521a2e2e@techpyre.eu>",
     "threadMessageIds": [
-      "<54745da8-7347-7f1d-6174-81736cb6f87b@techpyre.eu>"
+      "<54745da8-7347-7f1d-6174-81736cb6f87b@techpyre.eu>",
+      "<84812e3c-ca7f-2d01-2e6e-08be521a2e2e@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03013780980",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=MHS%20Material%20Handling%20Solutions%20S.r.l.",
     "originalLandingUrl": "https://mhs.srl",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<935a3394-8b63-d6a1-eed7-f49b8c0740bd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<fb24d761-1fe6-3a6a-fe19-4439a936ad1d@techpyre.eu>",
     "threadMessageIds": [
-      "<935a3394-8b63-d6a1-eed7-f49b8c0740bd@techpyre.eu>"
+      "<935a3394-8b63-d6a1-eed7-f49b8c0740bd@techpyre.eu>",
+      "<fb24d761-1fe6-3a6a-fe19-4439a936ad1d@techpyre.eu>"
     ]
   },
   "audit": {

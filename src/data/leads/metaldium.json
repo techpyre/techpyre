@@ -14,10 +14,11 @@
     "vatNumber": "01072470774",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=METALDIUM%20SRL",
     "originalLandingUrl": "https://www.metaldium.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ae5d85ea-e69d-22f6-dc81-2281459d8365@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<11ca7937-48c8-21b3-badc-6c8e94b8cc1a@techpyre.eu>",
     "threadMessageIds": [
-      "<ae5d85ea-e69d-22f6-dc81-2281459d8365@techpyre.eu>"
+      "<ae5d85ea-e69d-22f6-dc81-2281459d8365@techpyre.eu>",
+      "<11ca7937-48c8-21b3-badc-6c8e94b8cc1a@techpyre.eu>"
     ]
   },
   "audit": {

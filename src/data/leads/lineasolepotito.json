@@ -14,10 +14,11 @@
     "vatNumber": "03397500962",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Linea%20Sole%20Potito%20s.r.l.",
     "originalLandingUrl": "https://www.lineasolepotito.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7bea2300-0f31-a0b2-1a1a-83df81a1b40b@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9eaed6d9-d1d7-0f54-2dd7-087ba5b7df2b@techpyre.eu>",
     "threadMessageIds": [
-      "<7bea2300-0f31-a0b2-1a1a-83df81a1b40b@techpyre.eu>"
+      "<7bea2300-0f31-a0b2-1a1a-83df81a1b40b@techpyre.eu>",
+      "<9eaed6d9-d1d7-0f54-2dd7-087ba5b7df2b@techpyre.eu>"
     ]
   },
   "audit": {

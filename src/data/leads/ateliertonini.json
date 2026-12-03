@@ -14,10 +14,11 @@
     "vatNumber": "02378830265",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Tonini",
     "originalLandingUrl": "https://www.ateliertonini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<17443df2-0eeb-2695-886c-f2f9a95b5c82@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<8464b5eb-80bc-0ef9-bd94-52df45b1c110@techpyre.eu>",
     "threadMessageIds": [
-      "<17443df2-0eeb-2695-886c-f2f9a95b5c82@techpyre.eu>"
+      "<17443df2-0eeb-2695-886c-f2f9a95b5c82@techpyre.eu>",
+      "<8464b5eb-80bc-0ef9-bd94-52df45b1c110@techpyre.eu>"
     ]
   },
   "audit": {

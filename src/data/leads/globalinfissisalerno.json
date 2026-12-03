@@ -14,10 +14,11 @@
     "vatNumber": "04331580656",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Global%20Infissi",
     "originalLandingUrl": "http://www.globalinfissisalerno.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<fdee183c-4255-76f8-9f5e-4f21ad5f6872@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<6fa0a36e-076a-f1fc-0113-2a8ef4d54fd1@techpyre.eu>",
     "threadMessageIds": [
-      "<fdee183c-4255-76f8-9f5e-4f21ad5f6872@techpyre.eu>"
+      "<fdee183c-4255-76f8-9f5e-4f21ad5f6872@techpyre.eu>",
+      "<6fa0a36e-076a-f1fc-0113-2a8ef4d54fd1@techpyre.eu>"
     ]
   },
   "audit": {

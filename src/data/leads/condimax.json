@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Condimax",
     "originalLandingUrl": "https://www.condimax.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<e5267c56-4567-24bf-2e41-080fae7aeb3a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<8102b604-7073-d598-9f85-9f7aacfdb675@techpyre.eu>",
     "threadMessageIds": [
-      "<e5267c56-4567-24bf-2e41-080fae7aeb3a@techpyre.eu>"
+      "<e5267c56-4567-24bf-2e41-080fae7aeb3a@techpyre.eu>",
+      "<8102b604-7073-d598-9f85-9f7aacfdb675@techpyre.eu>"
     ]
   },
   "audit": {

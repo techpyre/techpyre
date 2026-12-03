@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Italia%20Infissi",
     "originalLandingUrl": "https://www.italiainfissi.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0c427641-b5ea-dad5-99a3-c76d23dcfe30@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a60af6d2-b58e-985d-6bc2-06de6fa968ad@techpyre.eu>",
     "threadMessageIds": [
-      "<0c427641-b5ea-dad5-99a3-c76d23dcfe30@techpyre.eu>"
+      "<0c427641-b5ea-dad5-99a3-c76d23dcfe30@techpyre.eu>",
+      "<a60af6d2-b58e-985d-6bc2-06de6fa968ad@techpyre.eu>"
     ]
   },
   "audit": {

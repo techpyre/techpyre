@@ -14,10 +14,11 @@
     "vatNumber": "04922570231",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Wind%C3%B2%20srl",
     "originalLandingUrl": "http://www.windostore.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<eb1e3d7c-1fd5-b4b5-2de0-97c55b894062@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<4171fe24-07b6-4f15-1c48-0cc897fa1c12@techpyre.eu>",
     "threadMessageIds": [
-      "<eb1e3d7c-1fd5-b4b5-2de0-97c55b894062@techpyre.eu>"
+      "<eb1e3d7c-1fd5-b4b5-2de0-97c55b894062@techpyre.eu>",
+      "<4171fe24-07b6-4f15-1c48-0cc897fa1c12@techpyre.eu>"
     ]
   },
   "audit": {
