@@ -2,6 +2,7 @@ import fs from "fs";
 import path from "path";
 import { execFileSync } from "child_process";
 import { encodeRgbaPng, parsePngRgba } from "./pngCodec.mjs";
+import { safePublicFetch } from "./netSafety";
 
 export interface PngAnalysisResult {
   width: number;
@@ -392,19 +393,19 @@ export async function downloadAndNormalizeRasterAsset(
 
   let rawBuf: Buffer;
   try {
-    const res = await fetch(url, {
+    const { res, bodyBuffer } = await safePublicFetch(url, {
       headers: {
         "User-Agent":
           "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15",
         Accept: "image/avif,image/webp,image/png,image/jpeg,*/*",
       },
-      redirect: "follow",
       signal: AbortSignal.timeout(7000),
+      maxBytes: 8 * 1024 * 1024,
     });
     if (!res.ok) return { ok: false };
     const ct = (res.headers.get("content-type") || "").toLowerCase();
     if (ct.includes("text/html") || ct.includes("svg")) return { ok: false };
-    rawBuf = Buffer.from(await res.arrayBuffer());
+    rawBuf = bodyBuffer;
   } catch {
     return { ok: false };
   }

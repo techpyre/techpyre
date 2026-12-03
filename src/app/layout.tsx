@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { EB_Garamond, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { siteContent } from "@/config/siteContent";
+import MotionProvider from "@/components/ui/MotionProvider";
 
 /**
  * CONFIGURAZIONE FONT GLOBALI (EDITORIALE & UMANISTA, ZERO FONT ROBOTICI)
@@ -12,14 +13,14 @@ const serifFont = EB_Garamond({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
-  variable: "--font-serif",
+  variable: "--font-eb-garamond",
   display: "swap",
 });
 
 const sansFont = Plus_Jakarta_Sans({
   subsets: ["latin"],
   weight: ["400", "500", "600", "700"],
-  variable: "--font-sans",
+  variable: "--font-plus-jakarta",
   display: "swap",
 });
 
@@ -129,7 +130,7 @@ export default function RootLayout({
         />
       </head>
       <body className="font-sans antialiased bg-[#F8F7F4] text-[#14181F] selection:bg-[#B8860B]/20 selection:text-[#0B1E36]">
-        {children}
+        <MotionProvider>{children}</MotionProvider>
       </body>
     </html>
   );

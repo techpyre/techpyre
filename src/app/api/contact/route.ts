@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { siteContent } from "@/config/siteContent";
+import { getTrustedClientIp } from "@/lib/netSafety";
 import { ContactApiResponse, ContactPayload } from "@/types/content";
 
 function escapeHtml(str: string): string {
@@ -79,10 +80,7 @@ function getTransporter(host: string, port: number, user: string, pass: string) 
 
 export async function POST(request: NextRequest): Promise<NextResponse<ContactApiResponse>> {
   try {
-    const ip =
-      request.headers.get("x-forwarded-for")?.split(",")[0]?.trim() ||
-      request.headers.get("x-real-ip") ||
-      "127.0.0.1";
+    const ip = getTrustedClientIp(request.headers);
 
     if (isRateLimited(ip)) {
       return NextResponse.json(
@@ -94,7 +92,22 @@ export async function POST(request: NextRequest): Promise<NextResponse<ContactAp
       );
     }
 
-    const body = (await request.json()) as Partial<ContactPayload>;
+    let body: Partial<ContactPayload>;
+    try {
+      const parsed = (await request.json()) as unknown;
+      if (typeof parsed !== "object" || parsed === null || Array.isArray(parsed)) {
+        return NextResponse.json(
+          { success: false, message: "Formato della richiesta non valido." },
+          { status: 400 }
+        );
+      }
+      body = parsed as Partial<ContactPayload>;
+    } catch {
+      return NextResponse.json(
+        { success: false, message: "Formato della richiesta non valido." },
+        { status: 400 }
+      );
+    }
     const { name, company, contact, service, message, website } = body;
 
     // Honeypot anti-spam: se un bot compila il campo nascosto 'website', rispondi 200 senza inviare email
@@ -278,6 +291,7 @@ Inviato tramite ${siteContent.brand.name} Contact Form
       { status: 200 }
     );
   } catch (error) {
+    cachedTransporter?.close();
     cachedTransporter = null;
     console.error(`[${siteContent.brand.name} API Error]:`, error);
     return NextResponse.json(

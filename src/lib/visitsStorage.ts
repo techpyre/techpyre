@@ -151,7 +151,9 @@ export function recordDemoVisit(params: {
   const { device, deviceType } = parseDeviceFromUA(userAgent);
   
   const screenStr = screenWidth && screenHeight ? `${screenWidth}x${screenHeight}` : "N/D";
-  const cleanIp = ip.includes(":") ? ip : ip.split(".").map((part, i) => (i >= 2 ? "xxx" : part)).join(".");
+  const cleanIp = ip.includes(":")
+    ? `${ip.split(":").slice(0, 3).join(":")}::xxxx`
+    : ip.split(".").map((part, i) => (i >= 2 ? "xxx" : part)).join(".");
   
   const newVisit: DemoVisitEvent = {
     id: `vis_${Date.now()}_${Math.random().toString(36).substring(2, 7)}`,
@@ -162,7 +164,7 @@ export function recordDemoVisit(params: {
     referrer: referrer || "diretto / email",
     screen: screenStr,
     ip: cleanIp,
-    userAgent,
+    userAgent: userAgent.slice(0, 300),
     isFirstVisit,
     ...(eventType ? { eventType } : {}),
   };

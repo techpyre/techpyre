@@ -9,6 +9,16 @@ export async function POST(request: Request) {
   }
 
   try {
+    let body: unknown;
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json({ error: "Payload JSON non valido" }, { status: 400 });
+    }
+    if (typeof body !== "object" || body === null || Array.isArray(body)) {
+      return NextResponse.json({ error: "Payload non valido" }, { status: 400 });
+    }
+
     const {
       slug,
       isFollowUp,
@@ -17,19 +27,28 @@ export async function POST(request: Request) {
       customSubject,
       customBody,
       bypassBusinessHours,
-    } = await request.json();
-    if (!slug) {
+    } = body as Record<string, unknown>;
+    if (typeof slug !== "string" || !slug.trim()) {
       return NextResponse.json({ error: "Slug lead mancante" }, { status: 400 });
     }
 
+    let parsedStep: 1 | 2 | 3 | 4 | undefined;
+    if (stepNumber !== undefined && stepNumber !== null && stepNumber !== "") {
+      const n = Number(stepNumber);
+      if (n !== 1 && n !== 2 && n !== 3 && n !== 4) {
+        return NextResponse.json({ error: "Step non valido (ammessi 1-4)." }, { status: 400 });
+      }
+      parsedStep = n;
+    }
+
     const result = await sendLeadOutreach({
-      slug,
+      slug: slug.trim(),
       isFollowUp: Boolean(isFollowUp),
-      stepNumber: stepNumber ? (Number(stepNumber) as 1 | 2 | 3 | 4) : undefined,
+      stepNumber: parsedStep,
       user,
-      customRecipient,
-      customSubject,
-      customBody,
+      customRecipient: typeof customRecipient === "string" ? customRecipient : undefined,
+      customSubject: typeof customSubject === "string" ? customSubject : undefined,
+      customBody: typeof customBody === "string" ? customBody : undefined,
       bypassBusinessHoursCheck: Boolean(bypassBusinessHours),
     });
 

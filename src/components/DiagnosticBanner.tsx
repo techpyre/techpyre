@@ -14,13 +14,13 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
 
   return (
     <div className="bg-[#101214] text-zinc-200 border-b border-zinc-800/90 sticky top-0 z-50 text-xs font-sans">
-      {/* Versione Mobile Compatta (Altezza Fissa 34px · Singola Riga) */}
-      <div className="demo-container h-[34px] sm:hidden flex items-center justify-between gap-2 text-[11px] whitespace-nowrap overflow-hidden">
+      {/* Versione Mobile Compatta */}
+      <div className="demo-container min-h-[38px] py-1 sm:hidden flex items-center justify-between gap-2 text-[11px]">
         <div className="flex items-center gap-1.5 min-w-0 flex-1 overflow-hidden">
           <span className="px-1.5 py-0.5 rounded text-[9px] font-bold bg-amber-500/15 text-amber-400 border border-amber-500/30 uppercase tracking-wide shrink-0">
             Audit
           </span>
-          <div className="flex items-center gap-1 font-mono text-[11px] shrink-0">
+          <div className="flex items-center gap-1 font-mono text-[11px] tabular-nums shrink-0">
             <span className="text-amber-400 font-semibold">{data.audit.originalLcpSeconds}s</span>
             <span className="text-zinc-600">→</span>
             <span className="text-emerald-400 font-bold flex items-center">
@@ -37,7 +37,9 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
           whileTap={{ scale: 0.95 }}
           type="button"
           onClick={() => setExpanded((prev) => !prev)}
-          className="inline-flex items-center gap-1 px-2 py-0.5 rounded bg-zinc-800/90 hover:bg-zinc-700 text-zinc-200 border border-zinc-700/60 text-[10px] font-medium shrink-0 cursor-pointer"
+          aria-expanded={expanded}
+          aria-controls="diagnostic-banner-panel"
+          className="inline-flex items-center gap-1 px-2.5 py-1.5 min-h-[28px] rounded bg-zinc-800/90 hover:bg-zinc-700 text-zinc-200 border border-zinc-700/60 text-[10px] font-medium shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
         >
           <span>Note ({data.audit.threeCriticalFlaws.length})</span>
           {expanded ? (
@@ -48,8 +50,8 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
         </motion.button>
       </div>
 
-      {/* Versione Desktop / Tablet (Altezza Fissa 38px · Anti-Wrap su tutte le risoluzioni) */}
-      <div className="demo-container h-[38px] hidden sm:flex items-center justify-between gap-3 whitespace-nowrap overflow-hidden">
+      {/* Versione Desktop / Tablet */}
+      <div className="demo-container min-h-[40px] py-1.5 hidden sm:flex items-center justify-between gap-3">
         <div className="flex items-center gap-2 min-w-0 flex-1 overflow-hidden">
           <span className="px-2 py-0.5 rounded text-[10px] font-semibold bg-zinc-800/90 text-zinc-300 border border-zinc-700/60 uppercase tracking-wider shrink-0">
             <span className="hidden md:inline">Diagnosi Architetturale B2B</span>
@@ -68,7 +70,7 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
           <div className="flex items-center gap-1.5 sm:gap-2 text-[11px]">
             <span className="text-zinc-400">
               <span className="hidden md:inline">Sito attuale: </span>
-              <strong className="text-amber-400 font-semibold font-mono">
+              <strong className="text-amber-400 font-semibold font-mono tabular-nums">
                 {data.audit.originalLcpSeconds}s
               </strong>
             </span>
@@ -76,7 +78,7 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
             <span className="text-zinc-300">
               <span className="hidden md:inline">Ecosistema TechPYRE: </span>
               <span className="md:hidden">TechPYRE: </span>
-              <strong className="text-emerald-400 font-semibold font-mono">
+              <strong className="text-emerald-400 font-semibold font-mono tabular-nums">
                 0.3s
               </strong>
             </span>
@@ -86,7 +88,9 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
             whileTap={{ scale: 0.97 }}
             type="button"
             onClick={() => setExpanded((prev) => !prev)}
-            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-zinc-800/90 hover:bg-zinc-700/90 text-zinc-200 border border-zinc-700/50 transition-colors text-[11px] font-medium cursor-pointer shrink-0"
+            aria-expanded={expanded}
+            aria-controls="diagnostic-banner-panel"
+            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-zinc-800/90 hover:bg-zinc-700/90 text-zinc-200 border border-zinc-700/50 transition-colors text-[11px] font-medium cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
           >
             <span>Diagnosi Flussi ({data.audit.threeCriticalFlaws.length})</span>
             {expanded ? (
@@ -101,6 +105,7 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
       <AnimatePresence>
         {expanded && (
           <motion.div
+            id="diagnostic-banner-panel"
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
@@ -110,7 +115,7 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
             <div className="demo-container py-4 sm:py-5 grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 items-start">
               <div className="md:col-span-5 space-y-1.5">
                 <div className="text-zinc-400 font-medium text-[11px]">
-                  Pagina / Campagna analizzata (Next.js · Server-Side · CRM)
+                  Pagina analizzata (Next.js · Server-Side · CRM)
                 </div>
                 <p className="text-white font-semibold text-xs sm:text-sm leading-snug">
                   &ldquo;{data.audit.activeAdHeadline}&rdquo;
@@ -122,7 +127,7 @@ export default function DiagnosticBanner({ data }: DiagnosticBannerProps) {
 
               <div className="md:col-span-7 space-y-1.5 md:border-l md:border-zinc-800 md:pl-6">
                 <div className="text-zinc-400 font-medium text-[11px]">
-                  3 criticità economiche e tecniche risolte in questa architettura (da 900€ a corpo · 0 canoni)
+                  {data.audit.threeCriticalFlaws.length} criticità tecniche ed economiche risolte in questa architettura (da 900€ a corpo · 0 canoni)
                 </div>
                 <ol className="space-y-1.5 text-zinc-300 text-[11px] sm:text-xs list-decimal list-inside">
                   {data.audit.threeCriticalFlaws.map((flaw, idx) => (

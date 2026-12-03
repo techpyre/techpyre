@@ -8,6 +8,7 @@ import {
   analyzeRasterHeroFile,
   downloadAndNormalizeRasterAsset,
 } from "./logoProcessor";
+import { assertSafePublicUrl, safePublicFetch } from "./netSafety";
 
 export type LeadArchetype = LeadConfig["archetype"];
 
@@ -337,7 +338,9 @@ function stripTags(html: string): string {
 function resolveUrl(baseUrl: string, relativeOrAbsolute?: string): string | null {
   try {
     if (!relativeOrAbsolute || relativeOrAbsolute.startsWith("data:")) return null;
-    return new URL(relativeOrAbsolute, baseUrl).href;
+    const u = new URL(relativeOrAbsolute, baseUrl);
+    if (u.protocol !== "http:" && u.protocol !== "https:") return null;
+    return u.href;
   } catch {
     return null;
   }
@@ -655,11 +658,23 @@ export const HARD_BLOCKED_EMAIL_PREFIXES = [
   "fatturazione",
   "fornitori",
   "acquisti",
+  "ufficioacquisti",
+  "ordini",
+  "ufficiomanutenzione",
+  "manutenzione",
+  "magazzino",
+  "ricambi",
+  "contabilita",
+  "pagamenti",
+  "tesoreria",
+  "spedizioni",
   "curriculum",
   "cv",
   "jobs",
   "carriere",
   "hr",
+  "personale",
+  "ufficiopersonale",
   "lavoraconnoi",
   "webmaster",
   "postmaster",
@@ -667,38 +682,99 @@ export const HARD_BLOCKED_EMAIL_PREFIXES = [
   "reclami",
   "clienti",
   "servizioclienti",
+  "garante",
+  "protocollo",
+  "urp",
 ];
 
 const EMAIL_LOCAL_PART_BLACKLIST = HARD_BLOCKED_EMAIL_PREFIXES;
 
-const PLACEHOLDER_EMAIL_DOMAINS = [
-  "pec.",
-  "legalmail.",
-  "arubapec.",
-  "postecert.",
-  "paginegialle.",
-  "esempio.",
-  "example.",
-  "domain.",
-  "dominio.",
-  "azienda.",
-  "tuodominio.",
-  "tuosito.",
-  "sito.",
-  "yourcompany.",
+const SHORT_EXACT_BLOCKED_TOKENS = new Set([
+  "cv",
+  "hr",
+  "pec",
+  "dpo",
+  "urp",
+  "help",
+  "gdpr",
+  "jobs",
+]);
+
+export const PEC_EMAIL_DOMAIN_REGEX =
+  /(?:^|\.)(?:pec[a-z0-9-]*|legalmail|arubapec|postecert|telecompost|sicurezzapostale|registerpec|namirialpec|infocert|certmail|pecimprese|mypec|gigapec|interfreepec)\./i;
+
+const EXACT_BLOCKED_EMAIL_DOMAINS = new Set([
+  "paginegialle.it",
+  "esempio.it",
+  "esempio.com",
+  "example.com",
+  "example.it",
+  "example.org",
+  "domain.com",
+  "domain.it",
+  "dominio.it",
+  "dominio.com",
+  "azienda.it",
+  "azienda.com",
+  "tuodominio.it",
+  "tuodominio.com",
+  "tuosito.it",
+  "tuosito.com",
+  "sito.it",
+  "yourcompany.com",
   "test.com",
+  "test.it",
   "rossi.com",
   "doe.com",
-  "mailservice.",
+  "mailservice.it",
+  "mailservice.com",
   "email.com",
   "email.it",
   "mail.it",
   "mail.com",
+  "miamail.it",
+  "miamail.com",
+  "tuamail.it",
+  "tuamail.com",
+  "sentry.io",
+  "wix.com",
+  "wixpress.com",
+  "wordpress.com",
+  "prestashop.com",
+  "gpdp.it",
+  "garanteprivacy.it",
+  "iubenda.com",
+  "cookiebot.com",
+  "complianz.io",
+  "privacylab.it",
+  "bhosting.it",
+  "aruba.it",
+  "register.it",
+  "netsons.com",
+  "siteground.com",
+  "agcom.it",
+  "agcm.it",
+  "gov.it",
+  "inps.it",
+  "agenziaentrate.it",
+  "gdf.it",
+  "poliziadistato.it",
+  "camera.it",
+  "ec.europa.eu",
+]);
+
+const PLACEHOLDER_EMAIL_DOMAIN_PREFIXES = [
+  "esempio.",
+  "example.",
+  "domain.",
+  "dominio.",
+  "tuodominio.",
+  "tuosito.",
+  "yourcompany.",
+  "mailservice.",
   "miamail.",
-  "tuamail",
-  "sentry",
-  "wix",
-  "prestashop",
+  "tuamail.",
+  "garanteprivacy.",
 ];
 
 const PLACEHOLDER_EMAIL_LOCALS = new Set([
@@ -718,6 +794,20 @@ const PLACEHOLDER_EMAIL_LOCALS = new Set([
   "nome.cognome",
   "name.surname",
 ]);
+
+export function isBlockedEmailDomain(rawDomain: string): boolean {
+  const domainPart = (rawDomain || "").trim().toLowerCase().replace(/^www\./, "");
+  if (!domainPart) return true;
+  if (PEC_EMAIL_DOMAIN_REGEX.test(domainPart)) return true;
+  if (EXACT_BLOCKED_EMAIL_DOMAINS.has(domainPart)) return true;
+  for (const blocked of EXACT_BLOCKED_EMAIL_DOMAINS) {
+    if (domainPart.endsWith(`.${blocked}`)) return true;
+  }
+  if (PLACEHOLDER_EMAIL_DOMAIN_PREFIXES.some((prefix) => domainPart.startsWith(prefix))) {
+    return true;
+  }
+  return false;
+}
 
 /**
  * Normalizza una stringa email candidata decodificando eventuali spazi URL-encoded.
@@ -758,9 +848,8 @@ export function isHardBlockedEmail(rawEmail: string): boolean {
     return true;
   }
 
-  const isPublicOrPlaceholderDomain =
-    PLACEHOLDER_EMAIL_DOMAINS.some((bad) => domainPart.includes(bad)) ||
-    FREE_MAIL_DOMAINS.has(domainPart);
+  const domainBlocked = isBlockedEmailDomain(domainPart);
+  const isPublicOrPlaceholderDomain = domainBlocked || FREE_MAIL_DOMAINS.has(domainPart);
   const isFictionalMarioRossi =
     (localPart === "mario.rossi" ||
       localPart === "mario-rossi" ||
@@ -768,22 +857,24 @@ export function isHardBlockedEmail(rawEmail: string): boolean {
       localPart === "mario") &&
     isPublicOrPlaceholderDomain;
 
-  if (
-    PLACEHOLDER_EMAIL_DOMAINS.some((bad) => domainPart.includes(bad)) ||
-    PLACEHOLDER_EMAIL_LOCALS.has(localPart) ||
-    isFictionalMarioRossi
-  ) {
+  if (domainBlocked || PLACEHOLDER_EMAIL_LOCALS.has(localPart) || isFictionalMarioRossi) {
     return true;
   }
 
-  return HARD_BLOCKED_EMAIL_PREFIXES.some(
-    (bad) =>
+  const localTokens = localPart.split(/[._+-]+/).filter(Boolean);
+  return HARD_BLOCKED_EMAIL_PREFIXES.some((bad) => {
+    if (SHORT_EXACT_BLOCKED_TOKENS.has(bad)) {
+      return localPart === bad || localTokens.includes(bad);
+    }
+    return (
       localPart === bad ||
       localPart.startsWith(`${bad}.`) ||
       localPart.startsWith(`${bad}_`) ||
       localPart.startsWith(`${bad}-`) ||
+      localTokens.includes(bad) ||
       localPart.includes(bad)
-  );
+    );
+  });
 }
 
 const GENERIC_INBOX_PREFIXES = new Set([
@@ -852,6 +943,15 @@ const FREE_MAIL_DOMAINS = new Set([
   "yahoo.it",
   "yahoo.com",
   "icloud.com",
+  "inwind.it",
+]);
+
+const LEGACY_CONSUMER_WEBMAIL_DOMAINS = new Set([
+  "libero.it",
+  "virgilio.it",
+  "alice.it",
+  "tin.it",
+  "tiscali.it",
   "inwind.it",
 ]);
 
@@ -939,18 +1039,36 @@ export function selectBestDecisionMakerEmail(
           cleanRoot.length >= 4 &&
           (candRoot.includes(cleanRoot) || cleanRoot.includes(candRoot))));
 
-    // +30 pt se il dominio dell'email coincide col dominio del sito aziendale (penalizza domini terzi/web agency non correlati)
+    // +30 pt se il dominio dell'email coincide col dominio del sito aziendale.
+    // Scarta categoricamente domini esterni non correlati (es. garante@gpdp.it, bhosting.it, web agency nel footer).
     if (isSameOrRelatedCompanyDomain) {
       score += 30;
+    } else if (LEGACY_CONSUMER_WEBMAIL_DOMAINS.has(domainPart)) {
+      score -= 25;
     } else if (FREE_MAIL_DOMAINS.has(domainPart)) {
-      score -= 10;
+      score -= 8;
     } else if (cleanCompanyDomain) {
-      score -= 45;
+      continue;
     }
 
     const domainRoot = cleanCompanyDomain.split(".")[0];
-    if (domainRoot && domainRoot.length >= 4 && localPart.includes(domainRoot)) {
+    const localBrandTokens = localPart
+      .split(/[._+-]+/)
+      .filter((t) => t.length >= 5 && !GENERIC_INBOX_PREFIXES.has(t));
+    const matchesCompanyRoot =
+      Boolean(domainRoot && domainRoot.length >= 4) &&
+      (localPart.includes(domainRoot) ||
+        localBrandTokens.some((tok) => domainRoot.includes(tok)));
+    if (matchesCompanyRoot) {
       score += 20;
+    }
+
+    // Penalizza alias composti di sotto-sedi/impianti (es. info.sparkasse-arena@seab.bz.it)
+    if (
+      localPart.startsWith("info.") &&
+      !ITALIAN_FIRST_NAMES.has(localPart.slice(5).split(".")[0] || "")
+    ) {
+      score -= 18;
     }
 
     const dotParts = localPart.split(".");
@@ -1565,7 +1683,6 @@ export function buildMultiStepOutreach({
   decisionMaker,
   isGenericInbox,
   estimatedMobileLcpSeconds,
-  renderBlockingScripts,
   runsAds,
   archetype,
   existingEmailSubject,
@@ -1575,7 +1692,7 @@ export function buildMultiStepOutreach({
   decisionMaker: { fullName: string | null; firstName: string | null; role: string | null };
   isGenericInbox: boolean;
   estimatedMobileLcpSeconds: number;
-  renderBlockingScripts: number;
+  renderBlockingScripts?: number;
   runsAds: boolean;
   archetype?: LeadConfig["archetype"];
   existingEmailSubject?: string;
@@ -1761,10 +1878,10 @@ export function migrateOldLeadConfig(
     changed = true;
   }
 
-  // 0. Decodifica entità HTML residue e rimozione caratteri problematici (es. &#8211;, &rsquo;, ·)
+  // 0. Decodifica entità HTML residue e rimozione punteggiatura anomala (es. Cab s.r.l.., Riparazione Casa .)
   if (lead.meta.companyName) {
-    const decodedCompany = decodeHtmlEntities(lead.meta.companyName).replace(/\s+/g, " ").trim();
-    if (decodedCompany !== lead.meta.companyName) {
+    const decodedCompany = normalizeCompanyNamePunctuation(decodeHtmlEntities(lead.meta.companyName));
+    if (decodedCompany && decodedCompany !== lead.meta.companyName) {
       lead.meta.companyName = decodedCompany;
       changed = true;
     }
@@ -1824,6 +1941,10 @@ export function migrateOldLeadConfig(
   // 2. Re-scoring dell'indirizzo email e verifica Hard Blacklist
   const companyDomain = lead.meta.originalLandingUrl || "";
   const scored = selectBestDecisionMakerEmail(rawEmails, companyDomain);
+  const currentStatus = lead.meta.status || "NEW";
+  const hasManualEmailOverride =
+    Boolean(lead.meta.notes && /sostituita email|reindirizzato|autoresponder|bounce/i.test(lead.meta.notes)) ||
+    currentStatus !== "NEW";
 
   if (isHardBlockedEmail(lead.meta.targetEmail)) {
     if (scored.bestEmail && !isHardBlockedEmail(scored.bestEmail)) {
@@ -1833,10 +1954,11 @@ export function migrateOldLeadConfig(
       lead.meta.emailScore = scored.score;
       changed = true;
     } else {
-      // Nessuna email valida superstite: metti il lead in INVALID_TICKET_INBOX
+      // Nessuna email valida superstite: metti il lead in INVALID_TICKET_INBOX (MAI sovrascrivere HOT_LEAD o BLACKLISTED!)
       if (
-        lead.meta.status !== "INVALID_TICKET_INBOX" &&
-        lead.meta.status !== "BLACKLISTED"
+        currentStatus !== "INVALID_TICKET_INBOX" &&
+        currentStatus !== "BLACKLISTED" &&
+        currentStatus !== "HOT_LEAD"
       ) {
         lead.meta.status = "INVALID_TICKET_INBOX";
         lead.meta.emailScore = 0;
@@ -1844,14 +1966,19 @@ export function migrateOldLeadConfig(
       }
     }
   } else if (scored.bestEmail) {
-    if (
-      scored.bestEmail !== lead.meta.targetEmail ||
-      lead.meta.isGenericInbox === undefined ||
-      lead.meta.emailScore === undefined
-    ) {
+    const canReplaceValidEmail = !hasManualEmailOverride && scored.bestEmail !== lead.meta.targetEmail;
+    if (canReplaceValidEmail) {
       lead.meta.targetEmail = scored.bestEmail;
       lead.meta.isGenericInbox = scored.isGeneric;
       lead.meta.emailScore = scored.score;
+      changed = true;
+    } else if (
+      lead.meta.isGenericInbox === undefined ||
+      lead.meta.emailScore === undefined
+    ) {
+      const currentScore = selectBestDecisionMakerEmail([lead.meta.targetEmail], companyDomain);
+      lead.meta.isGenericInbox = currentScore.isGeneric;
+      lead.meta.emailScore = currentScore.score;
       changed = true;
     }
   }
@@ -2308,14 +2435,31 @@ export async function discoverItalianBusinesses(
   const pgSearchUrls = where
     ? [
         `https://www.paginegialle.it/ricerca/${encodeURIComponent(what)}/${encodeURIComponent(where)}`,
+        `https://www.paginegialle.it/ricerca/${encodeURIComponent(what)}/${encodeURIComponent(where)}/p-2`,
+        `https://www.paginegialle.it/ricerca/${encodeURIComponent(what)}/${encodeURIComponent(where)}/p-3`,
         `https://www.paginegialle.it/ricerca/${encodeURIComponent(trimmed)}`,
       ]
-    : [`https://www.paginegialle.it/ricerca/${encodeURIComponent(trimmed)}`];
+    : [
+        `https://www.paginegialle.it/ricerca/${encodeURIComponent(trimmed)}`,
+        `https://www.paginegialle.it/ricerca/${encodeURIComponent(trimmed)}/p-2`,
+      ];
+
+  const existingLeadSlugs = new Set<string>();
+  try {
+    const leadsDir = path.join(process.cwd(), "src", "data", "leads");
+    if (fs.existsSync(/*turbopackIgnore: true*/ leadsDir)) {
+      for (const f of fs.readdirSync(/*turbopackIgnore: true*/ leadsDir)) {
+        if (f.endsWith(".json")) existingLeadSlugs.add(f.slice(0, -5));
+      }
+    }
+  } catch {
+    // ignore
+  }
 
   const pgDetailUrls: string[] = [];
 
   for (const pgUrl of pgSearchUrls) {
-    if (pgDetailUrls.length >= limit * 3) break;
+    if (pgDetailUrls.length >= limit * 4) break;
     try {
       const res = await fetch(pgUrl, {
         headers,
@@ -2425,7 +2569,7 @@ export async function discoverItalianBusinesses(
             if (
               candidateDom &&
               !FREE_MAIL_DOMAINS.has(candidateDom) &&
-              !/pec\.|legalmail\.|arubapec\.|postecert\.|paginegialle\./i.test(candidateDom)
+              !isBlockedEmailDomain(candidateDom)
             ) {
               proprietaryEmailDomain = candidateDom;
             }
@@ -2504,6 +2648,11 @@ export async function discoverItalianBusinesses(
             hostKey.includes("paginegialle.it") ||
             EXCLUDED_DOMAINS.some((ex) => hostKey.includes(ex))
           ) {
+            return null;
+          }
+
+          const candidateSlug = slugifyDomain(hostKey);
+          if (!candidateSlug || candidateSlug.length < 3 || existingLeadSlugs.has(candidateSlug)) {
             return null;
           }
 
@@ -3002,6 +3151,57 @@ function isCleanItalianHeadline(str: string): boolean {
   return true;
 }
 
+export function normalizeCompanyNamePunctuation(raw: string): string {
+  let s = decodeHtmlEntities(raw || "").replace(/[—–]/g, "-").trim();
+
+  if (s.includes("|")) {
+    const parts = s
+      .split("|")
+      .map((p) => p.trim())
+      .filter(Boolean);
+    if (parts.length >= 2) {
+      const isGenericServiceSegment = (seg: string) =>
+        /^(?:impianti|verniciatura|vendita|produzione|lavorazioni|installazione|servizi|soluzioni|noleggio|costruzione|riparazione|manutenzione)\b/i.test(
+          seg
+        );
+      const nonGeneric = parts.find((p) => !isGenericServiceSegment(p));
+      s = nonGeneric || parts[0];
+    }
+  }
+
+  s = s
+    .replace(
+      /^(?:[a-z]\s+)?(?:©|\(c\)|copyright)?(?:\s*\d{4}(?:\s*[-/]\s*\d{4})?)?\s*/i,
+      (m) => {
+        // Rimuove prefissi tipo "s 2025 ", "© 2026 ", "Copyright 2025 " ma NON altera parole normali come "S.r.l." o "24h"
+        if (/^(?:©|\(c\)|copyright|[a-z]\s+\d{4}\b|\d{4}\b)/i.test(m.trim())) {
+          return "";
+        }
+        return m;
+      }
+    )
+    .replace(/\b(?:s\.?\s*r\.?\s*l\.?s?)\.{2,}/gi, (m) => m.replace(/\.{2,}$/, "."))
+    .replace(/\b(?:s\.?\s*p\.?\s*a\.?)\.{2,}/gi, (m) => m.replace(/\.{2,}$/, "."))
+    .replace(/\b(?:s\.?\s*n\.?\s*c\.?)\.{2,}/gi, (m) => m.replace(/\.{2,}$/, "."))
+    .replace(/\b(?:s\.?\s*a\.?\s*s\.?)\.{2,}/gi, (m) => m.replace(/\.{2,}$/, "."))
+    .replace(/\.{2,}$/g, ".")
+    .replace(/\s+[.,;:|/-]+$/g, "")
+    .replace(/\s+(?:20[12]\d)\.?$/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+
+  // Se termina con punto isolato dopo parola non sigla/acronimo (es. "Adriatica Impianti.", "Riparazione Casa ."), toglie il punto finale
+  const endsWithAcronymOrLegal =
+    /(?:^|[\s(])(?:[A-Za-z]{1,4}\.){2,}$/i.test(s) ||
+    /\b(?:s\.?r\.?l\.?|s\.?r\.?l\.?s\.?|s\.?p\.?a\.?|s\.?n\.?c\.?|s\.?a\.?s\.?|s\.?s\.?|s\.?u\.?|coop\.?|soc\.?|c\.?|f\.?lli\.?|dott\.?|ing\.?|dr\.?|arch\.?|geom\.?)$/i.test(
+      s
+    );
+  if (s.endsWith(".") && !endsWithAcronymOrLegal) {
+    s = s.replace(/\.+$/, "").trim();
+  }
+  return s;
+}
+
 export function extractCleanCompanyName(opts: {
   slug: string;
   targetUrl?: string;
@@ -3013,24 +3213,40 @@ export function extractCleanCompanyName(opts: {
   const { slug, fallbackName, ogSiteName, pageTitle, html } = opts;
 
   const cleanCandidate = (raw: string): string =>
-    decodeHtmlEntities(raw || "")
-      .replace(/[—–]/g, "-")
-      .replace(
-        /^(?:©|\(c\)|copyright(?:\s+\d{4}(?:\s*[-/]\s*\d{4})?)?|\d{4}(?:\s*[-/]\s*\d{4})?)\s*/gi,
-        ""
-      )
-      .replace(/\b(?:homepage di|benvenuti in|benvenuti su|sito ufficiale di|sito ufficiale)\b/gi, "")
-      .replace(/^https?:\/\/(?:www\.)?/i, "")
-      .replace(/^www\./i, "")
-      .replace(/\s+/g, " ")
-      .trim();
+    normalizeCompanyNamePunctuation(
+      decodeHtmlEntities(raw || "")
+        .replace(/[—–]/g, "-")
+        .replace(
+          /^(?:©|\(c\)|copyright(?:\s+\d{4}(?:\s*[-/]\s*\d{4})?)?|\d{4}(?:\s*[-/]\s*\d{4})?)\s*/gi,
+          ""
+        )
+        .replace(
+          /\b(?:homepage di|benvenuti in|benvenuti su|sito ufficiale di|sito ufficiale)\b/gi,
+          ""
+        )
+        .replace(/^https?:\/\/(?:www\.)?/i, "")
+        .replace(/^www\./i, "")
+    );
 
   const isAcceptableName = (name: string): boolean => {
     if (!name || name.length < 3 || name.length > 44) return false;
-    if (/^(?:copyright|tutti i diritti|all rights|\d{4})$/i.test(name)) return false;
+    // Evita nomi troncati (es. "Ver" da "vermec") rispetto allo slug del dominio
+    if (name.length < 4 && slug.replace(/[^a-z0-9]/gi, "").length >= 5) return false;
+    if (
+      /^(?:copyright|tutti i diritti|all rights?|all right reserved|\d{4})$/i.test(name) ||
+      /\b(?:all rights? reserved|tutti i diritti riservati|powered by|realizzato da|web agency|credits?|innovea|cookie|privacy)\b/i.test(
+        name
+      )
+    ) {
+      return false;
+    }
     if (isBoilerplateTitle(name)) return false;
     if (/\.(?:it|com|eu|net|org|srl\.it)$/i.test(name)) return false;
-    if (/^(?:rulli per|taglio laser|stampaggio|impianti di|produzione di)\b/i.test(name)) {
+    if (
+      /^(?:rulli per|taglio laser|stampaggio|impianti di|produzione di|articoli tecnici|powder coating|surface finishing|vendita e installazione)\b/i.test(
+        name
+      )
+    ) {
       return false;
     }
     return true;
@@ -3300,6 +3516,7 @@ export async function captureFallbackHeroScreenshot(
   let ws: WebSocket | null = null;
 
   try {
+    await assertSafePublicUrl(targetUrl);
     proc = spawn(/*turbopackIgnore: true*/ browserBin, [
       "--headless=new",
       "--disable-gpu",
@@ -3321,9 +3538,20 @@ export async function captureFallbackHeroScreenshot(
           resolve(m[1]);
         }
       });
+      proc?.on("error", (err) => {
+        clearTimeout(timer);
+        reject(err);
+      });
+      proc?.on("exit", (code) => {
+        clearTimeout(timer);
+        reject(new Error(`CDP exit ${code}`));
+      });
     });
 
-    const pagesRes = await fetch(wsUrl.replace("ws://", "http://").split("/devtools")[0] + "/json/list");
+    const pagesRes = await fetch(
+      wsUrl.replace("ws://", "http://").split("/devtools")[0] + "/json/list",
+      { signal: AbortSignal.timeout(6000) }
+    );
     const pages = (await pagesRes.json()) as Array<{ webSocketDebuggerUrl?: string }>;
     const pageWsUrl = pages[0]?.webSocketDebuggerUrl;
     if (!pageWsUrl) return false;
@@ -3336,18 +3564,34 @@ export async function captureFallbackHeroScreenshot(
 
     let msgId = 1;
     const sendCdp = (method: string, params: Record<string, unknown> = {}) =>
-      new Promise<Record<string, unknown>>((resolve) => {
+      new Promise<Record<string, unknown>>((resolve, reject) => {
         const id = msgId++;
+        const cleanup = () => {
+          clearTimeout(timer);
+          ws?.removeEventListener("message", onMsg);
+          ws?.removeEventListener("close", onAbort);
+          ws?.removeEventListener("error", onAbort);
+        };
+        const onAbort = () => {
+          cleanup();
+          reject(new Error(`CDP chiuso durante ${method}`));
+        };
+        const timer = setTimeout(() => {
+          cleanup();
+          reject(new Error(`CDP timeout ${method}`));
+        }, 12000);
         const onMsg = (ev: MessageEvent) => {
           try {
             const parsed = JSON.parse(String(ev.data));
             if (parsed.id === id) {
-              ws?.removeEventListener("message", onMsg);
+              cleanup();
               resolve(parsed.result || {});
             }
           } catch {}
         };
         ws?.addEventListener("message", onMsg);
+        ws?.addEventListener("close", onAbort);
+        ws?.addEventListener("error", onAbort);
         ws?.send(JSON.stringify({ id, method, params }));
       });
 
@@ -4554,6 +4798,40 @@ export async function runAutonomousScout(
     demoUrl: string;
   }> = [];
 
+  // Raccoglie tutte le email già presenti nel DB lead o nello storico invii per evitare duplicati cross-slug
+  const existingLeadEmails = new Set<string>();
+  try {
+    const leadsDir = path.join(process.cwd(), "src", "data", "leads");
+    if (fs.existsSync(/*turbopackIgnore: true*/ leadsDir)) {
+      for (const f of fs.readdirSync(/*turbopackIgnore: true*/ leadsDir)) {
+        if (!f.endsWith(".json")) continue;
+        try {
+          const parsed = JSON.parse(
+            fs.readFileSync(/*turbopackIgnore: true*/ path.join(leadsDir, f), "utf-8")
+          ) as { meta?: { targetEmail?: string } };
+          const em = normalizeEmailCandidate(parsed?.meta?.targetEmail || "");
+          if (em) existingLeadEmails.add(em);
+        } catch {
+          // ignore
+        }
+      }
+    }
+    const histPath = path.join(process.cwd(), "src", "data", "outreach-history.json");
+    if (fs.existsSync(/*turbopackIgnore: true*/ histPath)) {
+      const hist = JSON.parse(fs.readFileSync(/*turbopackIgnore: true*/ histPath, "utf-8")) as Array<{
+        recipient?: string;
+      }>;
+      if (Array.isArray(hist)) {
+        for (const row of hist) {
+          const em = normalizeEmailCandidate(row?.recipient || "");
+          if (em) existingLeadEmails.add(em);
+        }
+      }
+    }
+  } catch {
+    // ignore
+  }
+
   for (const cand of candidates) {
     if (discovered.length >= maxLeads) break;
 
@@ -4589,16 +4867,16 @@ export async function runAutonomousScout(
       // Scarta se il targetUrl fallisce o restituisce HTML insufficiente
       try {
         const start = Date.now();
-        const res = await fetch(targetUrl, {
+        const { res, bodyBuffer } = await safePublicFetch(targetUrl, {
           headers: {
             "User-Agent":
               "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1",
           },
-          redirect: "follow",
           signal: AbortSignal.timeout(7500),
+          maxBytes: 4 * 1024 * 1024,
         });
         if (!res.ok) continue;
-        html = await res.text();
+        html = bodyBuffer.toString("utf-8");
         ttfbMs = Date.now() - start;
       } catch {
         continue;
@@ -4608,7 +4886,8 @@ export async function runAutonomousScout(
         continue;
       }
 
-      // Scraping multi-pagina in parallelo con timeout 3500ms
+      // Scraping multi-pagina in parallelo con timeout 3500ms:
+      // separiamo pagine contatti/chi-siamo da privacy/note-legali per evitare email di terze parti (es. garante@gpdp.it)
       const dynamicInternalLinks = [
         ...html.matchAll(/href=["']([^"'#?]+(?:privacy|informativa|chi-siamo|contatt|azienda|team)[^"'#?]*)["']/gi),
       ]
@@ -4623,54 +4902,87 @@ export async function runAutonomousScout(
         })
         .slice(0, 4);
 
-      const subpagePaths = Array.from(
+      const isLegalPath = (p: string) => /privacy|informativa|note-legali|cookie|legal/i.test(p);
+
+      const contactSubpagePaths = Array.from(
         new Set([
           "/contatti",
           "/chi-siamo",
           "/azienda",
           "/team",
+          ...dynamicInternalLinks.filter((href) => !isLegalPath(href)),
+        ])
+      );
+      const legalSubpagePaths = Array.from(
+        new Set([
           "/privacy-policy",
           "/informativa-privacy",
           "/note-legali",
-          ...dynamicInternalLinks,
+          ...dynamicInternalLinks.filter((href) => isLegalPath(href)),
         ])
       );
-      const subpageResults = await Promise.allSettled(
-        subpagePaths.map(async (subPath) => {
-          const subUrl = new URL(subPath, parsedUrl.origin).href;
-          const subRes = await fetch(subUrl, {
-            headers: {
-              "User-Agent":
-                "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15",
-            },
-            redirect: "follow",
-            signal: AbortSignal.timeout(3500),
-          });
-          if (!subRes.ok) return "";
-          return await subRes.text();
-        })
-      );
 
-      const subpagesHtml = subpageResults
-        .map((r) => (r.status === "fulfilled" ? r.value : ""))
-        .filter((s) => s.length > 100)
-        .join("\n");
+      const fetchSubpages = async (paths: string[]) => {
+        const results = await Promise.allSettled(
+          paths.map(async (subPath) => {
+            const subUrl = new URL(subPath, parsedUrl.origin).href;
+            const { res: subRes, bodyBuffer } = await safePublicFetch(subUrl, {
+              headers: {
+                "User-Agent":
+                  "Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15",
+              },
+              signal: AbortSignal.timeout(3500),
+              maxBytes: 2 * 1024 * 1024,
+            });
+            if (!subRes.ok) return "";
+            return bodyBuffer.toString("utf-8");
+          })
+        );
+        return results
+          .map((r) => (r.status === "fulfilled" ? r.value : ""))
+          .filter((s) => s.length > 100)
+          .join("\n");
+      };
 
-      const combinedHtml = (html + "\n" + subpagesHtml)
-        .replace(/&#64;/g, "@")
-        .replace(/&#46;/g, ".")
-        .replace(/\[at\]/gi, "@");
+      const [contactSubpagesHtml, legalSubpagesHtml] = await Promise.all([
+        fetchSubpages(contactSubpagePaths),
+        fetchSubpages(legalSubpagePaths),
+      ]);
+      const subpagesHtml = [contactSubpagesHtml, legalSubpagesHtml].filter(Boolean).join("\n");
+
+      const decodeEmailEntities = (rawHtml: string) =>
+        rawHtml
+          .replace(/&#64;/g, "@")
+          .replace(/&#46;/g, ".")
+          .replace(/\[at\]/gi, "@");
+
+      const primaryContactHtml = decodeEmailEntities(html + "\n" + contactSubpagesHtml);
+      const legalDecodedHtml = decodeEmailEntities(legalSubpagesHtml);
+      const combinedHtml = primaryContactHtml + "\n" + legalDecodedHtml;
 
       // Scarta e-commerce B2C retail puri e multinazionali/quotate
       if (isUnsuitableB2cOrEnterpriseSite(combinedHtml)) {
         continue;
       }
 
-      // Priorita alle email estratte direttamente dal sito rispetto al fallback
+      // Priorita alle email estratte da home/contatti; dalle pagine privacy/legali ammettiamo SOLO email dello stesso dominio aziendale
       const siteExtractedEmails =
-        combinedHtml.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g) || [];
+        primaryContactHtml.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g) || [];
+      const hostClean = parsedUrl.hostname.replace(/^www\./i, "").toLowerCase();
+      const hostRoot = hostClean.split(".")[0] || "";
+      const legalSameDomainEmails = (
+        legalDecodedHtml.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/g) || []
+      ).filter((em) => {
+        const dom = em.split("@")[1]?.toLowerCase().replace(/^www\./, "") || "";
+        const domRoot = dom.split(".")[0] || "";
+        return (
+          dom === hostClean ||
+          (hostRoot.length >= 4 && (domRoot.includes(hostRoot) || hostRoot.includes(domRoot)))
+        );
+      });
       const orderedRawEmails = [
         ...siteExtractedEmails,
+        ...legalSameDomainEmails,
         ...(cand.fallbackEmail ? [cand.fallbackEmail] : []),
       ];
 
@@ -4684,6 +4996,9 @@ export async function runAutonomousScout(
       }
 
       const targetEmail = emailSelection.bestEmail;
+      if (existingLeadEmails.has(targetEmail)) {
+        continue;
+      }
       const emailDomainToVerify = targetEmail.split("@")[1];
       if (!emailDomainToVerify) continue;
       try {
@@ -4740,6 +5055,12 @@ export async function runAutonomousScout(
       const domBlockingScripts =
         (html.match(/<script(?![^>]*defer)(?![^>]*async)[^>]+src=/gi) || []).length +
         (html.match(/<link[^>]+rel=["']stylesheet["']/gi) || []).length;
+
+      try {
+        await assertSafePublicUrl(targetUrl);
+      } catch {
+        continue;
+      }
 
       const psiMetrics = await fetchPageSpeedMetrics(
         targetUrl,
@@ -4814,6 +5135,14 @@ export async function runAutonomousScout(
       }
 
       if (!finalHeroPath) {
+        // Evita di lasciare asset orfani (es. public/leads/ge-snc/logo.png) quando la demo non viene salvata
+        try {
+          if (fs.existsSync(/*turbopackIgnore: true*/ outDir)) {
+            fs.rmSync(/*turbopackIgnore: true*/ outDir, { recursive: true, force: true });
+          }
+        } catch {
+          // ignore
+        }
         continue;
       }
 
@@ -4984,6 +5313,7 @@ export async function runAutonomousScout(
       };
 
       saveLeadConfig(slug, leadConfig);
+      existingLeadEmails.add(targetEmail);
 
       discovered.push({
         slug,

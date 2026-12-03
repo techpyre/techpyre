@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { siteContent } from "@/config/siteContent";
 
@@ -15,19 +15,56 @@ interface PrivacyModalProps {
  * Consultabile istantaneamente senza abbandonare il flusso di conversione.
  */
 export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
+  const dialogRef = useRef<HTMLDivElement>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const onCloseRef = useRef(onClose);
+
   useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
+
+  useEffect(() => {
+    if (!isOpen) return;
+
+    const previousOverflow = document.body.style.overflow;
+    const previousFocus =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null;
+
+    document.body.style.overflow = "hidden";
+    const rafId = window.requestAnimationFrame(() => {
+      closeButtonRef.current?.focus();
+    });
+
     const handleKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onClose();
+      if (e.key === "Escape") {
+        onCloseRef.current();
+        return;
+      }
+      if (e.key === "Tab" && dialogRef.current) {
+        const focusables = dialogRef.current.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), textarea:not([disabled]), input:not([disabled]), select:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        );
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
     };
-    if (isOpen) {
-      window.addEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = "hidden";
-    }
+
+    window.addEventListener("keydown", handleKeyDown);
     return () => {
+      window.cancelAnimationFrame(rafId);
       window.removeEventListener("keydown", handleKeyDown);
-      document.body.style.overflow = "";
+      document.body.style.overflow = previousOverflow;
+      previousFocus?.focus();
     };
-  }, [isOpen, onClose]);
+  }, [isOpen]);
 
   return (
     <AnimatePresence>
@@ -44,6 +81,7 @@ export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
 
           {/* Finestra di Dialogo */}
           <motion.div
+            ref={dialogRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby="privacy-modal-title"
@@ -56,7 +94,7 @@ export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
             {/* Intestazione */}
             <div className="flex items-start justify-between border-b border-[#E8E2D5] pb-4">
               <div>
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#B8860B] font-sans">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#8F6707] font-sans">
                   INFORMATIVA SULLA PRIVACY & NOTE LEGALI
                 </span>
                 <h3 id="privacy-modal-title" className="font-serif text-xl sm:text-2xl text-[#0B1E36] font-semibold mt-1">
@@ -68,12 +106,13 @@ export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
               </div>
 
               <button
+                ref={closeButtonRef}
                 type="button"
                 onClick={onClose}
-                className="w-8 h-8 rounded-sm bg-white border border-[#E8E2D5] hover:border-[#0B1E36] text-[#0B1E36] flex items-center justify-center font-bold text-sm transition-colors cursor-pointer"
+                className="w-9 h-9 rounded-sm bg-white border border-[#E8E2D5] hover:border-[#0B1E36] text-[#0B1E36] flex items-center justify-center font-bold text-sm transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36]"
                 aria-label="Chiudi informativa privacy"
               >
-                ✕
+                <span aria-hidden="true">✕</span>
               </button>
             </div>
 
@@ -87,7 +126,7 @@ export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
                   Il titolare del trattamento dei dati è <strong>TechPYRE Studio</strong>. Per qualsiasi richiesta, rettifica o cancellazione è possibile scrivere direttamente all&apos;indirizzo email:{" "}
                   <a
                     href={`mailto:${siteContent.brand.contactEmail}`}
-                    className="text-[#B8860B] font-semibold underline hover:text-[#0B1E36]"
+                    className="text-[#8F6707] font-semibold underline hover:text-[#0B1E36]"
                   >
                     {siteContent.brand.contactEmail}
                   </a>
@@ -114,7 +153,7 @@ export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
                   3. Riservatezza, Sicurezza e Terzi
                 </h4>
                 <p>
-                  I dati <strong>non vengono ceduti, venduti né comunicati a terzi</strong> per scopi promozionali o di profilazione. L&apos;invio telematico avviene mediante protocolli crittografici sicuri (HTTPS / TLS) e le comunicazioni vengono instradate attraverso server di posta certificati.
+                  I dati <strong>non vengono ceduti, venduti né comunicati a terzi</strong> per scopi promozionali o di profilazione. L&apos;invio telematico avviene mediante protocolli crittografici sicuri (HTTPS / TLS) tramite server SMTP autenticati.
                 </p>
               </div>
 
@@ -142,9 +181,9 @@ export default function PrivacyModal({ isOpen, onClose }: PrivacyModalProps) {
               <button
                 type="button"
                 onClick={onClose}
-                className="py-2 px-5 rounded-sm bg-[#0B1E36] hover:bg-[#002244] text-white font-bold text-xs transition-colors cursor-pointer"
+                className="py-2 px-5 rounded-sm bg-[#0B1E36] hover:bg-[#002244] text-white font-bold text-xs transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
               >
-                Ho compreso e accetto
+                Chiudi informativa
               </button>
             </div>
           </motion.div>

@@ -8,6 +8,8 @@ interface TechPyreFooterProps {
 export default function TechPyreFooter({ data }: TechPyreFooterProps) {
   const { meta } = data;
   const currentYear = new Date().getFullYear();
+  const phoneDigits = String(meta.phone || "").replace(/\D/g, "");
+  const hasRealPhone = phoneDigits.length >= 8 && !/^(\+?39)?02?0{5,}$/.test(phoneDigits);
 
   return (
     <footer className="bg-stone-900 text-stone-400 py-10 border-t border-stone-800 text-xs font-sans">
@@ -25,24 +27,31 @@ export default function TechPyreFooter({ data }: TechPyreFooterProps) {
               </>
             )}
           </div>
-          <div className="text-stone-300">
-            <span className="text-stone-500 mr-1.5">Recapito diretto:</span>
-            <span className="font-mono font-medium text-stone-200">{meta.phone}</span>
-          </div>
+          {hasRealPhone && (
+            <div className="text-stone-300">
+              <span className="text-stone-400 mr-1.5">Recapito diretto:</span>
+              <a
+                href={`tel:${meta.phone.replace(/\s+/g, "")}`}
+                className="font-mono font-medium text-stone-200 hover:text-white underline-offset-2 hover:underline"
+              >
+                {meta.phone}
+              </a>
+            </div>
+          )}
         </div>
 
         {/* Riga Unica di Copyright e Firma Discreta TechPYRE Studio */}
-        <div className="pt-6 border-t border-stone-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-stone-500">
+        <div className="pt-6 border-t border-stone-800/80 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-stone-400">
           <div>
             © {currentYear} {meta.companyName}. Tutti i diritti riservati.
           </div>
-          <div className="flex items-center gap-1.5 text-stone-500">
+          <div className="flex items-center gap-1.5 text-stone-400">
             <span>Infrastruttura Next.js, Server-Side &amp; CRM:</span>
             <a
               href="https://www.techpyre.eu"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-stone-400 hover:text-stone-200 transition-colors font-medium underline underline-offset-2"
+              className="text-stone-300 hover:text-white transition-colors font-medium underline underline-offset-2"
             >
               TechPYRE Studio
             </a>

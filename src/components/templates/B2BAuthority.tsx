@@ -91,14 +91,40 @@ export default function B2BAuthority({ data }: TemplateProps) {
               fallbackName={meta.companyName}
             />
 
-            <nav className="hidden lg:flex items-center gap-6 text-sm font-medium text-zinc-600">
-              <a href="#casi-studio" className="hover:text-zinc-950 transition-colors">
+            <nav
+              aria-label="Navigazione principale"
+              className={`hidden lg:flex items-center gap-6 text-sm font-medium ${
+                data.theme.headerBgMode === "dark" ? "text-zinc-300" : "text-zinc-600"
+              }`}
+            >
+              <a
+                href="#casi-studio"
+                className={
+                  data.theme.headerBgMode === "dark"
+                    ? "hover:text-white transition-colors"
+                    : "hover:text-zinc-950 transition-colors"
+                }
+              >
                 Casi Studio
               </a>
-              <a href="#metodologia" className="hover:text-zinc-950 transition-colors">
+              <a
+                href="#metodologia"
+                className={
+                  data.theme.headerBgMode === "dark"
+                    ? "hover:text-white transition-colors"
+                    : "hover:text-zinc-950 transition-colors"
+                }
+              >
                 Metodologia
               </a>
-              <a href="#numeri-roi" className="hover:text-zinc-950 transition-colors">
+              <a
+                href="#numeri-roi"
+                className={
+                  data.theme.headerBgMode === "dark"
+                    ? "hover:text-white transition-colors"
+                    : "hover:text-zinc-950 transition-colors"
+                }
+              >
                 Risultati e ROI
               </a>
             </nav>
@@ -108,7 +134,11 @@ export default function B2BAuthority({ data }: TemplateProps) {
             {hasRealPhone && (
               <a
                 href={`tel:${meta.phone.replace(/\s+/g, "")}`}
-                className="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold text-zinc-800 border border-zinc-300 hover:border-zinc-900 transition-colors"
+                className={`hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-md text-xs font-semibold border transition-colors ${
+                  data.theme.headerBgMode === "dark"
+                    ? "text-zinc-100 border-zinc-700 hover:border-white"
+                    : "text-zinc-800 border-zinc-300 hover:border-zinc-900"
+                }`}
               >
                 <Phone className="w-3.5 h-3.5" />
                 <span>{meta.phone}</span>
@@ -124,6 +154,7 @@ export default function B2BAuthority({ data }: TemplateProps) {
         </div>
       </header>
 
+      <main id="main-content">
       {/* Hero Architettonica B2B (Senza Quiz! Focus su ROI, Numeri e Casi Studio) */}
       <section className="demo-section bg-white border-b border-zinc-200">
         <div className="demo-container">
@@ -167,15 +198,18 @@ export default function B2BAuthority({ data }: TemplateProps) {
           <div id="numeri-roi" className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
             <figure className="lg:col-span-8 rounded-lg overflow-hidden border border-zinc-200 bg-zinc-100 flex flex-col justify-between">
               {content.heroImageLocalPath && !heroImgError ? (
-                <img
-                  src={content.heroImageLocalPath}
-                  alt={`${meta.companyName} - Soluzione Industriale`}
-                  fetchPriority="high"
-                  width={900}
-                  height={520}
-                  onError={() => setHeroImgError(true)}
-                  className="w-full h-full min-h-[280px] max-h-[440px] object-cover"
-                />
+                <>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
+                    src={content.heroImageLocalPath}
+                    alt={`${meta.companyName} - Soluzione Industriale`}
+                    fetchPriority="high"
+                    width={900}
+                    height={520}
+                    onError={() => setHeroImgError(true)}
+                    className="w-full h-full min-h-[280px] max-h-[440px] object-cover"
+                  />
+                </>
               ) : (
                 <div className="w-full min-h-[280px] max-h-[440px] flex-1 bg-zinc-950 text-white p-8 sm:p-10 flex flex-col justify-between">
                   <div className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-zinc-400">
@@ -192,15 +226,15 @@ export default function B2BAuthority({ data }: TemplateProps) {
                   </div>
                   <div className="grid grid-cols-3 gap-4 pt-4 border-t border-zinc-800 text-xs">
                     <div>
-                      <div className="text-zinc-500">Caricamento Mobile</div>
+                      <div className="text-zinc-400">Caricamento Mobile</div>
                       <div className="font-mono font-bold text-emerald-400 text-base">0.3s</div>
                     </div>
                     <div>
-                      <div className="text-zinc-500">Tracciamento</div>
+                      <div className="text-zinc-400">Tracciamento</div>
                       <div className="font-semibold text-white text-base">Server-Side</div>
                     </div>
                     <div>
-                      <div className="text-zinc-500">Pipeline Lead</div>
+                      <div className="text-zinc-400">Pipeline Lead</div>
                       <div className="font-semibold text-white text-base">Sync CRM</div>
                     </div>
                   </div>
@@ -221,7 +255,7 @@ export default function B2BAuthority({ data }: TemplateProps) {
                   key={idx}
                   className="p-6 rounded-lg bg-zinc-50 border border-zinc-200 flex-1 flex flex-col justify-center"
                 >
-                  <div className="font-mono text-3xl sm:text-4xl font-bold text-zinc-950 tracking-tight">
+                  <div className="font-mono text-3xl sm:text-4xl font-bold text-zinc-950 tracking-tight tabular-nums">
                     {stat.value}
                   </div>
                   <p className="text-xs sm:text-sm text-zinc-600 mt-2 leading-relaxed">
@@ -426,7 +460,7 @@ export default function B2BAuthority({ data }: TemplateProps) {
                 Richiedi uno studio di fattibilità o prenota un tavolo tecnico con i nostri ingegneri
               </h2>
               <p className="demo-body text-zinc-300">
-                Analizziamo le specifiche della vostra linea o del vostro progetto nel pieno rispetto della riservatezza industriale (NDA), fornendo una stima preliminare di tempi, costi e ritorno sull&apos;investimento.
+                Analizziamo le specifiche della tua linea o del tuo progetto nel pieno rispetto della riservatezza industriale (NDA), fornendo una stima preliminare di tempi, costi e ritorno sull&apos;investimento.
               </p>
 
               <div className="pt-4 space-y-3 border-t border-zinc-800 text-sm text-zinc-300">
@@ -461,13 +495,15 @@ export default function B2BAuthority({ data }: TemplateProps) {
                 {!b2bSubmitted ? (
                   <form onSubmit={handleB2BSubmit} className="space-y-4">
                     <div>
-                      <label className="block text-xs font-semibold text-zinc-800 mb-1.5">
+                      <label htmlFor="b2b-scope" className="block text-xs font-semibold text-zinc-800 mb-1.5">
                         Ambito principale di interesse
                       </label>
                       <select
+                        id="b2b-scope"
+                        name="scope"
                         value={selectedScope}
                         onChange={(e) => setSelectedScope(e.target.value)}
-                        className="w-full px-3.5 py-2.5 text-sm rounded-md bg-zinc-50 border border-zinc-300 text-zinc-900 focus:border-zinc-900 outline-none"
+                        className="w-full px-3.5 py-2.5 text-base sm:text-sm rounded-md bg-zinc-50 border border-zinc-300 text-zinc-900 focus-visible:border-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/25"
                       >
                         {content.quiz.question1.options.map((opt, i) => (
                           <option key={i} value={opt}>
@@ -487,12 +523,14 @@ export default function B2BAuthority({ data }: TemplateProps) {
                         </label>
                         <input
                           id="b2b-name"
+                          name="name"
                           type="text"
+                          autoComplete="name"
                           required
                           value={contactName}
                           onChange={(e) => setContactName(e.target.value)}
                           placeholder="Es. Ing. Paolo Ferretti"
-                          className="w-full px-3.5 py-2.5 text-sm rounded-md bg-white border border-zinc-300 text-zinc-900 focus:border-zinc-900 outline-none"
+                          className="w-full px-3.5 py-2.5 text-base sm:text-sm rounded-md bg-white border border-zinc-300 text-zinc-900 focus-visible:border-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/25"
                         />
                       </div>
 
@@ -505,12 +543,14 @@ export default function B2BAuthority({ data }: TemplateProps) {
                         </label>
                         <input
                           id="b2b-role"
+                          name="organization-title"
                           type="text"
+                          autoComplete="organization-title"
                           required
                           value={companyRole}
                           onChange={(e) => setCompanyRole(e.target.value)}
                           placeholder="Es. Resp. Produzione - Alfa S.r.l."
-                          className="w-full px-3.5 py-2.5 text-sm rounded-md bg-white border border-zinc-300 text-zinc-900 focus:border-zinc-900 outline-none"
+                          className="w-full px-3.5 py-2.5 text-base sm:text-sm rounded-md bg-white border border-zinc-300 text-zinc-900 focus-visible:border-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/25"
                         />
                       </div>
                     </div>
@@ -524,12 +564,14 @@ export default function B2BAuthority({ data }: TemplateProps) {
                       </label>
                       <input
                         id="b2b-contact"
+                        name="contact"
                         type="text"
+                        autoComplete="email"
                         required
                         value={contactInfo}
                         onChange={(e) => setContactInfo(e.target.value)}
                         placeholder="Es. p.ferretti@azienda.it oppure 348 123 4567"
-                        className="w-full px-3.5 py-2.5 text-sm rounded-md bg-white border border-zinc-300 text-zinc-900 focus:border-zinc-900 outline-none"
+                        className="w-full px-3.5 py-2.5 text-base sm:text-sm rounded-md bg-white border border-zinc-300 text-zinc-900 focus-visible:border-zinc-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-zinc-900/25"
                       />
                     </div>
 
@@ -608,6 +650,7 @@ export default function B2BAuthority({ data }: TemplateProps) {
           </div>
         </div>
       </section>
+      </main>
 
       {/* Footer Ufficiale con Firma TechPYRE */}
       <TechPyreFooter data={data} />

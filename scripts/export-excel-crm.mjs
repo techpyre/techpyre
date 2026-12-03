@@ -85,7 +85,6 @@ export async function generateExcelCrm(customOutputPathOrOptions, maybeOptions =
   const NAVY_BG = "FF0A192F";
   const SLATE_SURFACE = "FFF8F7F4";
   const INK_FG = "FF14181F";
-  const MUTED_FG = "FF334155";
   const LINK_FG = "FF1D4ED8"; // Contrasto >= 6.7:1 su #FFFFFF e #F8F7F4 (WCAG AA/AAA)
   const BORDER_GRAY = { style: "thin", color: { argb: "FFCBD5E1" } };
 
@@ -106,7 +105,7 @@ export async function generateExcelCrm(customOutputPathOrOptions, maybeOptions =
 
   wsDash.mergeCells("A2:I2");
   const subCell = wsDash.getCell("A2");
-  subCell.value = `Ultimo aggiornamento: ${snapshot.generatedAtRome} (Europe/Rome) · Quota Step 1: 35/g · Soglia Step 2: >= 40 · Step 3: WhatsApp +39 379 115 9352`;
+  subCell.value = `Ultimo aggiornamento: ${snapshot.generatedAtRome} (Europe/Rome) · Quota S1: 35/g · S2: 30/g (soglia >= 15, >= 3g) · S3: 12/g · S4: 8/g · WhatsApp +39 379 115 9352`;
   subCell.font = { name: HEADER_FONT, size: 11, color: { argb: INK_FG } };
   subCell.fill = { type: "pattern", pattern: "solid", fgColor: { argb: SLATE_SURFACE } };
   subCell.alignment = { vertical: "middle", horizontal: "left", indent: 1 };

@@ -43,13 +43,13 @@ export default function ServicesMatrix() {
           className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 pb-5 sm:pb-6"
         >
           <div className="max-w-3xl space-y-1.5">
-            <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#B8860B] uppercase tracking-widest">
+            <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#8F6707] uppercase tracking-widest">
               {services.eyebrow}
             </div>
 
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#14181F] font-normal tracking-tight leading-[1.14]">
+            <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#14181F] font-normal tracking-tight leading-[1.14]">
               {services.title}
-            </h2>
+            </h1>
 
             <p className="text-xs sm:text-sm md:text-base text-[#5A6270] leading-relaxed font-sans">
               {services.subtitle}
@@ -81,49 +81,44 @@ export default function ServicesMatrix() {
                 }`}
               >
                 {/* Riga Principale Interattiva */}
-                <div
+                <button
+                  type="button"
                   onClick={() => toggleExpand(item.id)}
-                  className="p-4 sm:p-5 cursor-pointer flex flex-col lg:flex-row lg:items-center justify-between gap-3 sm:gap-6 group"
-                  role="button"
-                  tabIndex={0}
+                  className="w-full text-left p-4 sm:p-5 cursor-pointer flex flex-col lg:flex-row lg:items-center justify-between gap-3 sm:gap-6 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#0B1E36]"
                   aria-expanded={isExpanded}
-                  onKeyDown={(e) => {
-                    if (e.key === "Enter" || e.key === " ") {
-                      toggleExpand(item.id);
-                    }
-                  }}
+                  aria-controls={`service-panel-${item.id}`}
                 >
                   {/* Titolo e Indice */}
-                  <div className="flex items-start gap-3 sm:gap-4 lg:max-w-2xl transition-transform duration-200 group-hover:translate-x-1">
-                    <span className="font-serif italic text-base sm:text-lg font-bold text-[#B8860B] pt-0.5 shrink-0">
+                  <span className="flex items-start gap-3 sm:gap-4 lg:max-w-2xl transition-transform duration-200 group-hover:translate-x-1">
+                    <span className="font-serif italic text-base sm:text-lg font-bold text-[#8F6707] pt-0.5 shrink-0 tabular-nums">
                       {item.number}.
                     </span>
-                    <div>
-                      <h3 className="font-serif text-lg sm:text-xl md:text-2xl text-[#0B1E36] font-semibold leading-snug">
+                    <span className="block">
+                      <span className="block font-serif text-lg sm:text-xl md:text-2xl text-[#0B1E36] font-semibold leading-snug">
                         {item.name}
-                      </h3>
-                      <p className="text-xs sm:text-sm text-[#5A6270] pt-1 font-sans leading-relaxed">
+                      </span>
+                      <span className="block text-xs sm:text-sm text-[#5A6270] pt-1 font-sans leading-relaxed">
                         {item.summary}
-                      </p>
-                    </div>
-                  </div>
+                      </span>
+                    </span>
+                  </span>
 
                   {/* Prezzo e Indicatore di Espansione */}
-                  <div className="flex items-center justify-between lg:justify-end gap-3 sm:gap-6 border-t lg:border-t-0 pt-2.5 lg:pt-0 border-[#E8E2D5]/60">
-                    <div className="text-left lg:text-right">
-                      <div className="font-serif text-lg sm:text-xl md:text-2xl font-bold text-[#0B1E36]">
+                  <span className="flex items-center justify-between lg:justify-end gap-3 sm:gap-6 border-t lg:border-t-0 pt-2.5 lg:pt-0 border-[#E8E2D5]/60">
+                    <span className="block text-left lg:text-right">
+                      <span className="block font-serif text-lg sm:text-xl md:text-2xl font-bold text-[#0B1E36] tabular-nums">
                         {item.price}
-                      </div>
-                      <div className="text-[10px] sm:text-[11px] font-sans text-[#5A6270] uppercase tracking-wide">
+                      </span>
+                      <span className="block text-[10px] sm:text-[11px] font-sans text-[#5A6270] uppercase tracking-wide">
                         {item.priceSubtext}
-                      </div>
-                    </div>
+                      </span>
+                    </span>
 
-                    <div className="flex items-center gap-2 shrink-0">
-                      <span className="text-xs font-sans font-bold text-[#B8860B] group-hover:text-[#0B1E36] transition-colors hidden sm:inline-block">
+                    <span className="flex items-center gap-2 shrink-0">
+                      <span className="text-xs font-sans font-bold text-[#8F6707] group-hover:text-[#0B1E36] transition-colors hidden sm:inline-block">
                         {isExpanded ? "Nascondi" : "Specifiche"}
                       </span>
-                      <motion.div
+                      <motion.span
                         animate={{ rotate: isExpanded ? 180 : 0 }}
                         transition={{ duration: 0.25 }}
                         className={`w-7 h-7 rounded-sm border flex items-center justify-center font-sans ${
@@ -133,15 +128,16 @@ export default function ServicesMatrix() {
                         }`}
                       >
                         <ArrowDownIcon className="w-3.5 h-3.5" />
-                      </motion.div>
-                    </div>
-                  </div>
-                </div>
+                      </motion.span>
+                    </span>
+                  </span>
+                </button>
 
                 {/* Scheda Tecnica Dettagliata Espandibile con Animazione Fluida */}
                 <AnimatePresence initial={false}>
                   {isExpanded && (
                     <motion.div
+                      id={`service-panel-${item.id}`}
                       key="details"
                       initial={{ height: 0, opacity: 0 }}
                       animate={{ height: "auto", opacity: 1 }}
@@ -153,7 +149,7 @@ export default function ServicesMatrix() {
                         {/* Specifiche e Deliverables */}
                         <div className="lg:col-span-7 space-y-3.5">
                           <div>
-                            <div className="text-[10px] font-bold uppercase tracking-wider text-[#B8860B] mb-1 font-sans">
+                            <div className="text-[10px] font-bold uppercase tracking-wider text-[#8F6707] mb-1 font-sans">
                               OBIETTIVO &amp; INTERVENTO
                             </div>
                             <p className="text-xs sm:text-sm text-[#14181F] leading-relaxed font-sans">
@@ -168,7 +164,7 @@ export default function ServicesMatrix() {
                             <ul className="space-y-1.5">
                               {item.deliverables.map((del, i) => (
                                 <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-[#14181F]">
-                                  <span className="text-[#B8860B] font-bold text-xs shrink-0 mt-0.5">▪</span>
+                                  <span className="text-[#8F6707] font-bold text-xs shrink-0 mt-0.5" aria-hidden="true">▪</span>
                                   <span>{del}</span>
                                 </li>
                               ))}
@@ -199,12 +195,13 @@ export default function ServicesMatrix() {
                           </div>
 
                           <motion.button
+                            type="button"
                             whileTap={{ scale: 0.98 }}
                             onClick={() => handleSelectService(item)}
-                            className="w-full py-3 px-4 rounded-sm bg-[#0B1E36] hover:bg-[#142944] text-white font-sans text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-xs flex items-center justify-between group/btn cursor-pointer min-h-[44px]"
+                            className="w-full py-3 px-4 rounded-sm bg-[#0B1E36] hover:bg-[#142944] text-white font-sans text-xs sm:text-sm font-semibold tracking-wide transition-all shadow-xs flex items-center justify-between group/btn cursor-pointer min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                           >
                             <span>{item.ctaText}</span>
-                            <ArrowRightIcon className="w-4 h-4 transition-transform group-hover/btn:translate-x-1 shrink-0 text-[#B8860B]" />
+                            <ArrowRightIcon className="w-4 h-4 transition-transform group-hover/btn:translate-x-1 shrink-0 text-[#C5A059]" />
                           </motion.button>
                         </div>
                       </div>

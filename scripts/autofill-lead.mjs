@@ -187,7 +187,6 @@ if (!archetypeArg) {
 }
 
 const isMedical = archetype === 'medical-clinic';
-const isB2B = archetype === 'b2b-authority';
 
 // 3 Danni Economici Reali estratti da LCP + Scripts + Viewport Audit (allineati alla tesi TechPyre Studio)
 const flaw1 = `Dispersione del budget pubblicitario: il sito impiega ${lcp} secondi a caricare su rete mobile per via di ${scripts} script bloccanti (punteggio velocita mobile ${mobileScore}/100), facendo abbandonare oltre meta dei clic prima dell'apertura.`;
@@ -211,8 +210,6 @@ const threeCriticalFlaws = [flaw1, flaw2, flaw3];
 // Identificazione Nicchia Specifica per Quiz e Testimonial non-stock
 const isInfissi = corpus.includes('infiss') || corpus.includes('serrament') || corpus.includes('finestr') || corpus.includes('persian') || corpus.includes('schüco');
 const isFotovoltaico = corpus.includes('fotovolt') || corpus.includes('solar') || corpus.includes('accumul') || corpus.includes('energi');
-const isRistrutturazioni = corpus.includes('ristruttura') || corpus.includes('edile') || corpus.includes('bagno') || corpus.includes('costruzion');
-const isMobili = corpus.includes('mobil') || corpus.includes('arred') || corpus.includes('cucin');
 
 let headline = p.landingPageH1 || p.landingPageTitle || `Servizi e Soluzioni a ${city}`;
 let subheadline = p.landingPageMetaDescription || `Soluzioni professionali certificate per la casa e l azienda a ${city} e provincia.`;

@@ -19,6 +19,7 @@ import path from "path";
 import { fileURLToPath } from "url";
 
 const __filename = fileURLToPath(import.meta.url);
+const ROOT_DIR = path.resolve(path.dirname(__filename), "..");
 
 // Fast path: `sync-crm` usa solo moduli `.mjs` nativi e non richiede compilazione `npx tsx`
 if (process.argv[2] === "sync-crm") {
@@ -94,8 +95,6 @@ const {
   sendLeadOutreach,
   classifyInboundReply,
   getOutreachHistory,
-  getTodayFirstTouchCountForSender,
-  DAILY_FIRST_TOUCH_LIMIT,
 } = await import("../src/lib/emailService.ts");
 
 function parseArgs(argv) {
@@ -197,6 +196,16 @@ COMANDI DISPONIBILI:
      Rigenera TechPyre_Outbound_CRM.xlsx (WCAG AA), sincronizza Drive e Notion:
 
      npm run tp -- sync-crm [--full] [--dry-run] [--skip-excel]
+
+  9. AUTOMAZIONE GIORNALIERA COMPLETA (TRIAGE IMAP + STEP 1..4 + CRM + REPORT + GIT)
+     Esegue la pipeline quotidiana completa con lockfile, circuit-breaker e priorità CMO:
+
+     npm run tp -- daily [--dry-run] [--force] [--skip-inbox] [--skip-git] [--skip-deploy]
+
+  10. TRIAGE IMAP READ-ONLY (ARUBA INBOX)
+      Scansiona bounce, disiscrizioni, ticket bot e nuovi HOT_LEAD senza inviare risposte:
+
+      npm run tp -- inbox-triage [--dry-run]
 
 ================================================================================
 `);
@@ -495,13 +504,17 @@ async function cmdDryRun(flags) {
     let matchedReport = null;
 
     for (const cand of candidates) {
-      if (!cand.url || cand.url.includes("paginegialle.it")) continue;
-      const homeHtml = await fetchHtml(cand.url, 5500);
+      const candUrl = cand.targetUrl;
+      if (!candUrl || candUrl.includes("paginegialle.it")) continue;
+      const homeHtml = await fetchHtml(candUrl, 5500);
       if (!homeHtml || homeHtml.length < 300) continue;
 
       let origin = "";
+      let candHost = "";
       try {
-        origin = new URL(cand.url).origin;
+        const parsedU = new URL(candUrl);
+        origin = parsedU.origin;
+        candHost = parsedU.hostname.replace(/^www\./i, "");
       } catch {
         continue;
       }
@@ -517,7 +530,7 @@ async function cmdDryRun(flags) {
       const orderedEmails = [...extractEmails(combinedHtml)];
       if (cand.fallbackEmail) orderedEmails.push(cand.fallbackEmail);
 
-      const scored = selectBestDecisionMakerEmail(orderedEmails, cand.url);
+      const scored = selectBestDecisionMakerEmail(orderedEmails, candUrl);
       if (!scored.bestEmail || isHardBlockedEmail(scored.bestEmail)) continue;
 
       const dm = extractDecisionMakerFromHtml(combinedHtml, scored.bestEmail);
@@ -527,10 +540,16 @@ async function cmdDryRun(flags) {
         (homeHtml.match(/<script\b[^>]*src=/gi) || []).length +
           (homeHtml.match(/<link\b[^>]*rel=["']stylesheet["']/gi) || []).length
       );
+      const candName = cand.fallbackName || candHost;
+      const candSlug =
+        candName
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, "-")
+          .replace(/^-+|-+$/g, "") || "lead";
 
       const outreach = buildMultiStepOutreach({
-        slug: cand.name.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
-        companyName: cand.name,
+        slug: candSlug,
+        companyName: candName,
         decisionMaker: dm,
         isGenericInbox: scored.isGeneric,
         estimatedMobileLcpSeconds: 6.7,
@@ -540,12 +559,12 @@ async function cmdDryRun(flags) {
 
       matchedReport = {
         keyword: kw,
-        companyName: cand.name,
-        websiteUrl: cand.url,
+        companyName: candName,
+        websiteUrl: candUrl,
         targetEmail: scored.bestEmail,
         emailScore: scored.score,
         isGenericInbox: scored.isGeneric,
-        decisionMakerName: dm.fullName || `Direzione ${cand.name}`,
+        decisionMakerName: dm.fullName || `Direzione ${candName}`,
         decisionMakerRole: dm.role || "Direzione Aziendale",
         runsAds: ads.runsAds,
         detectedTrackingSignals: ads.signals,
@@ -726,7 +745,26 @@ async function cmdSyncCrm(flags) {
   console.log(JSON.stringify(res, null, 2));
 }
 
-const { command, positional, flags } = parseArgs(process.argv.slice(2));
+async function cmdInboxTriage(flags) {
+  const { syncInboundMailbox } = await import("../src/lib/inboundSync.ts");
+  const dryRun = Boolean(flags["dry-run"] || flags.dryrun);
+  const res = await syncInboundMailbox({ dryRun });
+  console.log(`\nTRIAGE IMAP READ-ONLY${dryRun ? " [DRY-RUN]" : ""}:`);
+  console.log(JSON.stringify(res, null, 2));
+}
+
+function cmdDaily(rawArgs) {
+  const dailyScript = path.join(ROOT_DIR, "scripts", "daily-outbound-automation.mjs");
+  const res = spawnSync(process.execPath, [dailyScript, ...rawArgs], {
+    stdio: "inherit",
+    cwd: ROOT_DIR,
+    env: process.env,
+  });
+  process.exit(res.status ?? 0);
+}
+
+const rawCliArgs = process.argv.slice(2);
+const { command, positional, flags } = parseArgs(rawCliArgs);
 
 switch (command) {
   case "help":
@@ -739,6 +777,12 @@ switch (command) {
     break;
   case "sync-crm":
     await cmdSyncCrm(flags);
+    break;
+  case "daily":
+    cmdDaily(rawCliArgs.slice(1));
+    break;
+  case "inbox-triage":
+    await cmdInboxTriage(flags);
     break;
   case "list":
     await cmdList(flags);

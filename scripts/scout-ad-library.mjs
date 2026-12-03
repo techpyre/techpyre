@@ -81,6 +81,7 @@ async function downloadFile(url, destPath) {
           'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15',
       },
       redirect: 'follow',
+      signal: AbortSignal.timeout(10000),
     });
     if (!res.ok) return false;
     const buf = Buffer.from(await res.arrayBuffer());
@@ -131,8 +132,11 @@ async function run() {
     const windowHtml = domHtml.slice(Math.max(0, idx - 1800), Math.min(domHtml.length, idx + 800));
     const contextText = stripTags(windowHtml).slice(0, 500);
 
+    const slug = slugifyDomain(host);
+    if (!slug || !/^[a-z0-9][a-z0-9-]{1,60}$/.test(slug)) continue;
+
     candidates.push({
-      slug: slugifyDomain(host),
+      slug,
       hostname: host,
       landingUrl: decoded,
       adLibrarySearchUrl: adLibUrl,
@@ -152,10 +156,13 @@ async function run() {
       console.log(`[PREFLIGHT] [${cand.slug}] -> ${cand.landingUrl}`);
       execFileSync(process.execPath, [path.join(process.cwd(), 'scripts', 'preflight.mjs'), cand.landingUrl, cand.slug], {
         stdio: 'ignore',
+        timeout: 60000,
       });
 
-      const leadDir = path.join(process.cwd(), 'public', 'leads', cand.slug);
-      const artifactDir = path.join(process.cwd(), 'src', 'data', 'lead-artifacts', cand.slug);
+      const leadsRoot = path.resolve(process.cwd(), 'public', 'leads');
+      const artifactsRoot = path.resolve(process.cwd(), 'src', 'data', 'lead-artifacts');
+      const leadDir = path.resolve(leadsRoot, cand.slug);
+      const artifactDir = path.resolve(artifactsRoot, cand.slug);
       const preflightPath = path.join(artifactDir, 'preflight.json');
       if (!fs.existsSync(preflightPath)) continue;
 
@@ -166,8 +173,8 @@ async function run() {
         console.log(
           `[SKIP] [${cand.slug}]: ${preflight.qualification.strategyReason}`
         );
-        fs.rmSync(leadDir, { recursive: true, force: true });
-        fs.rmSync(artifactDir, { recursive: true, force: true });
+        if (leadDir.startsWith(leadsRoot + path.sep)) fs.rmSync(leadDir, { recursive: true, force: true });
+        if (artifactDir.startsWith(artifactsRoot + path.sep)) fs.rmSync(artifactDir, { recursive: true, force: true });
         continue;
       }
 
@@ -178,6 +185,7 @@ async function run() {
             'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15',
         },
         redirect: 'follow',
+        signal: AbortSignal.timeout(10000),
       });
       const pageHtml = await pageRes.text();
       const pageTitle = stripTags(pageHtml.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1] || '');

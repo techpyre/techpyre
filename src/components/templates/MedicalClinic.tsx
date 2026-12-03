@@ -117,14 +117,40 @@ export default function MedicalClinic({ data }: TemplateProps) {
               fallbackName={meta.companyName}
             />
 
-            <nav className="hidden lg:flex items-center gap-6 text-sm text-[#57524E]">
-              <a href="#trattamenti" className="hover:text-[#1F3A33] transition-colors">
+            <nav
+              aria-label="Navigazione principale"
+              className={`hidden lg:flex items-center gap-6 text-sm ${
+                data.theme.headerBgMode === "dark" ? "text-zinc-300" : "text-[#57524E]"
+              }`}
+            >
+              <a
+                href="#trattamenti"
+                className={
+                  data.theme.headerBgMode === "dark"
+                    ? "hover:text-white transition-colors"
+                    : "hover:text-[#1F3A33] transition-colors"
+                }
+              >
                 Percorsi di cura
               </a>
-              <a href="#prima-visita" className="hover:text-[#1F3A33] transition-colors">
+              <a
+                href="#prima-visita"
+                className={
+                  data.theme.headerBgMode === "dark"
+                    ? "hover:text-white transition-colors"
+                    : "hover:text-[#1F3A33] transition-colors"
+                }
+              >
                 Come si svolge il colloquio
               </a>
-              <a href="#equipe-medica" className="hover:text-[#1F3A33] transition-colors">
+              <a
+                href="#equipe-medica"
+                className={
+                  data.theme.headerBgMode === "dark"
+                    ? "hover:text-white transition-colors"
+                    : "hover:text-[#1F3A33] transition-colors"
+                }
+              >
                 Direzione Sanitaria
               </a>
             </nav>
@@ -152,6 +178,7 @@ export default function MedicalClinic({ data }: TemplateProps) {
         </div>
       </header>
 
+      <main id="main-content">
       {/* Hero Editoriale Medica (Senza Quiz! Focus su Empatia, Fiducia e Prenotazione Visita) */}
       <section className="demo-section bg-[#FAF8F5] border-b border-[#E5DFD6]">
         <div className="demo-container">
@@ -214,15 +241,18 @@ export default function MedicalClinic({ data }: TemplateProps) {
             <div className="lg:col-span-6">
               <div className="relative rounded-2xl overflow-hidden border border-[#E5DFD6] bg-white demo-shadow">
                 {content.heroImageLocalPath && !heroImgError ? (
-                  <img
-                    src={content.heroImageLocalPath}
-                    alt={`${meta.companyName} - Studio Medico a ${meta.city}`}
-                    fetchPriority="high"
-                    width={800}
-                    height={560}
-                    onError={() => setHeroImgError(true)}
-                    className="w-full aspect-[4/3] object-cover"
-                  />
+                  <>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={content.heroImageLocalPath}
+                      alt={`${meta.companyName} - Studio Medico a ${meta.city}`}
+                      fetchPriority="high"
+                      width={800}
+                      height={560}
+                      onError={() => setHeroImgError(true)}
+                      className="w-full aspect-[4/3] object-cover"
+                    />
+                  </>
                 ) : (
                   <div className="w-full aspect-[4/3] bg-[#1F3A33] text-white p-8 flex flex-col justify-between">
                     <div className="inline-flex items-center gap-2 text-xs font-medium text-[#D6CFC5]">
@@ -323,7 +353,7 @@ export default function MedicalClinic({ data }: TemplateProps) {
               Specializzazioni Cliniche
             </span>
             <h2 className="demo-h2 font-[family-name:var(--font-lora)] font-normal text-[#1F2421]">
-              Cure mediche all&apos;avanguardia pensate per il benessere del paziente
+              Percorsi clinici specialistici con protocolli certificati
             </h2>
           </div>
 
@@ -459,17 +489,18 @@ export default function MedicalClinic({ data }: TemplateProps) {
                 {!bookingSubmitted ? (
                   <form onSubmit={handleBookingSubmit} className="space-y-5">
                     {/* Scelta Esigenza Clinica */}
-                    <div>
-                      <label className="block text-xs font-semibold text-[#1F2421] mb-2">
+                    <fieldset>
+                      <legend className="block text-xs font-semibold text-[#1F2421] mb-2">
                         Motivo principale della visita
-                      </label>
+                      </legend>
                       <div className="space-y-2">
                         {content.quiz.question1.options.map((opt, idx) => (
                           <button
                             key={idx}
                             type="button"
+                            aria-pressed={visitReason === opt}
                             onClick={() => setVisitReason(opt)}
-                            className={`w-full text-left px-4 py-3 rounded-xl border text-sm transition-colors flex items-center justify-between gap-3 cursor-pointer ${
+                            className={`w-full text-left px-4 py-3 rounded-xl border text-sm transition-colors flex items-center justify-between gap-3 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1F4E46]/30 ${
                               visitReason === opt
                                 ? "border-[#1F4E46] bg-[#FAF8F5] font-medium text-[#1F2421]"
                                 : "border-[#E5DFD6] bg-white text-[#4A4642] hover:border-[#A8A29E]"
@@ -490,21 +521,22 @@ export default function MedicalClinic({ data }: TemplateProps) {
                           </button>
                         ))}
                       </div>
-                    </div>
+                    </fieldset>
 
                     {/* Scelta Fascia Oraria Preferita */}
-                    <div>
-                      <label className="block text-xs font-semibold text-[#1F2421] mb-2">
+                    <fieldset>
+                      <legend className="block text-xs font-semibold text-[#1F2421] mb-2">
                         Fascia oraria preferita per l&apos;appuntamento
-                      </label>
+                      </legend>
                       <div className="grid grid-cols-2 gap-3">
                         {["Mattina (09:00 - 13:00)", "Pomeriggio (14:30 - 19:00)"].map(
                           (slot) => (
                             <button
                               key={slot}
                               type="button"
+                              aria-pressed={preferredSlot === slot}
                               onClick={() => setPreferredSlot(slot)}
-                              className={`py-2.5 px-3 rounded-xl border text-xs font-medium transition-colors cursor-pointer ${
+                              className={`py-2.5 px-3 rounded-xl border text-xs font-medium transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1F4E46]/30 ${
                                 preferredSlot === slot
                                   ? "border-[#1F4E46] bg-[#1F4E46] text-white"
                                   : "border-[#E5DFD6] bg-[#FAF8F5] text-[#4A4642] hover:border-[#A8A29E]"
@@ -515,7 +547,7 @@ export default function MedicalClinic({ data }: TemplateProps) {
                           )
                         )}
                       </div>
-                    </div>
+                    </fieldset>
 
                     {/* Dati Paziente */}
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -528,12 +560,14 @@ export default function MedicalClinic({ data }: TemplateProps) {
                         </label>
                         <input
                           id="patient-name"
+                          name="name"
                           type="text"
+                          autoComplete="name"
                           required
                           value={patientName}
                           onChange={(e) => setPatientName(e.target.value)}
                           placeholder="Es. Laura Ferri"
-                          className="w-full px-3.5 py-2.5 text-sm rounded-xl bg-[#FAF8F5] border border-[#D6CFC5] text-[#1F2421] focus:border-[#1F4E46] focus:bg-white outline-none"
+                          className="w-full px-3.5 py-2.5 text-base sm:text-sm rounded-xl bg-[#FAF8F5] border border-[#D6CFC5] text-[#1F2421] focus-visible:border-[#1F4E46] focus-visible:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1F4E46]/30"
                         />
                       </div>
 
@@ -546,12 +580,15 @@ export default function MedicalClinic({ data }: TemplateProps) {
                         </label>
                         <input
                           id="patient-phone"
+                          name="tel"
                           type="tel"
+                          inputMode="tel"
+                          autoComplete="tel"
                           required
                           value={patientPhone}
                           onChange={(e) => setPatientPhone(e.target.value)}
                           placeholder="Es. 338 412 9087"
-                          className="w-full px-3.5 py-2.5 text-sm rounded-xl bg-[#FAF8F5] border border-[#D6CFC5] text-[#1F2421] focus:border-[#1F4E46] focus:bg-white outline-none"
+                          className="w-full px-3.5 py-2.5 text-base sm:text-sm rounded-xl bg-[#FAF8F5] border border-[#D6CFC5] text-[#1F2421] focus-visible:border-[#1F4E46] focus-visible:bg-white focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#1F4E46]/30"
                         />
                       </div>
                     </div>
@@ -628,6 +665,7 @@ export default function MedicalClinic({ data }: TemplateProps) {
           </div>
         </div>
       </section>
+      </main>
 
       {/* Footer Ufficiale con Firma TechPYRE */}
       <TechPyreFooter data={data} />

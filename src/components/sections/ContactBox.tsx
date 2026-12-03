@@ -99,6 +99,19 @@ export default function ContactBox() {
     return () => window.clearTimeout(timer);
   }, []);
 
+  useEffect(() => {
+    const openOnHash = () => {
+      if (window.location.hash === "#contatto") {
+        setIsMobileFormOpen(true);
+      }
+    };
+    const rafId = window.requestAnimationFrame(openOnHash);
+    window.addEventListener("hashchange", openOnHash);
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      window.removeEventListener("hashchange", openOnHash);
+    };
+  }, []);
 
   const validate = (): boolean => {
     const errors: Record<string, string> = {};
@@ -115,11 +128,18 @@ export default function ContactBox() {
       errors.gdpr = "È necessario confermare l'accettazione della Privacy Policy per inviare la richiesta.";
     }
     setValidationErrors(errors);
-    return Object.keys(errors).length === 0;
+    const firstErrorKey = Object.keys(errors)[0];
+    if (firstErrorKey) {
+      const targetId = firstErrorKey === "gdpr" ? "gdpr-consent" : firstErrorKey;
+      document.getElementById(targetId)?.focus();
+      return false;
+    }
+    return true;
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
+    if (status === "submitting") return;
     if (!validate()) return;
 
     setStatus("submitting");
@@ -177,7 +197,7 @@ export default function ContactBox() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl space-y-1.5 pb-6 sm:pb-8"
         >
-          <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#B8860B] uppercase tracking-widest">
+          <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#8F6707] uppercase tracking-widest">
             {contact.eyebrow}
           </div>
 
@@ -202,7 +222,7 @@ export default function ContactBox() {
           >
             {/* Header del Box Allineato al Modulo Desktop */}
             <div className="p-5 sm:p-6 lg:p-7 pb-4 border-b border-[#E8E2D5] space-y-0.5">
-              <div className="text-[10px] font-bold uppercase tracking-widest text-[#B8860B]">
+              <div className="text-[10px] font-bold uppercase tracking-widest text-[#8F6707]">
                 REPERIBILITÀ DIRETTA
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#0B1E36] font-semibold">
@@ -215,18 +235,18 @@ export default function ContactBox() {
 
             <div className="p-5 sm:p-6 lg:p-7 flex-1 flex flex-col justify-between gap-5">
               <div className="space-y-3.5">
-                <div className="p-3.5 rounded-sm bg-[#F8F7F4]/80 border border-[#E8E2D5] space-y-1 hover:border-[#B8860B] transition-colors">
+                <div className="p-3.5 rounded-sm bg-[#F8F7F4]/80 border border-[#E8E2D5] space-y-1 hover:border-[#8F6707] transition-colors">
                   <div className="text-[10px] font-bold uppercase tracking-wider text-[#5A6270] flex items-center gap-1.5">
-                    <MailIcon className="w-3.5 h-3.5 text-[#B8860B]" />
+                    <MailIcon className="w-3.5 h-3.5 text-[#8F6707]" />
                     <span>Email Diretta</span>
                   </div>
                   <a
                     href={`mailto:${siteContent.brand.contactEmail}`}
-                    className="font-serif text-base sm:text-lg text-[#0B1E36] hover:text-[#B8860B] transition-colors font-semibold block break-all"
+                    className="font-serif text-base sm:text-lg text-[#0B1E36] hover:text-[#8F6707] transition-colors font-semibold block break-all"
                   >
                     {siteContent.brand.contactEmail}
                   </a>
-                  <div className="text-[11px] text-[#B8860B] font-medium font-sans">
+                  <div className="text-[11px] text-[#8F6707] font-medium font-sans">
                     Riscontro garantito entro la giornata lavorativa
                   </div>
                 </div>
@@ -235,11 +255,11 @@ export default function ContactBox() {
                   <div className="p-3.5 rounded-sm bg-[#25D366]/5 border border-[#25D366]/30 space-y-2">
                     <div className="flex items-center justify-between">
                       <span className="text-[10px] font-bold uppercase tracking-wider text-[#0d6938] flex items-center gap-1.5">
-                        <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366]" />
+                        <WhatsAppIcon className="w-3.5 h-3.5 text-[#128044]" />
                         <span>WhatsApp & Telefono</span>
                       </span>
                       <span className="inline-flex items-center gap-1 text-[9px] font-semibold text-[#0d6938] bg-[#25D366]/15 px-2 py-0.5 rounded-full">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#25D366] animate-pulse" />
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#128044] animate-pulse" />
                         Canale Rapido
                       </span>
                     </div>
@@ -255,8 +275,8 @@ export default function ContactBox() {
                     <a
                       href={`https://wa.me/${siteContent.brand.phone.replace(/\D/g, "")}`}
                       target="_blank"
-                      rel="noreferrer"
-                      className="w-full py-2 px-3 rounded-sm bg-[#25D366] hover:bg-[#20ba59] active:scale-[0.99] text-white font-sans text-xs font-bold shadow-xs flex items-center justify-between transition-all group/wa cursor-pointer"
+                      rel="noopener noreferrer"
+                      className="w-full py-2.5 px-3 rounded-sm bg-[#128044] hover:bg-[#0E6B38] active:scale-[0.99] text-white font-sans text-xs font-bold shadow-xs flex items-center justify-between transition-colors group/wa cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                     >
                       <span className="inline-flex items-center gap-2">
                         <WhatsAppIcon className="w-3.5 h-3.5 fill-white" />
@@ -276,11 +296,11 @@ export default function ContactBox() {
                   <a
                     href="https://github.com/techpyre"
                     target="_blank"
-                    rel="noreferrer"
-                    className="font-serif text-base sm:text-lg text-[#0B1E36] hover:text-[#B8860B] transition-colors inline-flex items-center gap-1.5 font-semibold group/gh"
+                    rel="noopener noreferrer"
+                    className="font-serif text-base sm:text-lg text-[#0B1E36] hover:text-[#8F6707] transition-colors inline-flex items-center gap-1.5 font-semibold group/gh"
                   >
                     <span>github.com/techpyre</span>
-                    <ArrowUpRightIcon className="w-3.5 h-3.5 text-[#5A6270] group-hover/gh:text-[#B8860B] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                    <ArrowUpRightIcon className="w-3.5 h-3.5 text-[#5A6270] group-hover/gh:text-[#8F6707] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                   </a>
                   <div className="text-[11px] text-[#5A6270] font-sans">
                     Codice sorgente aperto e architetture dimostrative
@@ -304,14 +324,14 @@ export default function ContactBox() {
               {/* Riquadri Rassicuranti B2B a Fondo Scheda (Bilanciamento Visivo) */}
               <div className="space-y-2 pt-2 border-t border-[#E8E2D5]">
                 <div className="p-3 rounded-sm bg-[#0B1E36]/5 border border-[#0B1E36]/10 flex items-start gap-2.5 text-xs text-[#0B1E36]">
-                  <span className="text-[#B8860B] font-bold shrink-0 mt-0.5">▪</span>
+                  <span className="text-[#8F6707] font-bold shrink-0 mt-0.5" aria-hidden="true">▪</span>
                   <span>
                     <strong>Sistemi già attivi?</strong> Integriamo tracciamenti e portali sui tuoi gestionali o CRM attuali senza fermare il lavoro.
                   </span>
                 </div>
 
                 <div className="p-3 rounded-sm bg-[#B8860B]/5 border border-[#B8860B]/20 flex items-start gap-2.5 text-xs text-[#0B1E36]">
-                  <span className="text-[#B8860B] font-bold shrink-0 mt-0.5">▪</span>
+                  <span className="text-[#8F6707] font-bold shrink-0 mt-0.5" aria-hidden="true">▪</span>
                   <span>
                     <strong>Zero intermediari:</strong> Parli direttamente con chi progetta il sistema e segue l&apos;intero sviluppo.
                   </span>
@@ -332,15 +352,15 @@ export default function ContactBox() {
             <button
               type="button"
               onClick={() => setIsMobileFormOpen(!isMobileFormOpen)}
-              className="w-full p-4 lg:hidden flex items-center justify-between text-left cursor-pointer transition-colors hover:bg-[#F8F7F4]/60 select-none group"
+              className="w-full p-4 lg:hidden flex items-center justify-between text-left cursor-pointer transition-colors hover:bg-[#F8F7F4]/60 select-none group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#0B1E36]"
               aria-expanded={isMobileFormOpen}
             >
               <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-xs bg-[#B8860B]/10 flex items-center justify-center text-[#B8860B] shrink-0 group-hover:bg-[#B8860B]/15 transition-colors">
-                  <MailIcon className="w-4 h-4 text-[#B8860B]" />
+                <div className="w-8 h-8 rounded-xs bg-[#B8860B]/10 flex items-center justify-center text-[#8F6707] shrink-0 group-hover:bg-[#B8860B]/15 transition-colors">
+                  <MailIcon className="w-4 h-4 text-[#8F6707]" />
                 </div>
                 <div>
-                  <div className="text-[10px] font-bold uppercase tracking-wider text-[#B8860B] leading-none mb-1">
+                  <div className="text-[10px] font-bold uppercase tracking-wider text-[#8F6707] leading-none mb-1">
                     Diagnosi Architetturale
                   </div>
                   <div className="font-serif text-base font-semibold text-[#0B1E36] leading-none">
@@ -351,7 +371,7 @@ export default function ContactBox() {
               <div className="w-7 h-7 rounded-xs bg-[#F8F7F4] border border-[#E8E2D5] flex items-center justify-center text-[#5A6270] shrink-0 ml-2 group-hover:border-[#0B1E36] transition-colors">
                 <ChevronDownIcon
                   className={`w-4 h-4 text-[#5A6270] transition-transform duration-300 ${
-                    isMobileFormOpen ? "rotate-180 text-[#B8860B]" : ""
+                    isMobileFormOpen ? "rotate-180 text-[#8F6707]" : ""
                   }`}
                 />
               </div>
@@ -359,7 +379,7 @@ export default function ContactBox() {
 
             {/* Header Istituzionale del Modulo su Desktop */}
             <div className="hidden lg:block p-5 sm:p-7 lg:p-8 pb-4 border-b border-[#E8E2D5] space-y-0.5">
-              <div className="text-[10px] font-bold uppercase tracking-widest text-[#B8860B]">
+              <div className="text-[10px] font-bold uppercase tracking-widest text-[#8F6707]">
                 RICHIESTA DIRETTA · SESSIONE DI DIAGNOSI
               </div>
               <h3 className="font-serif text-xl sm:text-2xl text-[#0B1E36] font-semibold">
@@ -381,6 +401,8 @@ export default function ContactBox() {
                 {status === "success" ? (
                   <motion.div
                     key="success"
+                    role="status"
+                    aria-live="polite"
                     initial={{ opacity: 0, scale: 0.98 }}
                     animate={{ opacity: 1, scale: 1 }}
                     exit={{ opacity: 0 }}
@@ -402,7 +424,7 @@ export default function ContactBox() {
                       <button
                         type="button"
                         onClick={handleReset}
-                        className="py-2.5 px-4 rounded-sm bg-[#0B1E36] text-white text-xs font-semibold hover:bg-[#003366] transition-colors cursor-pointer"
+                        className="py-2.5 px-4 rounded-sm bg-[#0B1E36] text-white text-xs font-semibold hover:bg-[#003366] transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                       >
                         {contact.feedback.successReset}
                       </button>
@@ -416,7 +438,7 @@ export default function ContactBox() {
                     className="space-y-4"
                   >
                     {status === "error" && (
-                      <div className="p-3 rounded-sm bg-rose-50 border border-rose-200 text-rose-800 text-xs">
+                      <div role="alert" className="p-3 rounded-sm bg-rose-50 border border-rose-200 text-rose-800 text-xs">
                         <div className="font-bold">{contact.feedback.errorTitle}</div>
                         <div>{errorMessage}</div>
                       </div>
@@ -452,13 +474,15 @@ export default function ContactBox() {
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                       placeholder={contact.formLabels.namePlaceholder}
-                      className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#B8860B] transition-[border-color,background-color,box-shadow] ${
+                      aria-invalid={Boolean(validationErrors.name)}
+                      aria-describedby={validationErrors.name ? "name-error" : undefined}
+                      className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] transition-[border-color,background-color,box-shadow] ${
                         validationErrors.name ? "border-rose-400 bg-rose-50/20" : "border-[#E8E2D5]"
                       }`}
                       required
                     />
                     {validationErrors.name && (
-                      <p className="text-[11px] text-rose-600 font-medium">{validationErrors.name}</p>
+                      <p id="name-error" className="text-[11px] text-rose-700 font-medium">{validationErrors.name}</p>
                     )}
                   </div>
 
@@ -479,8 +503,15 @@ export default function ContactBox() {
                         value={formData.company}
                         onChange={(e) => setFormData({ ...formData, company: e.target.value })}
                         placeholder={contact.formLabels.companyPlaceholder}
-                        className="w-full px-3.5 py-2.5 rounded-sm border border-[#E8E2D5] bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#B8860B] transition-[border-color,background-color,box-shadow]"
+                        aria-invalid={Boolean(validationErrors.company)}
+                        aria-describedby={validationErrors.company ? "company-error" : undefined}
+                        className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] transition-[border-color,background-color,box-shadow] ${
+                          validationErrors.company ? "border-rose-400 bg-rose-50/20" : "border-[#E8E2D5]"
+                        }`}
                       />
+                      {validationErrors.company && (
+                        <p id="company-error" className="text-[11px] text-rose-700 font-medium">{validationErrors.company}</p>
+                      )}
                     </div>
 
                     <div className="space-y-1">
@@ -494,18 +525,20 @@ export default function ContactBox() {
                         type="text"
                         id="contact"
                         name="contact"
-                        autoComplete="email tel"
+                        autoComplete="email"
                         inputMode={formData.contact.includes("@") ? "email" : "text"}
                         value={formData.contact}
                         onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
                         placeholder={contact.formLabels.contactPlaceholder}
-                        className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#B8860B] transition-[border-color,background-color,box-shadow] ${
+                        aria-invalid={Boolean(validationErrors.contact)}
+                        aria-describedby={validationErrors.contact ? "contact-error" : undefined}
+                        className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] transition-[border-color,background-color,box-shadow] ${
                           validationErrors.contact ? "border-rose-400 bg-rose-50/20" : "border-[#E8E2D5]"
                         }`}
                         required
                       />
                       {validationErrors.contact && (
-                        <p className="text-[11px] text-rose-600 font-medium">{validationErrors.contact}</p>
+                        <p id="contact-error" className="text-[11px] text-rose-700 font-medium">{validationErrors.contact}</p>
                       )}
                     </div>
                   </div>
@@ -524,14 +557,14 @@ export default function ContactBox() {
                       autoComplete="off"
                       value={formData.service}
                       onChange={(e) => setFormData({ ...formData, service: e.target.value })}
-                      className="w-full px-3.5 py-2.5 rounded-sm border border-[#E8E2D5] bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#B8860B] transition-[border-color,background-color,box-shadow]"
+                      className="w-full px-3.5 py-2.5 rounded-sm border border-[#E8E2D5] bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] transition-[border-color,background-color,box-shadow]"
                     >
                       {services.items.map((srv) => (
                         <option key={srv.id} value={srv.name}>
                           {srv.name} · {srv.price}
                         </option>
                       ))}
-                      <option value="Altro / Progetto Speciale">Altro / Esigenza Speciale Personalizzata</option>
+                      <option value="Altro / Progetto Speciale">Altro progetto su misura</option>
                     </select>
                   </div>
 
@@ -550,13 +583,15 @@ export default function ContactBox() {
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                       placeholder={contact.formLabels.messagePlaceholder}
-                      className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus:outline-none focus:ring-1 focus:ring-[#B8860B] transition-[border-color,background-color,box-shadow] ${
+                      aria-invalid={Boolean(validationErrors.message)}
+                      aria-describedby={validationErrors.message ? "message-error" : undefined}
+                      className={`w-full px-3.5 py-2.5 rounded-sm border bg-[#F8F7F4]/40 text-[#14181F] text-base sm:text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] transition-[border-color,background-color,box-shadow] ${
                         validationErrors.message ? "border-rose-400 bg-rose-50/20" : "border-[#E8E2D5]"
                       }`}
                       required
                     />
                     {validationErrors.message && (
-                      <p className="text-[11px] text-rose-600 font-medium">{validationErrors.message}</p>
+                      <p id="message-error" className="text-[11px] text-rose-700 font-medium">{validationErrors.message}</p>
                     )}
                   </div>
 
@@ -576,6 +611,8 @@ export default function ContactBox() {
                           id="gdpr-consent"
                           name="gdpr-consent"
                           checked={gdprAccepted}
+                          aria-invalid={Boolean(validationErrors.gdpr)}
+                          aria-describedby={validationErrors.gdpr ? "gdpr-error" : undefined}
                           onChange={(e) => {
                             setGdprAccepted(e.target.checked);
                             if (validationErrors.gdpr) {
@@ -586,29 +623,27 @@ export default function ContactBox() {
                               });
                             }
                           }}
-                          className="mt-0.5 w-4 h-4 rounded-xs border-[#E8E2D5] text-[#B8860B] focus:ring-[#B8860B] cursor-pointer shrink-0 accent-[#B8860B]"
+                          className="mt-0.5 w-4 h-4 rounded-xs border-[#E8E2D5] text-[#8F6707] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] cursor-pointer shrink-0 accent-[#8F6707]"
                           required
                         />
-                        <label
-                          htmlFor="gdpr-consent"
-                          className="text-[11px] text-[#5A6270] leading-snug cursor-pointer select-none"
-                        >
-                          Dichiaro di aver preso visione e accetto la{" "}
+                        <div className="text-[11px] text-[#5A6270] leading-snug">
+                          <label
+                            htmlFor="gdpr-consent"
+                            className="cursor-pointer select-none"
+                          >
+                            Dichiaro di aver preso visione e accetto la Privacy Policy per il trattamento dei dati personali ai sensi del GDPR (Reg. UE 2016/679).
+                          </label>{" "}
                           <button
                             type="button"
-                            onClick={(e) => {
-                              e.preventDefault();
-                              setIsPrivacyModalOpen(true);
-                            }}
-                            className="text-[#0B1E36] font-bold underline decoration-[#B8860B] hover:text-[#B8860B] transition-colors inline"
+                            onClick={() => setIsPrivacyModalOpen(true)}
+                            className="text-[#0B1E36] font-bold underline decoration-[#8F6707] hover:text-[#8F6707] transition-colors inline cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] rounded-xs"
                           >
-                            Privacy Policy
-                          </button>{" "}
-                          per il trattamento dei dati personali ai sensi del GDPR (Reg. UE 2016/679).
-                        </label>
+                            Leggi informativa
+                          </button>
+                        </div>
                       </div>
                       {validationErrors.gdpr && (
-                        <p className="text-[11px] text-rose-600 font-medium pt-1.5 pl-6.5">
+                        <p id="gdpr-error" className="text-[11px] text-rose-700 font-medium pt-1.5 pl-6.5">
                           {validationErrors.gdpr}
                         </p>
                       )}
@@ -618,7 +653,7 @@ export default function ContactBox() {
                       whileTap={{ scale: 0.98 }}
                       type="submit"
                       disabled={status === "submitting"}
-                      className="w-full py-3.5 px-6 rounded-sm bg-[#B8860B] hover:bg-[#9a7008] text-white font-sans text-xs sm:text-sm font-bold tracking-wide transition-colors shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 min-h-[44px]"
+                      className="w-full py-3.5 px-6 rounded-sm bg-[#8F6707] hover:bg-[#755405] text-white font-sans text-xs sm:text-sm font-bold tracking-wide transition-colors shadow-xs flex items-center justify-center gap-2 cursor-pointer disabled:opacity-50 min-h-[44px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                     >
                       {status === "submitting" ? (
                         <span>{contact.formLabels.submitting}</span>
@@ -631,7 +666,7 @@ export default function ContactBox() {
                     </motion.button>
 
                     <p className="text-[11px] text-[#5A6270] text-center leading-relaxed">
-                      Nessun vincolo preventivo · Riscontro diretto del Fondatore entro 24 ore lavorative
+                      Nessun vincolo preventivo · Riscontro dalla direzione tecnica entro la giornata lavorativa
                     </p>
                   </div>
                 </motion.form>

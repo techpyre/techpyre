@@ -108,7 +108,7 @@ export default function ProjectEstimator() {
           className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 pb-6 sm:pb-8 border-b border-[#E8E2D5]"
         >
           <div className="space-y-1.5 max-w-2xl">
-            <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#B8860B] uppercase tracking-widest">
+            <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#8F6707] uppercase tracking-widest">
               SIMULATORE B2B · STIMA TRASPARENTE
             </div>
             <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#14181F] font-normal tracking-tight">
@@ -130,10 +130,14 @@ export default function ProjectEstimator() {
           {/* Selettore Tipologia & Opzioni (Colonna Sinistra) */}
           <div className="lg:col-span-7 space-y-5">
             <div className="space-y-2.5">
-              <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#0B1E36]">
+              <span id="estimator-service-label" className="block text-xs font-sans font-bold uppercase tracking-wider text-[#0B1E36]">
                 1. Seleziona la Tipologia di Intervento
-              </label>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+              </span>
+              <div
+                role="radiogroup"
+                aria-labelledby="estimator-service-label"
+                className="grid grid-cols-1 sm:grid-cols-2 gap-2.5"
+              >
                 {serviceOptions.map((opt) => {
                   const isSelected = selectedService.id === opt.id;
                   return (
@@ -144,7 +148,7 @@ export default function ProjectEstimator() {
                       aria-checked={isSelected}
                       whileTap={{ scale: 0.98 }}
                       onClick={() => setSelectedService(opt)}
-                      className={`p-3.5 rounded-sm text-left border transition-[background-color,border-color,box-shadow,color] duration-200 cursor-pointer relative min-h-[58px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8860B] ${
+                      className={`p-3.5 rounded-sm text-left border transition-[background-color,border-color,box-shadow,color] duration-200 cursor-pointer relative min-h-[58px] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] ${
                         isSelected
                           ? "bg-[#0B1E36] text-white border-[#0B1E36] shadow-md ring-1 ring-[#0B1E36]"
                           : "bg-white text-[#14181F] border-[#E8E2D5] hover:border-[#B8860B] hover:shadow-2xs"
@@ -155,14 +159,18 @@ export default function ProjectEstimator() {
                           {opt.name}
                         </span>
                         {isSelected ? (
-                          <span className="w-4 h-4 rounded-xs bg-[#B8860B] text-white text-[10px] flex items-center justify-center font-sans font-bold shrink-0 mt-0.5">
+                          <span className="w-4 h-4 rounded-xs bg-[#8F6707] text-white text-[10px] flex items-center justify-center font-sans font-bold shrink-0 mt-0.5">
                             ✓
                           </span>
                         ) : (
                           <span className="w-4 h-4 rounded-xs border border-[#E8E2D5] bg-[#F8F7F4] shrink-0 mt-0.5" />
                         )}
                       </div>
-                      <div className="text-sm font-serif font-bold pt-0.5 text-[#B8860B]">
+                      <div
+                        className={`text-sm font-serif font-bold pt-0.5 tabular-nums ${
+                          isSelected ? "text-[#C5A059]" : "text-[#8F6707]"
+                        }`}
+                      >
                         {opt.basePrice}
                       </div>
                       <div
@@ -181,45 +189,41 @@ export default function ProjectEstimator() {
             {/* Step 2: Caratteristiche Accessorie */}
             <div className="space-y-2.5 pt-2">
               <div className="flex items-center justify-between">
-                <label className="block text-xs font-sans font-bold uppercase tracking-wider text-[#0B1E36]">
+                <span id="estimator-addons-label" className="block text-xs font-sans font-bold uppercase tracking-wider text-[#0B1E36]">
                   2. Requisiti e Integrazioni Opzionali
-                </label>
-                <span className="text-[11px] text-[#5A6270] font-sans">
-                  {selectedAddons.length} selezionat{selectedAddons.length === 1 ? "o" : "i"}
+                </span>
+                <span className="text-[11px] text-[#5A6270] font-sans tabular-nums">
+                  {selectedAddons.length === 1
+                    ? "1 requisito selezionato"
+                    : `${selectedAddons.length} requisiti selezionati`}
                 </span>
               </div>
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" role="group" aria-label="Requisiti opzionali">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-2" role="group" aria-labelledby="estimator-addons-label">
                 {addonsList.map((addon) => {
                   const isChecked = selectedAddons.includes(addon.id);
                   return (
-                    <div
+                    <button
                       key={addon.id}
+                      type="button"
                       role="checkbox"
                       aria-checked={isChecked}
-                      tabIndex={0}
                       onClick={() => toggleAddon(addon.id)}
-                      onKeyDown={(e) => {
-                        if (e.key === " " || e.key === "Enter") {
-                          e.preventDefault();
-                          toggleAddon(addon.id);
-                        }
-                      }}
-                      className={`p-3 rounded-sm border cursor-pointer flex items-center justify-between transition-[background-color,border-color,box-shadow] duration-200 select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#B8860B] ${
+                      className={`w-full text-left p-3 rounded-sm border cursor-pointer flex items-center justify-between transition-[background-color,border-color,box-shadow] duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] ${
                         isChecked
                           ? "bg-[#0B1E36]/5 border-[#B8860B] shadow-2xs ring-1 ring-[#B8860B]/30"
                           : "bg-white border-[#E8E2D5] text-[#5A6270] hover:border-[#B8860B]"
                       }`}
                     >
-                      <div className="flex items-center gap-2.5">
-                        <div
+                      <span className="flex items-center gap-2.5">
+                        <span
                           className={`w-4 h-4 rounded-xs border flex items-center justify-center text-[10px] font-sans font-bold transition-colors shrink-0 ${
                             isChecked
-                              ? "bg-[#B8860B] border-[#B8860B] text-white"
+                              ? "bg-[#8F6707] border-[#8F6707] text-white"
                               : "border-[#E8E2D5] bg-white"
                           }`}
                         >
                           {isChecked ? "✓" : ""}
-                        </div>
+                        </span>
                         <span
                           className={`text-xs font-sans font-medium transition-colors ${
                             isChecked ? "text-[#0B1E36] font-bold" : "text-[#14181F]"
@@ -227,11 +231,11 @@ export default function ProjectEstimator() {
                         >
                           {addon.label}
                         </span>
-                      </div>
+                      </span>
                       <span className="text-[10px] font-sans font-medium text-[#5A6270] shrink-0 pl-1">
                         {addon.cost}
                       </span>
-                    </div>
+                    </button>
                   );
                 })}
               </div>
@@ -242,12 +246,12 @@ export default function ProjectEstimator() {
           <div className="lg:col-span-5">
             <motion.div
               layout
-              className="p-5 sm:p-6 rounded-sm bg-white border border-[#E8E2D5] shadow-xs space-y-4 relative sticky top-24"
+              className="p-5 sm:p-6 rounded-sm bg-white border border-[#E8E2D5] shadow-xs space-y-4 sticky top-24"
             >
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-[#B8860B]" />
 
               <div className="space-y-0.5">
-                <span className="text-[10px] font-bold uppercase tracking-widest text-[#B8860B] font-sans">
+                <span className="text-[10px] font-bold uppercase tracking-widest text-[#8F6707] font-sans">
                   PROSPETTO INDICATIVO B2B
                 </span>
                 <h3 className="font-serif text-xl text-[#0B1E36] font-semibold">
@@ -265,7 +269,7 @@ export default function ProjectEstimator() {
                 </div>
                 <div className="flex justify-between items-center text-xs border-t border-[#E8E2D5] pt-2">
                   <span className="text-[#5A6270] font-sans">Fascia Economica:</span>
-                  <span className="font-serif text-sm font-bold text-[#B8860B]">
+                  <span className="font-serif text-sm font-bold text-[#8F6707] tabular-nums">
                     {selectedService.basePrice}
                   </span>
                 </div>
@@ -280,8 +284,8 @@ export default function ProjectEstimator() {
                 <div className="border-t border-[#E8E2D5] pt-2 space-y-1">
                   <div className="flex justify-between items-center text-xs">
                     <span className="text-[#5A6270] font-sans">Moduli / Requisiti:</span>
-                    <span className="font-sans text-[11px] font-semibold text-[#0B1E36]">
-                      {selectedAddons.length} attiv{selectedAddons.length === 1 ? "o" : "i"}
+                    <span className="font-sans text-[11px] font-semibold text-[#0B1E36] tabular-nums">
+                      {selectedAddons.length === 1 ? "1 attivo" : `${selectedAddons.length} attivi`}
                     </span>
                   </div>
                   {selectedAddons.length > 0 ? (
@@ -294,14 +298,14 @@ export default function ProjectEstimator() {
                             key={aId}
                             className="inline-flex items-center gap-1 text-[10px] font-sans px-2 py-0.5 rounded-xs bg-white border border-[#E8E2D5] text-[#0B1E36]"
                           >
-                            <span className="text-[#B8860B] font-bold">▪</span>
+                            <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                             {addon.label}
                           </span>
                         );
                       })}
                     </div>
                   ) : (
-                    <div className="text-[11px] text-[#8C95A6] italic font-sans pt-0.5">
+                    <div className="text-[11px] text-[#5A6270] italic font-sans pt-0.5">
                       Nessun modulo aggiuntivo selezionato
                     </div>
                   )}
@@ -311,15 +315,15 @@ export default function ProjectEstimator() {
               {/* Note e Garanzie di Continuità */}
               <div className="space-y-1.5 text-xs font-sans text-[#5A6270]">
                 <div className="flex items-center gap-2 text-[#14181F] font-medium">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>Sessione di Diagnosi preliminare (30 min)</span>
                 </div>
                 <div className="flex items-center gap-2 text-[#14181F] font-medium">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>Proprietà integrale di codice e dati aziendali</span>
                 </div>
                 <div className="flex items-center gap-2 text-[#14181F] font-medium">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>Zero canoni di noleggio o vincoli futuri</span>
                 </div>
               </div>
@@ -331,13 +335,13 @@ export default function ProjectEstimator() {
                   variant="primary"
                   className="w-full text-center text-xs py-3 justify-center"
                 >
-                  <span className="inline-flex items-center gap-1.5 whitespace-nowrap">
+                  <span className="inline-flex items-center gap-1.5 sm:whitespace-nowrap">
                     Trasferisci Configurazione al Modulo
                     <ArrowRightIcon className="w-4 h-4 shrink-0" />
                   </span>
                 </Button>
                 <div className="text-[10px] text-center text-[#5A6270] pt-1.5 font-sans">
-                  Compila e pre-seleziona i dettagli nel modulo in calce
+                  Precompila servizio e requisiti nel modulo di contatto
                 </div>
               </div>
             </motion.div>

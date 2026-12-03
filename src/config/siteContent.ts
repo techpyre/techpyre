@@ -6,11 +6,11 @@ import { SiteContent } from "@/types/content";
  * Copywriting asciutto, diretto, zero bloat, ottimizzato per mobile.
  */
 const FOUNDER_NAME =
-  process.env.NEXT_PUBLIC_FOUNDER_NAME || "TechPyre Engineering";
+  process.env.NEXT_PUBLIC_FOUNDER_NAME || "TechPYRE Engineering";
 
 export const siteContent: SiteContent = {
   brand: {
-    name: "TechPyre",
+    name: "TechPYRE",
     founder: FOUNDER_NAME,
     tagline:
       "Studio di Ingegneria ed Ecosistemi Digitali per imprese B2B.",
@@ -18,7 +18,7 @@ export const siteContent: SiteContent = {
     phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "",
     location: "Sicilia, Italia · Operatività nazionale",
     headquarters: "Operatività da remoto · B2B Italia",
-    vatNumber: "In stato di costituzione",
+    vatNumber: "Disponibile su richiesta commerciale",
     badge: "STUDIO DI INGEGNERIA ED ECOSISTEMI DIGITALI",
     availabilityNote: "Sede in Italia · Operatività su tutto il territorio nazionale",
   },
@@ -103,7 +103,7 @@ export const siteContent: SiteContent = {
         timing: "Da 5 giorni lavorativi",
         target:
           "Aziende B2B con campagne attive o che necessitano di un posizionamento autorevole.",
-        ctaText: "Richiedi questo Servizio",
+        ctaText: "Richiedi Infrastruttura Web",
       },
       {
         id: "portali-ecosistemi-b2b",
@@ -191,7 +191,7 @@ export const siteContent: SiteContent = {
         shortDescription: "Portale operativo B2B con listini dinamici per partita IVA e gestione ordini automatizzata.",
         metrics: [
           { label: "Caricamento", value: "LCP < 0.4s", subtext: "Catalogo istantaneo" },
-          { label: "Core Web Vitals", value: "100 / 100", subtext: "Massima efficienza" },
+          { label: "Core Web Vitals", value: "100 / 100", subtext: "LCP, INP e CLS ottimali" },
           { label: "Affidabilità", value: "Zero Downtime", subtext: "Rete Edge globale" },
         ],
         stack: [
@@ -256,7 +256,7 @@ export const siteContent: SiteContent = {
   founder: {
     eyebrow: "DIREZIONE TECNICA · LO STUDIO E IL METODO",
     title: "Perché il 95% dei siti aziendali è un costo morto. E come lo trasformiamo in un asset.",
-    subtitle: `Posizionamento e metodo di lavoro di ${FOUNDER_NAME}, Architetto di Sistemi Digitali · TechPyre.`,
+    subtitle: `Posizionamento e metodo di lavoro di ${FOUNDER_NAME}, Architetto di Sistemi Digitali · TechPYRE.`,
     name: FOUNDER_NAME,
     role: "Fondatore & Architetto di Sistemi Digitali",
     ageBadge: "Architetto di Sistemi Digitali",
@@ -264,7 +264,7 @@ export const siteContent: SiteContent = {
       "Ingegneria del software, controllo dei dati e automazione dei processi commerciali per imprese B2B.",
     manifesto: [
       "Oggi commissionare una semplice vetrina statica significa immobilizzare budget in un costo morto. Una pagina scollegata dai processi aziendali, che impiega sei secondi a caricarsi sul telefono e perde metà dei tracciamenti, brucia investimenti pubblicitari e opportunità commerciali.",
-      "Ho fondato TechPyre con un obiettivo preciso: unire lo sviluppo software ad alte prestazioni con il tracciamento dei dati e l'automazione della rete vendita. Progettiamo ecosistemi digitali in cui piattaforma web, analisi del ROI e CRM lavorano come un unico sistema sincronizzato.",
+      "Ho fondato TechPYRE con un obiettivo preciso: unire lo sviluppo software ad alte prestazioni con il tracciamento dei dati e l'automazione della rete vendita. Progettiamo ecosistemi digitali in cui piattaforma web, analisi del ROI e CRM lavorano come un unico sistema sincronizzato.",
       "Non vendiamo ore di lavoro né template a noleggio. Grazie a un metodo ingegneristico collaudato e ad architetture modulari proprietarie, consegniamo in poche settimane infrastrutture di livello enterprise, riducendo tempi e costi per le PMI strutturate.",
       "Lavoriamo in 4 fasi chiare: (1) Audit dei flussi attuali e delle dispersioni di traffico; (2) Sviluppo dell'infrastruttura, del tracciamento Server-Side e dei collegamenti CRM; (3) Messa online a latenza zero; (4) Ottimizzazione continua basata sui dati reali di vendita.",
       "Ogni riga di codice e ogni dato raccolto restano al 100% di proprietà della tua azienda fin dal primo giorno, garantendo piena indipendenza tecnica e un ritorno sull'investimento misurabile.",
@@ -279,7 +279,7 @@ export const siteContent: SiteContent = {
         "Processi e CRM: Moduli che inviano semplici email, costringendo i commerciali a copiare i dati a mano",
         "Prestazioni e ROI: Caricamenti lenti (4-8 secondi su mobile) che disperdono il budget pubblicitario",
       ],
-      techPyreTitle: "TechPyre · Studio di Ingegneria Digitale",
+      techPyreTitle: "TechPYRE · Studio di Ingegneria Digitale",
       techPyrePoints: [
         "Proprietà e Codice: Architettura proprietaria intestata al 100% all'azienda, zero canoni di locazione",
         "Tracciamento Dati: Infrastruttura Server-Side per misurare il ritorno reale di ogni campagna",
@@ -304,9 +304,9 @@ export const siteContent: SiteContent = {
       service: "Servizio di Interesse Primario",
       message: "Situazione Attuale e Obiettivo",
       messagePlaceholder:
-        "Indica sinteticamente gli strumenti attuali e il problema principale da risolvere (lentezza, tracciamento conversioni, integrazione CRM o nuovo portale)...",
+        "Es. Sito aziendale lento su mobile (>5s), campagne Ads senza tracciamento Server-Side e contatti gestiti manualmente via email.",
       submit: "Richiedi Sessione di Diagnosi",
-      submitting: "Invio in corso...",
+      submitting: "Invio in corso…",
       privacyNote:
         "Dati trattati con la massima riservatezza nel rispetto del GDPR (Reg. UE 2016/679).",
     },
@@ -341,20 +341,20 @@ export const siteContent: SiteContent = {
       },
     ],
     feedback: {
-      successTitle: "Richiesta ricevuta con successo.",
+      successTitle: "Richiesta ricevuta.",
       successMessage:
         "Il team tecnico ha preso in carico la richiesta e ti contatterà entro la giornata lavorativa per fissare la Sessione di Diagnosi.",
       successReset: "Invia una nuova richiesta",
       errorTitle: "Impossibile inviare il modulo.",
       errorMessage:
-        `Si è verificato un errore di rete. Scrivi a ${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu"}.`,
+        `Invio non riuscito. Verifica la connessione e riprova, oppure scrivi a ${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu"}.`,
     },
   },
 
   footer: {
     summary:
       "Studio di Ingegneria ed Ecosistemi Digitali. Infrastrutture web ad alte prestazioni, portali operativi B2B, tracciamento Server-Side e automazione CRM con proprietà del codice al 100%.",
-    copyright: `© ${new Date().getFullYear()} TechPyre · Studio di Ingegneria ed Ecosistemi Digitali.`,
+    copyright: `© ${new Date().getFullYear()} TechPYRE · Studio di Ingegneria ed Ecosistemi Digitali.`,
     links: [
       {
         title: "Navigazione",
@@ -363,7 +363,7 @@ export const siteContent: SiteContent = {
           { label: "Progetti & Casi Studio", href: "/progetti" },
           { label: "Simulatore Preventivo", href: "/servizi#simulatore" },
           { label: "Lo Studio & Metodo", href: "/studio" },
-          { label: "Sessione di Diagnosi (30m)", href: "/#contatto" },
+          { label: "Sessione di Diagnosi (30 min)", href: "/#contatto" },
         ],
       },
       {

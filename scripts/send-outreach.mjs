@@ -27,7 +27,8 @@ function appendToArubaSent(user, pass, rawEmail) {
       socket.on('data', (data) => {
         if (step === 0 && data.includes('* OK')) {
           step = 1;
-          socket.write(`A1 LOGIN "${user}" "${pass}"\r\n`);
+          const esc = (v) => String(v).replace(/[\r\n]+/g, '').replace(/\\/g, '\\\\').replace(/"/g, '\\"');
+          socket.write(`A1 LOGIN "${esc(user)}" "${esc(pass)}"\r\n`);
         } else if (step === 1 && data.includes('A1 OK')) {
           step = 2;
           const len = Buffer.byteLength(rawEmail, 'utf-8');
@@ -39,9 +40,11 @@ function appendToArubaSent(user, pass, rawEmail) {
           step = 4;
           clearTimeout(timeout);
           socket.write('A3 LOGOUT\r\n');
+          socket.end();
           resolve(true);
         } else if (data.includes('NO') || data.includes('BAD')) {
           clearTimeout(timeout);
+          socket.destroy();
           resolve(false);
         }
       });
@@ -63,8 +66,12 @@ const isFollowUpFlag = args.includes('--followup');
 const stepArg = args.find((a) => a.startsWith('--step='));
 const stepNumber = stepArg ? Number(stepArg.split('=')[1]) : isFollowUpFlag ? 2 : 1;
 
-if (!slug) {
+if (!slug || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$/.test(slug)) {
   console.error('Uso: node scripts/send-outreach.mjs <slug> [--send] [--step=1|2|3|4]');
+  process.exit(1);
+}
+if (![1, 2, 3, 4].includes(stepNumber)) {
+  console.error('Parametro --step non valido: ammessi solo 1, 2, 3 o 4.');
   process.exit(1);
 }
 
@@ -183,6 +190,10 @@ console.log(packContent);
 console.log(`\nSequenza 4-Step salvata in: src/data/lead-artifacts/${lead.slug}/outreach-pack.txt`);
 
 if (shouldSend) {
+  if (lead.meta?.status === 'BLACKLISTED' || lead.meta?.status === 'INVALID_TICKET_INBOX') {
+    console.error(`Invio bloccato: il lead [${slug}] è in stato ${lead.meta.status}.`);
+    process.exit(1);
+  }
   if (stepNumber === 1 && hasLinksInInitial) {
     console.error('BLOCCO ANTI-SPAM: Lo Step 1 contiene un link http/https. Rimuovilo prima di inviare.');
     process.exit(1);
@@ -291,7 +302,10 @@ if (shouldSend) {
       ``,
       b64Body
     );
-    await appendToArubaSent(user, pass, rawHeaders.join('\r\n'));
+    const cleanHost = String(host).trim().toLowerCase();
+    if (cleanHost === 'aruba.it' || cleanHost.endsWith('.aruba.it')) {
+      await appendToArubaSent(user, pass, rawHeaders.join('\r\n'));
+    }
   } catch {
     // ignora se timeout
   }

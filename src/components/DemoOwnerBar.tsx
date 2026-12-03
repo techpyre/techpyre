@@ -40,14 +40,14 @@ export default function DemoOwnerBar({ slug, companyName }: DemoOwnerBarProps) {
   const whatsappHref = `https://wa.me/${FOUNDER_PHONE_DIGITS}?text=${whatsappText}`;
 
   return (
-    <div className="fixed bottom-3 inset-x-3 sm:inset-x-auto sm:right-5 sm:bottom-5 z-40 max-w-md">
+    <div className="fixed bottom-[4.75rem] inset-x-3 md:inset-x-auto md:right-5 md:bottom-5 z-50 max-w-md">
       <div className="rounded-xl bg-[#101214]/95 backdrop-blur-md text-zinc-100 border border-zinc-700/80 shadow-2xl px-3.5 py-2.5 flex items-center justify-between gap-3">
         <div className="min-w-0 flex-1">
           <p className="text-[11px] font-semibold text-emerald-400 uppercase tracking-wider truncate">
             Bozza riservata · {companyName}
           </p>
           <p className="text-xs text-zinc-300 truncate">
-            Vuoi attivarla o personalizzarla? Scrivici su WhatsApp
+            Vuoi attivarla o personalizzarla per la tua azienda?
           </p>
         </div>
 
@@ -57,20 +57,20 @@ export default function DemoOwnerBar({ slug, companyName }: DemoOwnerBarProps) {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => trackOwnerAction("owner_whatsapp_click")}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-xs transition-colors"
-            title="Scrivici direttamente su WhatsApp"
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-xs transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
+            title="Scrivi direttamente su WhatsApp"
           >
-            <MessageCircle className="w-3.5 h-3.5" />
-            <span>Scrivici su WhatsApp</span>
+            <MessageCircle className="w-3.5 h-3.5" aria-hidden="true" />
+            <span>Scrivi su WhatsApp</span>
           </a>
 
           <button
             type="button"
             onClick={() => setDismissed(true)}
             aria-label="Chiudi barra"
-            className="p-1 rounded-md text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/80 transition-colors cursor-pointer"
+            className="p-2 min-w-[32px] min-h-[32px] inline-flex items-center justify-center rounded-md text-zinc-400 hover:text-zinc-200 hover:bg-zinc-800/80 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-400"
           >
-            <X className="w-3.5 h-3.5" />
+            <X className="w-4 h-4" aria-hidden="true" />
           </button>
         </div>
       </div>

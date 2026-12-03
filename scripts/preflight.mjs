@@ -4,13 +4,19 @@ import path from 'path';
 import { runTrueMobileAuditAndScreenshot } from './mobile-audit-cdp.mjs';
 
 const [,, url, slug] = process.argv;
-if (!url || !slug) {
+if (!url || !slug || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$/.test(slug)) {
   console.error('Uso: node scripts/preflight.mjs <url> <slug>');
   process.exit(1);
 }
 
-const outDir = path.join(process.cwd(), 'public', 'leads', slug);
-const artifactDir = path.join(process.cwd(), 'src', 'data', 'lead-artifacts', slug);
+const leadsRoot = path.resolve(process.cwd(), 'public', 'leads');
+const artifactsRoot = path.resolve(process.cwd(), 'src', 'data', 'lead-artifacts');
+const outDir = path.resolve(leadsRoot, slug);
+const artifactDir = path.resolve(artifactsRoot, slug);
+if (!outDir.startsWith(leadsRoot + path.sep) || !artifactDir.startsWith(artifactsRoot + path.sep)) {
+  console.error('Percorso slug non consentito.');
+  process.exit(1);
+}
 fs.mkdirSync(outDir, { recursive: true });
 fs.mkdirSync(artifactDir, { recursive: true });
 
@@ -40,6 +46,7 @@ async function run() {
       Accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
     },
     redirect: 'follow',
+    signal: AbortSignal.timeout(12000),
   });
   const html = await res.text();
   const lowerHtml = html.toLowerCase();
@@ -101,8 +108,6 @@ async function run() {
     }
     return out.slice(0, 5);
   };
-
-  const phones = extractCleanPhones(html, piva);
 
   const cleanText = html
     .replace(/<script[\s\S]*?<\/script>/gi, ' ')
@@ -199,6 +204,7 @@ async function run() {
           'User-Agent':
             'Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15',
         },
+        signal: AbortSignal.timeout(8000),
       });
       const homeHtml = await homeRes.text();
       combinedHtml = html + '\n' + homeHtml;

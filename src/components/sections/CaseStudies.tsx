@@ -65,7 +65,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
           {/* Intestazione Sintetica */}
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 pb-5">
             <div className="space-y-0.5">
-              <div className="text-[10px] font-sans font-bold text-[#B8860B] uppercase tracking-widest">
+              <div className="text-[10px] font-sans font-bold text-[#8F6707] uppercase tracking-widest">
                 ARCHITETTURE REFERENCE LIVE
               </div>
               <h2 className="font-serif text-xl sm:text-2xl text-[#14181F] font-normal tracking-tight">
@@ -74,7 +74,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
             </div>
             <Link
               href="/progetti"
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B1E36] hover:text-[#B8860B] transition-colors font-sans group shrink-0"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B1E36] hover:text-[#8F6707] transition-colors font-sans group shrink-0"
             >
               <span>Vedi analisi tecnica completa</span>
               <ArrowRightIcon className="w-3.5 h-3.5 transition-transform group-hover:translate-x-1" />
@@ -132,7 +132,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
                 {/* Contenuto Scheda: Limpido, Titolo, Descrizione Breve e 2 Bottoni (Senza Benchmark) */}
                 <div className="p-4 sm:p-5 flex flex-col justify-between flex-1 gap-3">
                   <div className="space-y-1">
-                    <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B]">
+                    <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707]">
                       {project.tag}
                     </div>
                     <h3 className="font-serif text-base sm:text-lg text-[#0B1E36] font-semibold leading-snug">
@@ -150,7 +150,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
                         href={project.demoUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="py-2 px-3 rounded-sm bg-[#B8860B] hover:bg-[#9A7009] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-all shadow-2xs inline-flex items-center justify-center gap-1.5"
+                        className="py-2 px-3 rounded-sm bg-[#8F6707] hover:bg-[#755405] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-colors shadow-2xs inline-flex items-center justify-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                       >
                         <span>Live Demo</span>
                         <ArrowUpRightIcon className="w-3 h-3" />
@@ -210,13 +210,13 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
           className="flex flex-col md:flex-row md:items-end justify-between gap-4 sm:gap-6 pb-5 sm:pb-6"
         >
           <div className="max-w-3xl space-y-1.5">
-            <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#B8860B] uppercase tracking-widest">
+            <div className="text-[10px] sm:text-[11px] font-sans font-bold text-[#8F6707] uppercase tracking-widest">
               {caseStudies.eyebrow}
             </div>
 
-            <h2 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#14181F] font-normal tracking-tight leading-[1.14]">
+            <h1 className="font-serif text-2xl sm:text-3xl md:text-4xl text-[#14181F] font-normal tracking-tight leading-[1.14]">
               {caseStudies.title}
-            </h2>
+            </h1>
 
             <p className="text-xs sm:text-sm md:text-base text-[#5A6270] leading-relaxed font-sans">
               {caseStudies.subtitle}
@@ -272,7 +272,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
               <div className="p-5 sm:p-7 space-y-4">
                 <div className="space-y-1.5">
                   <div className="flex flex-wrap items-center justify-between gap-2">
-                    <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B] bg-[#B8860B]/10 px-2 py-0.5 rounded-xs">
+                    <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707] bg-[#B8860B]/10 px-2 py-0.5 rounded-xs">
                       {project.tag}
                     </span>
                     {project.clientName && (
@@ -308,7 +308,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
 
                     {project.solution && (
                       <div className="p-3 rounded-sm bg-[#B8860B]/5 border border-[#B8860B]/25 text-xs font-sans space-y-1">
-                        <div className="text-[10px] font-bold uppercase tracking-wider text-[#B8860B] flex items-center gap-1.5">
+                        <div className="text-[10px] font-bold uppercase tracking-wider text-[#8F6707] flex items-center gap-1.5">
                           <span>✓</span>
                           <span>Soluzione Applicata</span>
                         </div>
@@ -321,20 +321,20 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
                 )}
 
                 {/* Metriche */}
-                <div className="grid grid-cols-3 gap-2 py-1">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 py-1">
                   {project.metrics.map((metric, mIdx) => (
                     <div
                       key={mIdx}
                       className="p-2 sm:p-2.5 rounded-sm bg-[#F8F7F4] border border-[#E8E2D5] space-y-0.5"
                     >
-                      <div className="text-[9px] font-sans font-bold uppercase tracking-wider text-[#5A6270] truncate">
+                      <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#5A6270]">
                         {metric.label}
                       </div>
-                      <div className="font-serif font-bold text-sm sm:text-base text-[#0B1E36]">
+                      <div className="font-serif font-bold text-sm sm:text-base text-[#0B1E36] tabular-nums">
                         {metric.value}
                       </div>
                       {metric.subtext && (
-                        <div className="text-[9px] text-[#8C95A6] font-sans truncate">
+                        <div className="text-[10px] text-[#5A6270] font-sans">
                           {metric.subtext}
                         </div>
                       )}
@@ -350,7 +350,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
                   <ul className="space-y-1 text-xs text-[#5A6270] font-sans">
                     {project.highlights.map((item, hIdx) => (
                       <li key={hIdx} className="flex items-start gap-1.5">
-                        <span className="text-[#B8860B] font-bold shrink-0 mt-0.5">▪</span>
+                        <span className="text-[#8F6707] font-bold shrink-0 mt-0.5" aria-hidden="true">▪</span>
                         <span>{item}</span>
                       </li>
                     ))}
@@ -384,7 +384,7 @@ export default function CaseStudies({ variant = "teaser" }: CaseStudiesProps) {
                         href={project.demoUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="py-2 px-3 rounded-sm bg-[#B8860B] hover:bg-[#9A7009] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-all shadow-xs inline-flex items-center justify-center gap-1.5 group/demo"
+                        className="py-2 px-3 rounded-sm bg-[#8F6707] hover:bg-[#755405] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-colors shadow-xs inline-flex items-center justify-center gap-1.5 group/demo focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                       >
                         <span className="relative flex h-2 w-2 shrink-0" aria-hidden="true">
                           <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-60" />

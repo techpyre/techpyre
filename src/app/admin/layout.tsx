@@ -1,15 +1,8 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
-
-const jakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
-  display: "swap",
-});
 
 export const metadata: Metadata = {
-  title: "TechPyre - Outbound Engine Command Center",
-  description: "Dashboard privata di scouting Meta Ad Library, CRO audit e invio email",
+  title: "Console Outbound B2B",
+  description: "Console privata di scouting B2B, audit prestazionale e invio sequenze email.",
   robots: {
     index: false,
     follow: false,
@@ -22,7 +15,7 @@ export default function AdminLayout({
   children: React.ReactNode;
 }) {
   return (
-    <div className={`${jakarta.className} min-h-screen bg-zinc-950 text-zinc-100 antialiased`}>
+    <div className="min-h-screen bg-[#F8F7F4] text-[#14181F] font-sans">
       {children}
     </div>
   );

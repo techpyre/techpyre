@@ -1063,7 +1063,7 @@ const HTML_UI = `<!DOCTYPE html>
         info: 'border-white/15 bg-zinc-900/95 text-zinc-200'
       };
       el.className = \`px-4 py-2.5 rounded-xl border backdrop-blur-xl shadow-xl text-xs font-mono flex items-center gap-2 transition-all duration-300 \${colors[type] || colors.orange}\`;
-      el.innerHTML = \`<span class="w-2 h-2 rounded-full bg-orange-400 animate-ping"></span><span>\${msg}</span>\`;
+      el.innerHTML = \`<span class="w-2 h-2 rounded-full bg-orange-400 animate-ping"></span><span>\${escapeHtml(msg)}</span>\`;
       container.appendChild(el);
       setTimeout(() => {
         el.style.opacity = '0';
@@ -1100,7 +1100,7 @@ const HTML_UI = `<!DOCTYPE html>
         ? 'bg-sky-500/15 text-sky-300 border-sky-500/35'
         : 'bg-zinc-800 text-zinc-300 border-zinc-700');
       const icon = '';
-      return \`<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg text-[10px] font-mono font-bold border \${cls}">\${icon}\${status}</span>\`;
+      return \`<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg text-[10px] font-mono font-bold border \${cls}">\${icon}\${escapeHtml(status)}</span>\`;
     }
 
     // NAVIGATION & VIEWS
@@ -1288,25 +1288,27 @@ const HTML_UI = `<!DOCTYPE html>
 
         const numLcp = parseFloat(l.lcp);
         const lcpBadge = l.lcp
-          ? \`<span class="inline-flex items-center gap-1 font-mono text-[11px] font-bold px-2 py-0.5 rounded-lg \${numLcp >= 5 ? 'bg-rose-500/15 text-rose-300 border border-rose-500/30' : 'bg-amber-500/15 text-amber-300 border border-amber-500/30'}">\${l.lcp}s</span>\`
+          ? \`<span class="inline-flex items-center gap-1 font-mono text-[11px] font-bold px-2 py-0.5 rounded-lg \${numLcp >= 5 ? 'bg-rose-500/15 text-rose-300 border border-rose-500/30' : 'bg-amber-500/15 text-amber-300 border border-amber-500/30'}">\${escapeHtml(l.lcp)}s</span>\`
           : '<span class="text-zinc-600 font-mono">—</span>';
+        const safeSlug = encodeURIComponent(l.slug);
+        const safeSlugAttr = escapeHtml(l.slug);
 
         return \`
-          <tr onclick="selectLead('\${l.slug}', true)" class="\${rowCls}">
+          <tr onclick="selectLead('\${safeSlugAttr}', true)" class="\${rowCls}">
             <td class="py-3.5 pl-5 pr-3">
-              <div class="font-display font-bold text-zinc-100 truncate max-w-[210px]">\${l.company}</div>
-              <div class="text-[11px] font-mono text-zinc-500 truncate max-w-[210px]">\${l.slug}</div>
+              <div class="font-display font-bold text-zinc-100 truncate max-w-[210px]">\${escapeHtml(l.company)}</div>
+              <div class="text-[11px] font-mono text-zinc-500 truncate max-w-[210px]">\${escapeHtml(l.slug)}</div>
             </td>
             <td class="py-3.5 px-3">\${getStatusBadgeHTML(l.status)}</td>
             <td class="py-3.5 px-3">
-              <div class="text-zinc-200 font-mono text-[11px] truncate max-w-[195px]">\${l.email || '<span class="text-zinc-600">Nessuna email</span>'}</div>
-              <div class="text-[11px] text-zinc-400 truncate max-w-[195px]">\${l.owner || 'Titolare N/D'} \${l.phone ? '· <span class="text-amber-400/90 font-mono">' + l.phone + '</span>' : ''}</div>
+              <div class="text-zinc-200 font-mono text-[11px] truncate max-w-[195px]">\${l.email ? escapeHtml(l.email) : '<span class="text-zinc-600">Nessuna email</span>'}</div>
+              <div class="text-[11px] text-zinc-400 truncate max-w-[195px]">\${escapeHtml(l.owner || 'Titolare N/D')} \${l.phone ? '· <span class="text-amber-400/90 font-mono">' + escapeHtml(l.phone) + '</span>' : ''}</div>
             </td>
             <td class="py-3.5 px-3">\${lcpBadge}</td>
             <td class="py-3.5 pl-3 pr-5 text-right" onclick="event.stopPropagation()">
               <div class="inline-flex items-center gap-1.5">
-                <a href="http://localhost:3000/demo/\${l.slug}" target="_blank" class="btn-juice px-2.5 py-1 rounded-lg bg-zinc-800/90 hover:bg-zinc-700 border border-white/10 text-zinc-200 text-[11px] font-mono" title="Apri Demo Locale">:3000</a>
-                <a href="https://www.techpyre.eu/demo/\${l.slug}" target="_blank" class="btn-juice px-2.5 py-1 rounded-lg bg-orange-500/15 hover:bg-orange-500/25 border border-orange-500/30 text-orange-300 text-[11px] font-mono" title="Apri Demo Produzione">Prod ↗</a>
+                <a href="http://localhost:3000/demo/\${safeSlug}" target="_blank" rel="noopener noreferrer" class="btn-juice px-2.5 py-1 rounded-lg bg-zinc-800/90 hover:bg-zinc-700 border border-white/10 text-zinc-200 text-[11px] font-mono" title="Apri Demo Locale">:3000</a>
+                <a href="https://www.techpyre.eu/demo/\${safeSlug}" target="_blank" rel="noopener noreferrer" class="btn-juice px-2.5 py-1 rounded-lg bg-orange-500/15 hover:bg-orange-500/25 border border-orange-500/30 text-orange-300 text-[11px] font-mono" title="Apri Demo Produzione">Prod ↗</a>
               </div>
             </td>
           </tr>
@@ -1331,15 +1333,15 @@ const HTML_UI = `<!DOCTYPE html>
           </div>
           <div class="flex-1 overflow-y-auto p-2.5 space-y-2">
             \${col.items.length === 0 ? '<div class="text-[11px] font-mono text-zinc-600 text-center py-8">Vuoto</div>' : col.items.map(l => \`
-              <div onclick="selectLead('\${l.slug}', true)" class="p-3 rounded-xl border \${l.slug === selectedSlug ? 'border-orange-500 bg-orange-500/10' : 'border-white/[0.06] bg-zinc-950/80 hover:border-zinc-700'} cursor-pointer transition space-y-1.5">
+              <div onclick="selectLead('\${escapeHtml(l.slug)}', true)" class="p-3 rounded-xl border \${l.slug === selectedSlug ? 'border-orange-500 bg-orange-500/10' : 'border-white/[0.06] bg-zinc-950/80 hover:border-zinc-700'} cursor-pointer transition space-y-1.5">
                 <div class="flex items-start justify-between gap-2">
-                  <span class="font-display font-bold text-xs text-white truncate">\${l.company}</span>
-                  \${l.lcp ? \`<span class="text-[10px] font-mono text-rose-400 shrink-0">\${l.lcp}s</span>\` : ''}
+                  <span class="font-display font-bold text-xs text-white truncate">\${escapeHtml(l.company)}</span>
+                  \${l.lcp ? \`<span class="text-[10px] font-mono text-rose-400 shrink-0">\${escapeHtml(l.lcp)}s</span>\` : ''}
                 </div>
-                <div class="text-[10px] font-mono text-zinc-400 truncate">\${l.email || l.slug}</div>
+                <div class="text-[10px] font-mono text-zinc-400 truncate">\${escapeHtml(l.email || l.slug)}</div>
                 <div class="flex items-center justify-between pt-1">
                   \${getStatusBadgeHTML(l.status)}
-                  <span class="text-[10px] text-zinc-500 truncate max-w-[90px]">\${l.owner || ''}</span>
+                  <span class="text-[10px] text-zinc-500 truncate max-w-[90px]">\${escapeHtml(l.owner || '')}</span>
                 </div>
               </div>
             \`).join('')}
@@ -1428,9 +1430,9 @@ const HTML_UI = `<!DOCTYPE html>
       if (!selectedSlug) return;
       playSound('launch');
       const url = env === 'local'
-        ? \`http://localhost:3000/demo/\${selectedSlug}\`
-        : \`https://www.techpyre.eu/demo/\${selectedSlug}\`;
-      window.open(url, '_blank');
+        ? \`http://localhost:3000/demo/\${encodeURIComponent(selectedSlug)}\`
+        : \`https://www.techpyre.eu/demo/\${encodeURIComponent(selectedSlug)}\`;
+      window.open(url, '_blank', 'noopener,noreferrer');
     }
 
     // CLI STREAMING & EXECUTION
@@ -1629,6 +1631,11 @@ const HTML_UI = `<!DOCTYPE html>
 let activeChild = null;
 
 const server = http.createServer((req, res) => {
+  const host = String(req.headers.host || '').toLowerCase();
+  if (host !== `127.0.0.1:${PORT}` && host !== `localhost:${PORT}`) {
+    res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
+    return res.end('Host non autorizzato');
+  }
   const urlObj = new URL(req.url, `http://127.0.0.1:${PORT}`);
 
   const isAuthorizedPost = () => {
@@ -1729,28 +1736,37 @@ const server = http.createServer((req, res) => {
           'Transfer-Encoding': 'chunked'
         });
 
-        activeChild = spawn('node', [CLI_PATH, ...args], {
+        const child = spawn('node', [CLI_PATH, ...args], {
           cwd: PROJECT_ROOT,
           env: {
             ...process.env,
             FORCE_COLOR: '0'
           }
         });
+        activeChild = child;
 
-        activeChild.stdout.on('data', data => res.write(stripAnsi(data.toString())));
-        activeChild.stderr.on('data', data => res.write(stripAnsi(data.toString())));
-
-        activeChild.on('close', code => {
-          const statusMsg = code !== null ? `exit code ${code}` : 'interrotto';
-          res.write(`\n[Completato · ${statusMsg}]\n`);
-          res.end();
-          activeChild = null;
+        child.stdout.on('data', data => {
+          if (!res.writableEnded) res.write(stripAnsi(data.toString()));
+        });
+        child.stderr.on('data', data => {
+          if (!res.writableEnded) res.write(stripAnsi(data.toString()));
         });
 
-        activeChild.on('error', err => {
-          res.write(`\n[Errore processo]: ${err.message}\n`);
-          res.end();
-          activeChild = null;
+        child.on('close', code => {
+          const statusMsg = code !== null ? `exit code ${code}` : 'interrotto';
+          if (!res.writableEnded) {
+            res.write(`\n[Completato · ${statusMsg}]\n`);
+            res.end();
+          }
+          if (activeChild === child) activeChild = null;
+        });
+
+        child.on('error', err => {
+          if (!res.writableEnded) {
+            res.write(`\n[Errore processo]: ${err.message}\n`);
+            res.end();
+          }
+          if (activeChild === child) activeChild = null;
         });
       } catch (err) {
         if (!res.headersSent) {

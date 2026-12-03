@@ -10,7 +10,7 @@ function sanitizeSlug(slug: string): string {
   return slug.replace(/[^a-zA-Z0-9-_]/g, "");
 }
 
-function readLeadIfValid(filePath: string, withMigrationWrite: boolean): { config: LeadConfig; mtimeMs: number } | null {
+function readRawLeadIfValid(filePath: string): { rawLead: LeadConfig; mtimeMs: number } | null {
   try {
     if (!fs.existsSync(/*turbopackIgnore: true*/ filePath)) return null;
     const stat = fs.statSync(/*turbopackIgnore: true*/ filePath);
@@ -18,7 +18,7 @@ function readLeadIfValid(filePath: string, withMigrationWrite: boolean): { confi
       fs.readFileSync(/*turbopackIgnore: true*/ filePath, "utf-8")
     ) as LeadConfig;
     return {
-      config: migrateOldLeadConfig(rawLead, withMigrationWrite),
+      rawLead,
       mtimeMs: stat.mtimeMs,
     };
   } catch {
@@ -54,18 +54,18 @@ export function saveLeadConfig(slug: string, config: LeadConfig): void {
   }
 }
 
-export function loadLeadConfig(slug: string): LeadConfig | null {
+export function loadLeadConfig(slug: string, persistMigration = false): LeadConfig | null {
   const safeSlug = sanitizeSlug(slug);
   if (!safeSlug) return null;
 
   const candidates = [
-    readLeadIfValid(path.join(TMP_LEADS_DIR, `${safeSlug}.json`), true),
-    readLeadIfValid(path.join(LOCAL_LEADS_DIR, `${safeSlug}.json`), true),
-  ].filter((entry): entry is { config: LeadConfig; mtimeMs: number } => entry !== null);
+    readRawLeadIfValid(path.join(TMP_LEADS_DIR, `${safeSlug}.json`)),
+    readRawLeadIfValid(path.join(LOCAL_LEADS_DIR, `${safeSlug}.json`)),
+  ].filter((entry): entry is { rawLead: LeadConfig; mtimeMs: number } => entry !== null);
 
   if (candidates.length === 0) return null;
   candidates.sort((a, b) => b.mtimeMs - a.mtimeMs);
-  return candidates[0].config;
+  return migrateOldLeadConfig(candidates[0].rawLead, persistMigration);
 }
 
 export function listAllLeadConfigs(): Array<{ slug: string; config: LeadConfig }> {
@@ -80,11 +80,14 @@ export function listAllLeadConfigs(): Array<{ slug: string; config: LeadConfig }
 
       for (const file of files) {
         const slug = file.replace(/\.json$/, "");
-        const parsed = readLeadIfValid(/*turbopackIgnore: true*/ path.join(dir, file), false);
+        const parsed = readRawLeadIfValid(/*turbopackIgnore: true*/ path.join(dir, file));
         if (!parsed) continue;
         const existing = bySlug.get(slug);
         if (!existing || parsed.mtimeMs > existing.mtimeMs) {
-          bySlug.set(slug, parsed);
+          bySlug.set(slug, {
+            config: migrateOldLeadConfig(parsed.rawLead, false),
+            mtimeMs: parsed.mtimeMs,
+          });
         }
       }
     } catch {

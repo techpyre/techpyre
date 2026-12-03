@@ -160,9 +160,15 @@ export function parsePngRgba(buf) {
   if (![1, 2, 4, 8, 16].includes(bitDepth)) return null;
   if (colorType === 3 && !palette) return null;
 
+  const channelsCheck = getChannelsForColorType(colorType);
+  if (channelsCheck === 0) return null;
+  const expectedRowBytes = Math.ceil((width * channelsCheck * bitDepth) / 8);
+  const maxInflatedBytes = height * (1 + expectedRowBytes);
+  if (maxInflatedBytes <= 0 || maxInflatedBytes > 64 * 1024 * 1024) return null;
+
   let raw;
   try {
-    raw = zlib.inflateSync(Buffer.concat(idatChunks));
+    raw = zlib.inflateSync(Buffer.concat(idatChunks), { maxOutputLength: maxInflatedBytes });
   } catch {
     return null;
   }

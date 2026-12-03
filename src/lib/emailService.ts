@@ -17,7 +17,7 @@ import {
 } from "./scoutService";
 
 function escapeImapQuotedString(value: string): string {
-  return value.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+  return value.replace(/[\r\n]+/g, "").replace(/\\/g, "\\\\").replace(/"/g, '\\"');
 }
 
 function encodeMimeHeaderWord(value: string): string {
@@ -102,9 +102,11 @@ function appendToArubaSent(
         } else if (step === 3 && data.includes("A2 OK")) {
           clearTimeout(timeout);
           socket.write("A3 LOGOUT\r\n");
+          socket.end();
           resolve(true);
         } else if (data.includes("NO") || data.includes("BAD")) {
           clearTimeout(timeout);
+          socket.destroy();
           resolve(false);
         }
       });
@@ -203,12 +205,21 @@ export function checkRomeBusinessHours(now = new Date()): {
 }
 
 export function getTodayFirstTouchCountForSender(senderKey: string): number {
-  const todayIsoPrefix = new Date().toISOString().slice(0, 10);
+  const todayRome = new Date().toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
   const history = getOutreachHistory();
   return history.filter((item) => {
-    const isToday = item.sentAt.startsWith(todayIsoPrefix);
+    if (!item.sentAt) return false;
+    let sentDay = item.sentAt.slice(0, 10);
+    try {
+      const parsed = new Date(item.sentAt);
+      if (!Number.isNaN(parsed.getTime())) {
+        sentDay = parsed.toLocaleDateString("sv-SE", { timeZone: "Europe/Rome" });
+      }
+    } catch {}
+    const isToday = sentDay === todayRome;
     const isFirstTouch = item.type === "STEP_1" || item.type === "INITIAL";
-    const matchesSender = !item.sentBy || item.sentBy.includes(senderKey);
+    const matchesSender =
+      !item.sentBy || item.sentBy === senderKey || item.sentBy.endsWith(`(${senderKey})`);
     return isToday && isFirstTouch && matchesSender;
   }).length;
 }
@@ -312,7 +323,7 @@ export function classifyInboundReply(
     );
 
   const isOutOfOffice =
-    /assente dall'ufficio|fuori sede|out of office|in ferie|chiusura aziendale|tornero in ufficio|automatic reply|risposta automatica/i.test(
+    /assente dall'ufficio|fuori sede|out of office|in ferie|chiusura aziendale|tornero in ufficio|automatic reply|risposta automatica|vi informiamo che se avete necessit[aà] potete scrivere a|per fatture.*scrivere a|casella di posta elettronica|casella in dismissione|indirizzo mail non pi[uù] valido|non [eè] pi[uù] attiva|avviso importante\s*-\s*important notice/i.test(
       combined
     );
 
@@ -419,7 +430,6 @@ export function classifyInboundReply(
       saveLeadConfig(lead.slug, lead);
     }
 
-    const lcpVal = lead?.audit?.originalLcpSeconds ?? 6.5;
     let objectionValidation = `Capisco perfettamente il punto.`;
     if (isPriceQuestion) {
       objectionValidation = `Ottima domanda: l'intervento dipende solo da quali flussi commerciali volete automatizzare oltre alla velocita mobile, per cui preferisco evitare listini standardizzati prima di avervi mostrato il funzionamento reale.`;
@@ -498,6 +508,8 @@ export async function sendLeadOutreach({
   bypassBusinessHoursCheck = false,
   bypassRateLimitCheck = false,
   applyJitter = true,
+  jitterMinMs = 3200,
+  jitterMaxMs = 7200,
 }: {
   slug: string;
   stepNumber?: 1 | 2 | 3 | 4;
@@ -509,6 +521,8 @@ export async function sendLeadOutreach({
   bypassBusinessHoursCheck?: boolean;
   bypassRateLimitCheck?: boolean;
   applyJitter?: boolean;
+  jitterMinMs?: number;
+  jitterMaxMs?: number;
 }): Promise<{
   success: boolean;
   messageId: string;
@@ -527,7 +541,13 @@ export async function sendLeadOutreach({
   const lead = migrateOldLeadConfig(rawLead, true);
 
   if (customRecipient && customRecipient.trim()) {
-    lead.meta.targetEmail = customRecipient.trim().toLowerCase();
+    const candidateRecipient = customRecipient.trim().toLowerCase();
+    if (isHardBlockedEmail(candidateRecipient)) {
+      throw new Error(
+        `Destinatario personalizzato non valido o bloccato da Hard Blacklist: [${candidateRecipient}].`
+      );
+    }
+    lead.meta.targetEmail = candidateRecipient;
   }
 
   if (isHardBlockedEmail(lead.meta.targetEmail)) {
@@ -738,7 +758,7 @@ export async function sendLeadOutreach({
   const referencesHeaderValue = existingRefs.join(" ");
 
   if (applyJitter) {
-    await applyDeliverabilityJitter(3200, 7200);
+    await applyDeliverabilityJitter(jitterMinMs, jitterMaxMs);
   }
 
   const transporter = nodemailer.createTransport({
@@ -777,7 +797,8 @@ export async function sendLeadOutreach({
   const sentMessageId =
     formatMimeMessageId(info.messageId) || `<${Date.now()}.${lead.slug}@techpyre.eu>`;
 
-  if (host.includes("aruba.it")) {
+  const normalizedHost = host.trim().toLowerCase();
+  if (normalizedHost === "aruba.it" || normalizedHost.endsWith(".aruba.it")) {
     try {
       const encodedFromName = /^[\x20-\x7E]*$/.test(senderName)
         ? `"${senderName.replace(/"/g, "")}"`

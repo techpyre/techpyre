@@ -65,7 +65,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
-          className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[10px] sm:text-[11px] font-sans font-medium tracking-wider uppercase text-[#5A6270]/80"
+          className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 text-[10px] sm:text-[11px] font-sans font-medium tracking-wider uppercase text-[#5A6270]"
         >
           <div className="text-[#0B1E36]/80">{hero.badge}</div>
           <div>{brand.location}</div>
@@ -82,7 +82,7 @@ export default function Hero() {
           >
             <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl lg:text-[3.85rem] text-[#14181F] font-normal tracking-tight leading-[1.12]">
               <span>{hero.headline.line1}</span>
-              <span className="relative inline-block text-[#B8860B] italic font-serif">
+              <span className="relative inline-block text-[#8F6707] italic font-serif">
                 {hero.headline.highlight}
                 <svg
                   className="absolute -bottom-1.5 left-0 w-full h-2.5 text-[#C5A059]/40"
@@ -110,7 +110,7 @@ export default function Hero() {
             <div className="pt-2 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-4">
               <div className="space-y-1">
                 <Button href={hero.primaryCta.href} variant="primary" className="w-full sm:w-auto">
-                  <span className="sm:hidden">Richiedi Diagnosi Architetturale</span>
+                  <span className="sm:hidden">Richiedi Diagnosi (30 min)</span>
                   <span className="hidden sm:inline">{hero.primaryCta.label}</span>
                   <ArrowRightIcon className="w-3.5 h-3.5 shrink-0" />
                 </Button>
@@ -122,7 +122,7 @@ export default function Hero() {
               <div className="sm:self-start sm:pt-0">
                 <Button href={hero.secondaryCta.href} variant="secondary" className="w-full sm:w-auto">
                   <span>{hero.secondaryCta.label}</span>
-                  <ArrowRightIcon className="w-3.5 h-3.5 shrink-0 text-[#5A6270] group-hover:text-[#B8860B] transition-colors" />
+                  <ArrowRightIcon className="w-3.5 h-3.5 shrink-0 text-[#5A6270] group-hover:text-[#8F6707] transition-colors" />
                 </Button>
               </div>
             </div>
@@ -139,7 +139,7 @@ export default function Hero() {
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-[#B8860B]" />
 
               <div className="space-y-0.5">
-                <div className="text-[10px] font-bold uppercase tracking-widest text-[#B8860B] font-sans">
+                <div className="text-[10px] font-bold uppercase tracking-widest text-[#8F6707] font-sans">
                   GARANZIE PER L&apos;IMPRESA
                 </div>
                 <h3 className="font-serif text-lg sm:text-xl text-[#0B1E36] font-semibold">
@@ -149,31 +149,31 @@ export default function Hero() {
 
               <div className="space-y-2 text-xs font-sans text-[#5A6270] pt-1">
                 <div className="flex items-center gap-2 text-[#14181F]">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>
                     Referente unico: <strong className="text-[#0B1E36] font-semibold">{brand.founder}</strong>{" "}
-                    (<span className="text-[#B8860B] font-semibold">riscontro in giornata</span>)
+                    (<span className="text-[#8F6707] font-semibold">riscontro in giornata</span>)
                   </span>
                 </div>
                 <div className="flex items-center gap-2 text-[#14181F]">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>
                     Latenza zero: <strong className="text-[#0B1E36] font-semibold">sub-secondo</strong>{" "}
-                    (<span className="text-[#B8860B] font-semibold">zero contatti persi</span>)
+                    (<span className="text-[#8F6707] font-semibold">zero contatti persi</span>)
                   </span>
                 </div>
                 <div className="flex items-center gap-2 text-[#14181F]">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>
                     Dati &amp; CRM: <strong className="text-[#0B1E36] font-semibold">tracking reale</strong> ·{" "}
-                    <span className="text-[#B8860B] font-semibold">flussi automatizzati</span>
+                    <span className="text-[#8F6707] font-semibold">flussi automatizzati</span>
                   </span>
                 </div>
                 <div className="flex items-center gap-2 text-[#14181F]">
-                  <span className="text-[#B8860B] font-bold">▪</span>
+                  <span className="text-[#8F6707] font-bold" aria-hidden="true">▪</span>
                   <span>
                     Proprietà codice: <strong className="text-[#0B1E36] font-semibold">100% aziendale</strong>{" "}
-                    (<span className="text-[#B8860B] font-semibold">zero canoni</span>)
+                    (<span className="text-[#8F6707] font-semibold">zero canoni</span>)
                   </span>
                 </div>
               </div>
@@ -182,10 +182,10 @@ export default function Hero() {
               <div className="pt-2.5 border-t border-[#E8E2D5]">
                 <Link
                   href="/studio"
-                  className="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-sm bg-[#0B1E36] hover:bg-[#142944] active:scale-[0.99] text-[#F8F7F4] text-xs font-semibold tracking-wide transition-all shadow-xs border border-[#0B1E36] whitespace-nowrap group"
+                  className="inline-flex items-center justify-center gap-2 w-full py-2.5 px-4 rounded-sm bg-[#0B1E36] hover:bg-[#142944] active:scale-[0.99] text-[#F8F7F4] text-xs font-semibold tracking-wide transition-all shadow-xs border border-[#0B1E36] whitespace-nowrap group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                 >
-                  <span>Scopri lo studio e il metodo</span>
-                  <ArrowRightIcon className="w-3.5 h-3.5 text-[#B8860B] shrink-0 transition-transform group-hover:translate-x-1" />
+                  <span>Leggi il metodo dello studio</span>
+                  <ArrowRightIcon className="w-3.5 h-3.5 text-[#C5A059] shrink-0 transition-transform group-hover:translate-x-1" />
                 </Link>
               </div>
             </div>
@@ -212,21 +212,21 @@ export default function Hero() {
               {/* Barra esterna poco fuori dal riquadro */}
               <div className="flex items-center justify-between pb-2">
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B]">
+                  <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707]">
                     CASI STUDIO REFERENCE
                   </span>
-                  <span className="text-[10px] font-sans font-medium text-[#5A6270]">
+                  <span className="text-[10px] font-sans font-medium text-[#5A6270] tabular-nums">
                     ({activeProjectIndex + 1}/{projects.length})
                   </span>
                 </div>
 
                 <div className="flex items-center gap-2">
                   {/* Frecce navigazione: orizzontali su mobile (◀ ▶), verticali su desktop (▲ ▼) */}
-                  <div className="flex items-center gap-0.5 bg-white border border-[#E8E2D5] rounded-xs p-0.5 shadow-2xs">
+                  <div className="flex items-center gap-1 bg-white border border-[#E8E2D5] rounded-xs p-0.5 shadow-2xs">
                     <button
                       type="button"
                       onClick={prevProject}
-                      className="w-7 h-7 sm:w-6 sm:h-6 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#B8860B] transition-colors rounded-xs cursor-pointer active:scale-90"
+                      className="w-9 h-9 sm:w-7 sm:h-7 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#8F6707] transition-colors rounded-xs cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36]"
                       aria-label="Progetto precedente"
                       title="Progetto precedente"
                     >
@@ -237,7 +237,7 @@ export default function Hero() {
                     <button
                       type="button"
                       onClick={nextProject}
-                      className="w-7 h-7 sm:w-6 sm:h-6 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#B8860B] transition-colors rounded-xs cursor-pointer active:scale-90"
+                      className="w-9 h-9 sm:w-7 sm:h-7 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#8F6707] transition-colors rounded-xs cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36]"
                       aria-label="Progetto successivo"
                       title="Progetto successivo"
                     >
@@ -249,14 +249,15 @@ export default function Hero() {
                   {/* Freccia poco fuori dal riquadro che punta in alto a destra verso /progetti */}
                   <Link
                     href="/progetti"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B1E36] hover:text-[#B8860B] transition-colors group font-sans"
+                    aria-label="Tutti i progetti"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B1E36] hover:text-[#8F6707] transition-colors group font-sans focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] rounded-xs"
                     title="Vai alla pagina progetti con l'analisi tecnica completa"
                   >
                     <span className="hidden sm:inline font-sans text-[11px] text-[#5A6270] group-hover:text-[#0B1E36] transition-colors">
                       Tutti i progetti
                     </span>
-                    <span className="w-6 h-6 rounded-xs bg-white border border-[#E8E2D5] group-hover:border-[#0B1E36] group-hover:bg-[#F8F7F4] flex items-center justify-center transition-all shadow-2xs">
-                      <ArrowUpRightIcon className="w-3.5 h-3.5 text-[#0B1E36] group-hover:text-[#B8860B] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <span className="w-9 h-9 sm:w-7 sm:h-7 rounded-xs bg-white border border-[#E8E2D5] group-hover:border-[#0B1E36] group-hover:bg-[#F8F7F4] flex items-center justify-center transition-colors shadow-2xs">
+                      <ArrowUpRightIcon className="w-3.5 h-3.5 text-[#0B1E36] group-hover:text-[#8F6707] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
                   </Link>
                 </div>
@@ -264,7 +265,7 @@ export default function Hero() {
 
               {/* Riquadro Progetto: 1 alla volta, grande, limpido, a larghezza piena */}
               <div className="w-full bg-white rounded-sm border border-[#E8E2D5] shadow-xs flex flex-col justify-between overflow-hidden relative group hover:border-[#0B1E36] transition-all flex-1 sm:min-h-[420px]">
-                <AnimatePresence mode="wait">
+                <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={currentProject.id}
                     initial={{ opacity: 0, y: projectDirection * 20 }}
@@ -314,7 +315,7 @@ export default function Hero() {
                     {/* Contenuto Scheda: Esattamente come prima */}
                     <div className="p-4 sm:p-5 flex flex-col justify-between flex-1 gap-3">
                       <div className="space-y-1">
-                        <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B]">
+                        <div className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707]">
                           {currentProject.tag}
                         </div>
                         <h3 className="font-serif text-base sm:text-lg text-[#0B1E36] font-semibold leading-snug">
@@ -332,7 +333,7 @@ export default function Hero() {
                             href={currentProject.demoUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="py-2 px-3 rounded-sm bg-[#B8860B] hover:bg-[#9A7009] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-all shadow-2xs inline-flex items-center justify-center gap-1.5"
+                            className="py-2 px-3 rounded-sm bg-[#8F6707] hover:bg-[#755405] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-colors shadow-2xs inline-flex items-center justify-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                           >
                             <span>Live Demo</span>
                             <ArrowUpRightIcon className="w-3 h-3" />
@@ -362,21 +363,21 @@ export default function Hero() {
               {/* Barra esterna allineata alla colonna sinistra */}
               <div className="flex items-center justify-between pb-2">
                 <div className="flex items-center gap-2">
-                  <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B]">
+                  <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707]">
                     SERVIZI B2B
                   </span>
-                  <span className="text-[10px] font-sans font-medium text-[#5A6270]">
+                  <span className="text-[10px] font-sans font-medium text-[#5A6270] tabular-nums">
                     ({activeServiceIndex + 1}/{serviceList.length})
                   </span>
                 </div>
 
                 <div className="flex items-center gap-2">
                   {/* Frecce sopra/sotto per scorrimento verticale SU DESKTOP E TABLET */}
-                  <div className="flex items-center gap-0.5 bg-white border border-[#E8E2D5] rounded-xs p-0.5 shadow-2xs">
+                  <div className="flex items-center gap-1 bg-white border border-[#E8E2D5] rounded-xs p-0.5 shadow-2xs">
                     <button
                       type="button"
                       onClick={prevService}
-                      className="w-7 h-7 sm:w-6 sm:h-6 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#B8860B] transition-colors rounded-xs cursor-pointer active:scale-90"
+                      className="w-9 h-9 sm:w-7 sm:h-7 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#8F6707] transition-colors rounded-xs cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36]"
                       aria-label="Servizio precedente"
                       title="Servizio precedente"
                     >
@@ -386,7 +387,7 @@ export default function Hero() {
                     <button
                       type="button"
                       onClick={nextService}
-                      className="w-7 h-7 sm:w-6 sm:h-6 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#B8860B] transition-colors rounded-xs cursor-pointer active:scale-90"
+                      className="w-9 h-9 sm:w-7 sm:h-7 flex items-center justify-center hover:bg-[#F8F7F4] text-[#0B1E36] hover:text-[#8F6707] transition-colors rounded-xs cursor-pointer active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36]"
                       aria-label="Servizio successivo"
                       title="Servizio successivo"
                     >
@@ -397,14 +398,15 @@ export default function Hero() {
                   {/* Freccia poco fuori dal riquadro che porta a /servizi */}
                   <Link
                     href="/servizi"
-                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B1E36] hover:text-[#B8860B] transition-colors group font-sans"
+                    aria-label="Tutti i servizi"
+                    className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0B1E36] hover:text-[#8F6707] transition-colors group font-sans focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] rounded-xs"
                     title="Vai alla pagina con il listino completo e il simulatore"
                   >
                     <span className="hidden sm:inline font-sans text-[11px] text-[#5A6270] group-hover:text-[#0B1E36] transition-colors">
                       Tutti i servizi
                     </span>
-                    <span className="w-6 h-6 rounded-xs bg-white border border-[#E8E2D5] group-hover:border-[#0B1E36] group-hover:bg-[#F8F7F4] flex items-center justify-center transition-all shadow-2xs">
-                      <ArrowUpRightIcon className="w-3.5 h-3.5 text-[#0B1E36] group-hover:text-[#B8860B] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                    <span className="w-9 h-9 sm:w-7 sm:h-7 rounded-xs bg-white border border-[#E8E2D5] group-hover:border-[#0B1E36] group-hover:bg-[#F8F7F4] flex items-center justify-center transition-colors shadow-2xs">
+                      <ArrowUpRightIcon className="w-3.5 h-3.5 text-[#0B1E36] group-hover:text-[#8F6707] transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                     </span>
                   </Link>
                 </div>
@@ -413,7 +415,7 @@ export default function Hero() {
               {/* Riquadro Servizio: Slider verticale senza screenshot */}
               <div className="w-full bg-white rounded-sm border border-[#E8E2D5] shadow-xs flex flex-col justify-between overflow-hidden relative group hover:border-[#B8860B] transition-all flex-1 sm:min-h-[420px]">
                 <div className="absolute top-0 left-0 right-0 h-[2px] bg-[#B8860B]" />
-                <AnimatePresence mode="wait">
+                <AnimatePresence mode="wait" initial={false}>
                   <motion.div
                     key={currentService.id}
                     initial={{ opacity: 0, y: serviceDirection * 20 }}
@@ -424,7 +426,7 @@ export default function Hero() {
                   >
                     <div className="space-y-3">
                       <div className="flex items-center justify-between">
-                        <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B]">
+                        <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707]">
                           SERVIZIO {currentService.number} · OFFERTA B2B
                         </span>
                         <span className="text-[10px] font-sans font-medium text-[#5A6270] bg-[#F8F7F4] border border-[#E8E2D5] px-2 py-0.5 rounded-xs">
@@ -437,7 +439,7 @@ export default function Hero() {
                           {currentService.name}
                         </h3>
                         <div className="flex items-baseline gap-2 pt-1.5">
-                          <span className="text-lg sm:text-xl font-bold text-[#B8860B] font-serif">
+                          <span className="text-lg sm:text-xl font-bold text-[#8F6707] font-serif tabular-nums">
                             {currentService.price}
                           </span>
                           <span className="text-xs text-[#5A6270] font-sans">
@@ -458,8 +460,8 @@ export default function Hero() {
                         <ul className="space-y-1 text-xs font-sans text-[#14181F]">
                           {currentService.deliverables.slice(0, 3).map((item, idx) => (
                             <li key={idx} className="flex items-start gap-2">
-                              <span className="text-[#B8860B] font-bold text-xs shrink-0 mt-0.5">▪</span>
-                              <span className="line-clamp-1">{item}</span>
+                              <span className="text-[#8F6707] font-bold text-xs shrink-0 mt-0.5" aria-hidden="true">▪</span>
+                              <span>{item}</span>
                             </li>
                           ))}
                         </ul>
@@ -470,7 +472,7 @@ export default function Hero() {
                     <div className="pt-3 border-t border-[#E8E2D5]/70">
                       <Link
                         href="/servizi"
-                        className="w-full py-2.5 px-4 rounded-sm bg-[#B8860B] hover:bg-[#9A7009] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-all shadow-2xs inline-flex items-center justify-center gap-2 group/btn"
+                        className="w-full py-2.5 px-4 rounded-sm bg-[#8F6707] hover:bg-[#755405] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-colors shadow-2xs inline-flex items-center justify-center gap-2 group/btn focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] focus-visible:ring-offset-2"
                       >
                         <span>Configura nel simulatore</span>
                         <ArrowRightIcon className="w-3.5 h-3.5 shrink-0 transition-transform group-hover/btn:translate-x-1" />

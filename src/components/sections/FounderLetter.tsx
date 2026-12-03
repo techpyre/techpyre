@@ -33,7 +33,7 @@ export default function FounderLetter() {
           transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
           className="max-w-3xl space-y-2 pb-8 sm:pb-12"
         >
-          <div className="text-[10px] sm:text-[11px] font-sans font-bold uppercase tracking-widest text-[#B8860B]">
+          <div className="text-[10px] sm:text-[11px] font-sans font-bold uppercase tracking-widest text-[#8F6707]">
             {founder.eyebrow}
           </div>
           <h1 className="font-serif text-3xl sm:text-4xl md:text-5xl text-[#14181F] font-normal tracking-tight leading-[1.12]">
@@ -108,7 +108,7 @@ export default function FounderLetter() {
               <div className="pt-2">
                 <Link
                   href="/#contatto"
-                  className="w-full py-2.5 px-4 rounded-sm bg-[#B8860B] hover:bg-[#9A7009] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-all shadow-2xs inline-flex items-center justify-center gap-2 group"
+                  className="w-full py-2.5 px-4 rounded-sm bg-[#8F6707] hover:bg-[#755405] active:scale-[0.99] text-white font-sans text-xs font-semibold tracking-wide transition-colors shadow-2xs inline-flex items-center justify-center gap-2 group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1E36]"
                 >
                   <span>Richiedi Diagnosi Architetturale</span>
                   <ArrowRightIcon className="w-3.5 h-3.5 shrink-0 transition-transform group-hover:translate-x-1" />
@@ -129,7 +129,7 @@ export default function FounderLetter() {
             <div className="absolute top-0 left-0 right-0 h-[2px] bg-[#0B1E36]" />
 
             <div className="space-y-1">
-              <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#B8860B]">
+              <span className="text-[10px] font-sans font-bold uppercase tracking-wider text-[#8F6707]">
                 LO STUDIO &amp; IL METODO IN 4 FASI
               </span>
               <h2 className="font-serif text-2xl sm:text-3xl text-[#14181F] font-normal tracking-tight">
@@ -170,8 +170,9 @@ export default function FounderLetter() {
                 <div className="pt-2">
                   <button
                     type="button"
+                    aria-expanded={showFullManifesto}
                     onClick={() => setShowFullManifesto(!showFullManifesto)}
-                    className="text-xs font-sans font-bold text-[#B8860B] hover:text-[#0B1E36] transition-colors cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap group"
+                    className="text-xs font-sans font-bold text-[#8F6707] hover:text-[#0B1E36] transition-colors cursor-pointer inline-flex items-center gap-1.5 whitespace-nowrap group focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] rounded-xs"
                   >
                     <span>
                       {showFullManifesto
@@ -204,11 +205,11 @@ export default function FounderLetter() {
           className="mt-12 sm:mt-16 pt-8 border-t border-[#E8E2D5]"
         >
           <div className="max-w-2xl space-y-1 mb-6">
-            <span className="text-[10px] font-sans font-bold uppercase tracking-widest text-[#B8860B]">
+            <span className="text-[10px] font-sans font-bold uppercase tracking-widest text-[#8F6707]">
               COMPARAZIONE ARCHITETTURALE
             </span>
             <h3 className="font-serif text-xl sm:text-2xl md:text-3xl text-[#14181F] font-normal">
-              TechPyre vs. Alternative di Mercato
+              TechPYRE a confronto con le alternative di mercato
             </h3>
           </div>
 
@@ -235,7 +236,7 @@ export default function FounderLetter() {
             <div className="p-5 sm:p-6 rounded-sm bg-white border-2 border-[#B8860B] space-y-3 shadow-xs relative">
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-[#B8860B]" />
               <div className="flex flex-wrap items-center justify-between gap-1 border-b border-[#E8E2D5] pb-2.5">
-                <span className="text-[10px] sm:text-[11px] font-sans uppercase font-bold text-[#B8860B]">
+                <span className="text-[10px] sm:text-[11px] font-sans uppercase font-bold text-[#8F6707]">
                   MODELLO TECHPYRE
                 </span>
                 <span className="text-emerald-700 text-xs font-sans font-bold">✓ Ecosistema Proprietario</span>

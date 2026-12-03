@@ -7,6 +7,13 @@ import {
   getSessionCookieOptions,
   validateUserCredentials,
 } from "@/lib/adminAuth";
+import { createInMemoryRateLimiter, getTrustedClientIp } from "@/lib/netSafety";
+
+const isLoginRateLimited = createInMemoryRateLimiter({
+  maxRequests: 10,
+  windowMs: 15 * 60 * 1000,
+  maxEntries: 1000,
+});
 
 export async function GET() {
   const user = await getAdminSession();
@@ -18,10 +25,33 @@ export async function GET() {
 
 export async function POST(request: Request) {
   try {
-    const body = await request.json();
-    const { username, password } = body;
+    const ip = getTrustedClientIp(request.headers);
+    if (isLoginRateLimited(ip)) {
+      return NextResponse.json(
+        { error: "Troppi tentativi di accesso. Riprova tra 15 minuti." },
+        { status: 429 }
+      );
+    }
 
-    if (!username || !password) {
+    let body: unknown;
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json({ error: "Richiesta JSON non valida." }, { status: 400 });
+    }
+
+    if (typeof body !== "object" || body === null || Array.isArray(body)) {
+      return NextResponse.json({ error: "Payload non valido." }, { status: 400 });
+    }
+
+    const { username, password } = body as Record<string, unknown>;
+
+    if (
+      typeof username !== "string" ||
+      typeof password !== "string" ||
+      !username.trim() ||
+      !password.trim()
+    ) {
       return NextResponse.json(
         { error: "Inserisci username e password." },
         { status: 400 }
@@ -54,9 +84,8 @@ export async function POST(request: Request) {
       message: `Benvenuto, ${userProfile.displayName}!`,
       user: userProfile,
     });
-  } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Errore durante l'autenticazione";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Errore durante l'autenticazione" }, { status: 500 });
   }
 }
 

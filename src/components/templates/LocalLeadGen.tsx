@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useState } from "react";
 import { Check, MapPin, Phone, ShieldCheck, Star, ArrowRight } from "lucide-react";
 import { motion } from "framer-motion";
 import { LeadConfig } from "@/types/lead";
@@ -14,6 +14,7 @@ interface TemplateProps {
 
 export default function LocalLeadGen({ data }: TemplateProps) {
   const { meta, content, theme } = data;
+  const [heroImgError, setHeroImgError] = useState(false);
   const isDarkHeader = theme.headerBgMode === "dark";
   const phoneDigits = String(meta.phone || "").replace(/\D/g, "");
   const hasRealPhone = phoneDigits.length >= 8 && !/^(\+?39)?02?0{5,}$/.test(phoneDigits);
@@ -84,6 +85,7 @@ export default function LocalLeadGen({ data }: TemplateProps) {
         </div>
       </header>
 
+      <main id="main-content">
       {/* Hero Split 50/50: A sinistra promessa e garanzie, a destra il Quiz Preventivo */}
       <section className="demo-section bg-[#FAFAF9] border-b border-stone-200">
         <div className="demo-container">
@@ -184,14 +186,24 @@ export default function LocalLeadGen({ data }: TemplateProps) {
               className="lg:col-span-7"
             >
               <figure className="rounded-xl overflow-hidden border border-stone-200 bg-stone-100 shadow-sm">
-                <img
-                  src={content.heroImageLocalPath}
-                  alt={`${meta.companyName} - Intervento a ${meta.city}`}
-                  fetchPriority="high"
-                  width={800}
-                  height={500}
-                  className="w-full aspect-[16/10] object-cover"
-                />
+                {content.heroImageLocalPath && !heroImgError ? (
+                  <>
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={content.heroImageLocalPath}
+                      alt={`${meta.companyName} - Intervento a ${meta.city}`}
+                      fetchPriority="high"
+                      width={800}
+                      height={500}
+                      onError={() => setHeroImgError(true)}
+                      className="w-full aspect-[16/10] object-cover"
+                    />
+                  </>
+                ) : (
+                  <div className="w-full aspect-[16/10] bg-stone-900 text-white p-8 flex flex-col justify-end">
+                    <div className="text-lg font-bold">{meta.companyName} · {meta.city}</div>
+                  </div>
+                )}
                 {content.heroImageCaption && (
                   <figcaption className="px-5 py-3 bg-white border-t border-stone-200 text-xs text-stone-600 font-medium flex items-center justify-between">
                     <span>{content.heroImageCaption}</span>
@@ -342,6 +354,7 @@ export default function LocalLeadGen({ data }: TemplateProps) {
           </div>
         </div>
       </section>
+      </main>
 
       {/* Footer Ufficiale con Firma TechPYRE */}
       <TechPyreFooter data={data} />

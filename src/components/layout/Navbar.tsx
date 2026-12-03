@@ -95,18 +95,22 @@ export default function Navbar() {
 
   // Blocca lo scroll del body quando il menu mobile è aperto
   useEffect(() => {
-    if (mobileMenuOpen) {
-      document.body.style.overflow = "hidden";
-    } else {
-      document.body.style.overflow = "";
-    }
+    if (!mobileMenuOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
     return () => {
-      document.body.style.overflow = "";
+      document.body.style.overflow = previousOverflow;
     };
   }, [mobileMenuOpen]);
 
   return (
     <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:px-4 focus:py-2.5 focus:rounded-sm focus:bg-[#0B1E36] focus:text-white focus:text-xs focus:font-semibold focus:outline-none focus:ring-2 focus:ring-[#C5A059]"
+      >
+        Salta al contenuto principale
+      </a>
       {/* Filetto di progressione lettura persistente a bordo schermo quando la navbar si ritrae */}
       <div
         className={`fixed top-0 left-0 right-0 h-[2px] bg-[#E8E2D5]/50 z-50 pointer-events-none transition-opacity duration-500 ${
@@ -126,6 +130,7 @@ export default function Navbar() {
       */}
       <motion.header
         initial={false}
+        inert={!isVisible}
         animate={{
           y: isVisible ? "0%" : "-118%",
           opacity: isVisible ? 1 : 0,
@@ -244,7 +249,7 @@ export default function Navbar() {
       */}
       <nav
         aria-label="Navigazione rapida pagine"
-        className={`fixed bottom-5 left-4 z-40 lg:hidden flex items-center gap-1.5 transition-opacity duration-300 ${
+        className={`fixed bottom-5 left-2.5 sm:left-4 z-40 lg:hidden flex items-center gap-1 sm:gap-1.5 transition-opacity duration-300 ${
           mobileMenuOpen ? "opacity-0 pointer-events-none" : "opacity-100"
         }`}
       >
@@ -266,7 +271,7 @@ export default function Navbar() {
               }}
               aria-label={label}
               aria-current={isCurrent ? "page" : undefined}
-              className={`w-11 h-11 flex flex-col items-center justify-center rounded-sm backdrop-blur-md shadow-xl shadow-black/25 cursor-pointer active:scale-95 transition-[color,background-color,border-color,transform] duration-200 relative ${
+              className={`w-11 h-11 flex flex-col items-center justify-center rounded-sm backdrop-blur-md shadow-xl shadow-black/25 cursor-pointer active:scale-95 transition-[color,background-color,border-color,transform] duration-200 relative focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] ${
                 isCurrent
                   ? "bg-[#0A192F] border-2 border-[#C5A059] text-[#C5A059]"
                   : "bg-[#0A192F]/90 border border-white/15 text-white hover:border-[#C5A059]/40"
@@ -278,7 +283,7 @@ export default function Navbar() {
                 }`}
               />
               <span
-                className={`text-[8px] font-sans font-semibold mt-0.5 leading-none transition-colors ${
+                className={`text-[10px] font-sans font-semibold mt-0.5 leading-none transition-colors ${
                   isCurrent ? "text-[#C5A059]" : "text-[#CBD7E3]"
                 }`}
               >
@@ -296,18 +301,18 @@ export default function Navbar() {
         FLOATING ACTION BUTTON (SOLO SU MOBILE) IN BASSO A DESTRA
       */}
       <div
-        className={`fixed bottom-5 right-4 z-40 lg:hidden transition-opacity duration-300 ${
+        className={`fixed bottom-5 right-2.5 sm:right-4 z-40 lg:hidden transition-opacity duration-300 ${
           mobileMenuOpen ? "opacity-0 pointer-events-none" : "opacity-100"
         }`}
       >
         <Link
           href="/#contatto"
-          aria-label="Richiedi incontro di 30 minuti"
-          className="inline-flex rounded-sm bg-[#0A192F] hover:bg-[#142944] border border-[#C5A059]/60 text-white px-3.5 py-3 items-center gap-2 font-sans font-bold text-xs tracking-wide min-h-[44px] shadow-xl shadow-black/30 active:scale-95 transition-all group cursor-pointer"
+          aria-label="Diagnosi 30 min · Richiedi sessione tecnica"
+          className="inline-flex rounded-sm bg-[#0A192F] hover:bg-[#142944] border border-[#C5A059]/60 text-white px-2.5 sm:px-3.5 py-3 items-center gap-1.5 sm:gap-2 font-sans font-bold text-xs tracking-wide min-h-[44px] shadow-xl shadow-black/30 active:scale-95 transition-[background-color,border-color,transform] group cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059]"
         >
           <CalendarIcon className="w-4 h-4 text-[#C5A059] shrink-0" />
-          <span className="whitespace-nowrap">Diagnosi 30m</span>
-          <ArrowRightIcon className="w-3.5 h-3.5 text-[#C5A059] shrink-0 group-hover:translate-x-0.5 transition-transform" />
+          <span className="whitespace-nowrap">Diagnosi 30 min</span>
+          <ArrowRightIcon className="hidden min-[360px]:block w-3.5 h-3.5 text-[#C5A059] shrink-0 group-hover:translate-x-0.5 transition-transform" />
         </Link>
       </div>
 
@@ -331,9 +336,9 @@ export default function Navbar() {
               transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
               className="fixed top-[calc(env(safe-area-inset-top,0px)+3.85rem)] right-3.5 sm:right-6 w-60 sm:w-64 bg-white/98 backdrop-blur-xl rounded-sm border border-[#E8E2D5] shadow-2xl z-50 p-2.5 space-y-1.5"
             >
-              <div className="flex items-center justify-between px-2 py-1 text-[9px] font-sans font-bold uppercase tracking-widest text-[#B8860B] border-b border-[#E8E2D5]/70">
+              <div className="flex items-center justify-between px-2 py-1 text-[9px] font-sans font-bold uppercase tracking-widest text-[#8F6707] border-b border-[#E8E2D5]/70">
                 <span>Navigazione</span>
-                <span className="text-[#5A6270] font-serif font-semibold">TechPyre</span>
+                <span className="text-[#5A6270] font-serif font-semibold">TechPYRE</span>
               </div>
 
               <nav className="flex flex-col space-y-0.5" aria-label="Menu mobile">
@@ -343,10 +348,10 @@ export default function Navbar() {
                     href={link.href}
                     onClick={() => setMobileMenuOpen(false)}
                     aria-current={isActive(link.href) ? "page" : undefined}
-                    className={`flex items-center justify-between px-2.5 py-2.5 rounded-xs text-xs font-serif transition-colors ${
+                    className={`flex items-center justify-between px-2.5 py-2.5 rounded-xs text-xs font-serif transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0B1E36] ${
                       isActive(link.href)
-                        ? "bg-[#0B1E36]/5 text-[#B8860B] font-bold"
-                        : "text-[#0B1E36] hover:bg-[#F8F7F4] hover:text-[#B8860B]"
+                        ? "bg-[#0B1E36]/5 text-[#8F6707] font-bold"
+                        : "text-[#0B1E36] hover:bg-[#F8F7F4] hover:text-[#8F6707]"
                     }`}
                   >
                     <span>{link.label}</span>

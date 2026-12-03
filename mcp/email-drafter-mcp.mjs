@@ -11,10 +11,22 @@ const LEADS_DATA_DIR = path.join(process.cwd(), 'src', 'data', 'leads');
 const LEAD_ARTIFACTS_DIR = path.join(process.cwd(), 'src', 'data', 'lead-artifacts');
 const BASE_DEMO_URL = process.env.NEXT_PUBLIC_DEMO_DOMAIN || 'https://www.techpyre.eu';
 
+function assertSafeSlug(slug) {
+  if (typeof slug !== 'string' || !/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$/.test(slug)) {
+    throw new Error(`Slug non valido: ${String(slug)}`);
+  }
+  return slug;
+}
+
 function loadLeadConfig(slug) {
-  const filePath = path.join(LEADS_DATA_DIR, `${slug}.json`);
+  const safeSlug = assertSafeSlug(slug);
+  const root = path.resolve(LEADS_DATA_DIR);
+  const filePath = path.resolve(root, `${safeSlug}.json`);
+  if (!filePath.startsWith(root + path.sep)) {
+    throw new Error('Percorso file non consentito');
+  }
   if (!fs.existsSync(filePath)) {
-    throw new Error(`File lead non trovato: src/data/leads/${slug}.json`);
+    throw new Error(`File lead non trovato: src/data/leads/${safeSlug}.json`);
   }
   return JSON.parse(fs.readFileSync(filePath, 'utf-8'));
 }
@@ -109,7 +121,12 @@ function handleToolCall(name, args) {
 
   if (name === 'save_outreach_draft') {
     const lead = loadLeadConfig(args.slug);
-    const outDir = path.join(LEAD_ARTIFACTS_DIR, lead.slug);
+    const safeLeadSlug = assertSafeSlug(lead.slug);
+    const artifactsRoot = path.resolve(LEAD_ARTIFACTS_DIR);
+    const outDir = path.resolve(artifactsRoot, safeLeadSlug);
+    if (!outDir.startsWith(artifactsRoot + path.sep)) {
+      throw new Error('Directory di destinazione non consentita');
+    }
     fs.mkdirSync(outDir, { recursive: true });
     const packText = buildOutreachPackText(lead);
     const outPath = path.join(outDir, 'outreach-pack.txt');

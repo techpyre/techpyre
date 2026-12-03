@@ -53,13 +53,13 @@ export function verifyPassword(password: string, storedHash: string): boolean {
 
 export function loadUsersRegistry(): Record<string, StoredAdminUser> {
   const raw = process.env.ADMIN_USERS_JSON?.trim();
-  if (!raw) return {};
+  if (!raw) return Object.create(null);
 
   let parsed: unknown;
   try {
     parsed = JSON.parse(raw);
   } catch {
-    return {};
+    return Object.create(null);
   }
 
   const list = Array.isArray(parsed)
@@ -68,7 +68,7 @@ export function loadUsersRegistry(): Record<string, StoredAdminUser> {
     ? Object.values(parsed)
     : [];
 
-  const registry: Record<string, StoredAdminUser> = {};
+  const registry: Record<string, StoredAdminUser> = Object.create(null);
   for (const entry of list) {
     if (typeof entry !== "object" || entry === null) continue;
     const item = entry as Record<string, unknown>;
@@ -163,12 +163,17 @@ export function generateTokenForUser(username: string): string | null {
 }
 
 export function validateUserCredentials(username: string, password: string): UserProfile | null {
-  if (!username || !password) return null;
+  if (typeof username !== "string" || typeof password !== "string" || !username || !password) {
+    return null;
+  }
   const cleanUser = username.toLowerCase().trim();
   const cleanPass = password.trim();
   const registry = loadUsersRegistry();
   const user = registry[cleanUser];
-  if (!user) return null;
+  if (!user) {
+    crypto.scryptSync(cleanPass, "00000000000000000000000000000000", 64);
+    return null;
+  }
   return verifyPassword(cleanPass, user.passwordHash) ? user.profile : null;
 }
 

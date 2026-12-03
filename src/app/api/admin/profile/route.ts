@@ -1,7 +1,10 @@
 import { NextResponse } from "next/server";
 import nodemailer from "nodemailer";
 import { getAdminSession } from "@/lib/adminAuth";
+import { assertSafePublicHost } from "@/lib/netSafety";
 import { getUserSmtp, saveUserSmtp, UserSmtpConfig } from "@/lib/userSmtpStorage";
+
+const ALLOWED_SMTP_PORTS = new Set([25, 465, 587, 2525]);
 
 export async function GET() {
   const user = await getAdminSession();
@@ -56,7 +59,16 @@ export async function POST(request: Request) {
   }
 
   try {
-    const body = await request.json();
+    let body: unknown;
+    try {
+      body = await request.json();
+    } catch {
+      return NextResponse.json({ error: "Payload JSON non valido." }, { status: 400 });
+    }
+    if (typeof body !== "object" || body === null || Array.isArray(body)) {
+      return NextResponse.json({ error: "Payload non valido." }, { status: 400 });
+    }
+
     const {
       smtpHost,
       smtpPort,
@@ -65,25 +77,51 @@ export async function POST(request: Request) {
       senderName,
       senderEmail,
       testOnly,
-    } = body;
+    } = body as Record<string, unknown>;
 
-    if (!smtpHost || !smtpUser || !smtpPass) {
+    if (
+      typeof smtpHost !== "string" ||
+      !smtpHost.trim() ||
+      typeof smtpUser !== "string" ||
+      !smtpUser.trim() ||
+      typeof smtpPass !== "string" ||
+      !smtpPass.trim()
+    ) {
       return NextResponse.json(
         { error: "Compila tutti i campi obbligatori: Server Host, Utente/Email e Password." },
         { status: 400 }
       );
     }
 
-    const portNum = Number(smtpPort || 465);
+    const portNum = Number(smtpPort ?? 465);
+    if (!Number.isInteger(portNum) || !ALLOWED_SMTP_PORTS.has(portNum)) {
+      return NextResponse.json(
+        { error: "Porta SMTP non valida (porte consentite: 25, 465, 587, 2525)." },
+        { status: 400 }
+      );
+    }
+
+    let cleanHost: string;
+    try {
+      cleanHost = await assertSafePublicHost(smtpHost);
+    } catch {
+      return NextResponse.json(
+        { error: "Host SMTP non valido o non consentito." },
+        { status: 400 }
+      );
+    }
+
+    const cleanSmtpUser = smtpUser.replace(/[\r\n]+/g, "").trim();
+    const cleanSmtpPass = smtpPass.trim();
 
     // Test di connessione con nodemailer
     const transporter = nodemailer.createTransport({
-      host: smtpHost.trim(),
+      host: cleanHost,
       port: portNum,
       secure: portNum === 465,
       auth: {
-        user: smtpUser.trim(),
-        pass: smtpPass.trim(),
+        user: cleanSmtpUser,
+        pass: cleanSmtpPass,
       },
       connectionTimeout: 8000,
     });
@@ -91,10 +129,11 @@ export async function POST(request: Request) {
     try {
       await transporter.verify();
     } catch (testErr: unknown) {
-      const msg = testErr instanceof Error ? testErr.message : "Errore verifica SMTP";
+      console.error("[Admin Profile SMTP verify failed]", testErr);
       return NextResponse.json(
         {
-          error: `Verifica connessione fallita: ${msg}. Se usi Gmail, ricorda di usare una "Password per le app" e non la password del tuo account Google.`,
+          error:
+            'Verifica connessione SMTP fallita. Controlla host, porta e credenziali (se usi Gmail, usa una "Password per le app" e non la password del tuo account Google).',
         },
         { status: 400 }
       );
@@ -107,16 +146,32 @@ export async function POST(request: Request) {
       });
     }
 
+    const cleanHeader = (val: unknown, fallback: string) =>
+      (typeof val === "string" && val.trim() ? val : fallback).replace(/[\r\n]+/g, " ").trim();
+    const cleanSenderEmail = cleanHeader(senderEmail, cleanSmtpUser);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cleanSenderEmail)) {
+      return NextResponse.json(
+        { error: "Indirizzo mittente/Reply-To non valido." },
+        { status: 400 }
+      );
+    }
+
     const configToSave: UserSmtpConfig = {
-      smtpHost: smtpHost.trim(),
+      smtpHost: cleanHost,
       smtpPort: portNum,
-      smtpUser: smtpUser.trim(),
-      smtpPass: smtpPass.trim(),
-      senderName: (senderName || user.displayName).trim(),
-      senderEmail: (senderEmail || smtpUser).trim(),
+      smtpUser: cleanSmtpUser,
+      smtpPass: cleanSmtpPass,
+      senderName: cleanHeader(senderName, user.displayName),
+      senderEmail: cleanSenderEmail,
     };
 
-    saveUserSmtp(user.username, configToSave);
+    const saved = saveUserSmtp(user.username, configToSave);
+    if (!saved) {
+      return NextResponse.json(
+        { error: "Impossibile salvare la configurazione SMTP sul server." },
+        { status: 500 }
+      );
+    }
 
     return NextResponse.json({
       success: true,
@@ -129,8 +184,7 @@ export async function POST(request: Request) {
         senderEmail: configToSave.senderEmail,
       },
     });
-  } catch (err: unknown) {
-    const message = err instanceof Error ? err.message : "Errore durante il salvataggio";
-    return NextResponse.json({ error: message }, { status: 500 });
+  } catch {
+    return NextResponse.json({ error: "Errore durante il salvataggio" }, { status: 500 });
   }
 }

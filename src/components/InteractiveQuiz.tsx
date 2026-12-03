@@ -1,9 +1,10 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { AlertCircle, ArrowLeft, ArrowRight, Check, Lock, RotateCcw } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 import { LeadConfig } from "@/types/lead";
+import { classifyContactValue, isValidPhoneOrEmail } from "@/lib/contactValidation";
 
 interface InteractiveQuizProps {
   data: LeadConfig;
@@ -18,18 +19,32 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
   const [answer2, setAnswer2] = useState<string>(quiz.question2.options[0]);
   const [fullName, setFullName] = useState<string>("");
   const [phoneOrEmail, setPhoneOrEmail] = useState<string>("");
+  const [nameError, setNameError] = useState<string>("");
+  const [contactError, setContactError] = useState<string>("");
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const submitTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
-  const syncAriaInvalid = (
-    e: React.FocusEvent<HTMLInputElement> | React.FormEvent<HTMLInputElement>
-  ) => {
-    const el = e.currentTarget;
-    if (typeof el.matches === "function") {
-      try {
-        el.setAttribute("aria-invalid", el.matches(":user-invalid") ? "true" : "false");
-      } catch {
-        el.setAttribute("aria-invalid", !el.checkValidity() ? "true" : "false");
-      }
+  useEffect(() => {
+    return () => {
+      if (submitTimerRef.current) clearTimeout(submitTimerRef.current);
+    };
+  }, []);
+
+  const validateNameInput = (el: HTMLInputElement, value: string) => {
+    const trimmed = value.trim();
+    if (trimmed.length > 0 && trimmed.length < 2) {
+      el.setCustomValidity("Inserisci il tuo nome (almeno 2 caratteri).");
+    } else {
+      el.setCustomValidity("");
+    }
+  };
+
+  const validateContactInput = (el: HTMLInputElement, value: string) => {
+    const trimmed = value.trim();
+    if (trimmed.length > 0 && !isValidPhoneOrEmail(trimmed)) {
+      el.setCustomValidity("Inserisci un numero di telefono o un indirizzo email valido.");
+    } else {
+      el.setCustomValidity("");
     }
   };
 
@@ -45,6 +60,33 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
 
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+    if (isSubmitting) return;
+
+    const trimmedName = fullName.trim();
+    const trimmedContact = phoneOrEmail.trim();
+    const nextNameError =
+      trimmedName.length < 2 ? "Inserisci il tuo nome (almeno 2 caratteri)." : "";
+    const nextContactError = !isValidPhoneOrEmail(trimmedContact)
+      ? "Inserisci un numero di telefono o un indirizzo email valido."
+      : "";
+
+    setNameError(nextNameError);
+    setContactError(nextContactError);
+
+    const nameEl = e.currentTarget.elements.namedItem("name") as HTMLInputElement | null;
+    const contactEl = e.currentTarget.elements.namedItem("contact") as HTMLInputElement | null;
+    if (nameEl) nameEl.setCustomValidity(nextNameError);
+    if (contactEl) contactEl.setCustomValidity(nextContactError);
+
+    if (nextNameError) {
+      nameEl?.focus();
+      return;
+    }
+    if (nextContactError) {
+      contactEl?.focus();
+      return;
+    }
+
     setIsSubmitting(true);
     fetch("/api/track", {
       method: "POST",
@@ -56,23 +98,42 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
       }),
       keepalive: true,
     }).catch(() => {});
-    setTimeout(() => {
+    submitTimerRef.current = setTimeout(() => {
+      submitTimerRef.current = null;
       setIsSubmitting(false);
       setStep(4);
     }, 250);
   };
 
   const handleInstantDemoSimulation = () => {
+    setNameError("");
+    setContactError("");
     if (!fullName) setFullName("Marco Bianchi");
     if (!phoneOrEmail) setPhoneOrEmail("340 892 3411");
     setStep(4);
   };
 
   const handleReset = () => {
+    if (submitTimerRef.current) {
+      clearTimeout(submitTimerRef.current);
+      submitTimerRef.current = null;
+    }
+    setIsSubmitting(false);
+    setNameError("");
+    setContactError("");
     setFullName("");
     setPhoneOrEmail("");
     setStep(1);
   };
+
+  const submittedContact = phoneOrEmail.trim() || "340 892 3411";
+  const contactKind = classifyContactValue(submittedContact);
+  const contactSummaryLabel =
+    contactKind === "email"
+      ? "Email:"
+      : contactKind === "phone"
+      ? "Telefono:"
+      : "Recapito:";
 
   return (
     <div className="rounded-2xl bg-white border border-stone-200/90 shadow-[0_4px_25px_rgba(0,0,0,0.06)] overflow-hidden">
@@ -84,14 +145,14 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
           </span>
           <span className="text-sm sm:text-base font-bold text-stone-900">
             {step === 4
-              ? "Richiesta Ricevuta con Successo"
+              ? "Richiesta ricevuta"
               : step === 3
               ? quiz.finalStepTitle
               : "Calcola la tua stima in 2 passaggi"}
           </span>
         </div>
 
-        <span className="text-xs font-semibold text-stone-700 px-2.5 py-1 rounded-md bg-white border border-stone-200/90 shadow-2xs">
+        <span className="text-xs font-semibold text-stone-700 px-2.5 py-1 rounded-md bg-white border border-stone-200/90 shadow-2xs tabular-nums">
           {step === 4 ? "Completato" : `${step} / 3`}
         </span>
       </div>
@@ -108,7 +169,7 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
       </div>
 
       <div className="p-6 sm:p-7">
-        <AnimatePresence mode="wait">
+        <AnimatePresence mode="wait" initial={false}>
           {/* STEP 1 */}
           {step === 1 && (
             <motion.div
@@ -137,8 +198,9 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
                       whileTap={{ scale: 0.985 }}
                       key={idx}
                       type="button"
+                      aria-pressed={selected}
                       onClick={() => handleSelectStep1(opt)}
-                      className={`w-full text-left p-4 rounded-lg border transition-all flex items-center justify-between gap-3 cursor-pointer ${
+                      className={`w-full text-left p-4 rounded-lg border transition-all flex items-center justify-between gap-3 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-900/30 ${
                         selected
                           ? "border-stone-900 bg-stone-50/80 shadow-2xs"
                           : "border-stone-200 bg-white hover:border-stone-400 hover:bg-stone-50/40"
@@ -204,8 +266,9 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
                       whileTap={{ scale: 0.985 }}
                       key={idx}
                       type="button"
+                      aria-pressed={selected}
                       onClick={() => handleSelectStep2(opt)}
-                      className={`w-full text-left p-4 rounded-lg border transition-all flex items-center justify-between gap-3 cursor-pointer ${
+                      className={`w-full text-left p-4 rounded-lg border transition-all flex items-center justify-between gap-3 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-900/30 ${
                         selected
                           ? "border-stone-900 bg-stone-50/80 shadow-2xs"
                           : "border-stone-200 bg-white hover:border-stone-400 hover:bg-stone-50/40"
@@ -242,6 +305,7 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
               exit={{ opacity: 0, x: -12 }}
               transition={{ duration: 0.2 }}
               onSubmit={handleSubmit}
+              noValidate
               className="space-y-5"
             >
               <div className="flex items-center justify-between pb-3 border-b border-stone-100">
@@ -283,56 +347,104 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
                     minLength={2}
                     autoComplete="name"
                     value={fullName}
-                    onChange={(e) => setFullName(e.target.value)}
-                    onBlur={syncAriaInvalid}
-                    onInput={syncAriaInvalid}
-                    aria-describedby="lead-name-hint"
+                    onChange={(e) => {
+                      const val = e.target.value;
+                      setFullName(val);
+                      validateNameInput(e.currentTarget, val);
+                      if (nameError && val.trim().length >= 2) {
+                        setNameError("");
+                      }
+                    }}
+                    onBlur={(e) => {
+                      const trimmed = e.currentTarget.value.trim();
+                      validateNameInput(e.currentTarget, e.currentTarget.value);
+                      if (!trimmed || trimmed.length < 2) {
+                        e.currentTarget.setCustomValidity(
+                          "Inserisci il tuo nome (almeno 2 caratteri)."
+                        );
+                        setNameError("Inserisci il tuo nome (almeno 2 caratteri).");
+                      } else {
+                        setNameError("");
+                      }
+                    }}
+                    aria-invalid={Boolean(nameError)}
+                    aria-describedby="lead-name-hint lead-name-error"
                     aria-errormessage="lead-name-error"
                     placeholder="Il tuo nome e cognome"
-                    className="quiz-input w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-stone-300 text-stone-900 placeholder:text-stone-400 focus:border-stone-900 outline-none transition-colors"
+                    className={`quiz-input w-full px-3.5 py-2.5 text-base sm:text-sm rounded-lg bg-white border text-stone-900 placeholder:text-stone-400 focus-visible:border-stone-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-900/25 transition-colors ${
+                      nameError ? "border-red-700 bg-red-50/40" : "border-stone-300"
+                    }`}
                   />
                   <div
                     id="lead-name-error"
-                    className="quiz-error-msg hidden items-center gap-1.5 text-xs text-red-700 mt-1.5 font-medium"
+                    role="alert"
+                    className={`quiz-error-msg ${
+                      nameError ? "flex" : "hidden"
+                    } items-center gap-1.5 text-xs text-red-700 mt-1.5 font-medium`}
                   >
                     <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    <span>Inserisci il tuo nome (almeno 2 caratteri).</span>
+                    <span>{nameError || "Inserisci il tuo nome (almeno 2 caratteri)."}</span>
                   </div>
                 </div>
 
                 <div>
                   <label
-                    htmlFor="lead-phone"
+                    htmlFor="lead-contact"
                     className="block text-xs font-semibold text-stone-800 mb-1"
                   >
-                    Numero di Telefono
+                    Telefono o Email
                   </label>
-                  <span id="lead-phone-hint" className="block text-xs text-stone-500 mb-1.5">
-                    Per ricevere il preventivo o concordare il sopralluogo (es. 340 123 4567)
+                  <span id="lead-contact-hint" className="block text-xs text-stone-500 mb-1.5">
+                    Per ricevere il preventivo o concordare il sopralluogo (es. 340 123 4567 oppure nome@azienda.it)
                   </span>
                   <input
-                    id="lead-phone"
-                    name="tel"
-                    type="tel"
-                    inputMode="tel"
+                    id="lead-contact"
+                    name="contact"
+                    type="text"
                     required
-                    pattern="[0-9+\s\-()]{7,20}"
-                    autoComplete="tel"
                     value={phoneOrEmail}
-                    onChange={(e) => setPhoneOrEmail(e.target.value)}
-                    onBlur={syncAriaInvalid}
-                    onInput={syncAriaInvalid}
-                    aria-describedby="lead-phone-hint"
-                    aria-errormessage="lead-phone-error"
-                    placeholder="Es. 340 123 4567"
-                    className="quiz-input w-full px-3.5 py-2.5 text-sm rounded-lg bg-white border border-stone-300 text-stone-900 placeholder:text-stone-400 focus:border-stone-900 outline-none transition-colors"
+                    onChange={(e) => {
+                      const val = e.target.value;
+                      setPhoneOrEmail(val);
+                      validateContactInput(e.currentTarget, val);
+                      if (contactError && isValidPhoneOrEmail(val)) {
+                        setContactError("");
+                      }
+                    }}
+                    onBlur={(e) => {
+                      const trimmed = e.currentTarget.value.trim();
+                      validateContactInput(e.currentTarget, e.currentTarget.value);
+                      if (!trimmed || !isValidPhoneOrEmail(trimmed)) {
+                        e.currentTarget.setCustomValidity(
+                          "Inserisci un numero di telefono o un indirizzo email valido."
+                        );
+                        setContactError(
+                          "Inserisci un numero di telefono o un indirizzo email valido."
+                        );
+                      } else {
+                        setContactError("");
+                      }
+                    }}
+                    aria-invalid={Boolean(contactError)}
+                    aria-describedby="lead-contact-hint lead-contact-error"
+                    aria-errormessage="lead-contact-error"
+                    placeholder="Es. 340 123 4567 oppure nome@azienda.it"
+                    className={`quiz-input w-full px-3.5 py-2.5 text-base sm:text-sm rounded-lg bg-white border text-stone-900 placeholder:text-stone-400 focus-visible:border-stone-900 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-stone-900/25 transition-colors ${
+                      contactError ? "border-red-700 bg-red-50/40" : "border-stone-300"
+                    }`}
                   />
                   <div
-                    id="lead-phone-error"
-                    className="quiz-error-msg hidden items-center gap-1.5 text-xs text-red-700 mt-1.5 font-medium"
+                    id="lead-contact-error"
+                    role="alert"
+                    className={`quiz-error-msg ${
+                      contactError ? "flex" : "hidden"
+                    } items-center gap-1.5 text-xs text-red-700 mt-1.5 font-medium`}
                   >
                     <AlertCircle className="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
-                    <span>Inserisci un numero di telefono valido.</span>
+                    <span>
+                      {contactError ||
+                        "Inserisci un numero di telefono o un indirizzo email valido."}
+                    </span>
                   </div>
                 </div>
               </div>
@@ -343,9 +455,9 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
                 type="submit"
                 disabled={isSubmitting}
                 style={{ backgroundColor: "var(--accent)" }}
-                className="demo-btn w-full py-3.5 px-6 rounded-lg text-white font-semibold text-sm sm:text-[15px] flex items-center justify-center gap-2 cursor-pointer shadow-sm"
+                className="demo-btn w-full py-3.5 px-6 rounded-lg text-white font-semibold text-sm sm:text-[15px] flex items-center justify-center gap-2 cursor-pointer shadow-sm disabled:opacity-50"
               >
-                <span>{isSubmitting ? "Invio in corso..." : ctaButtonText}</span>
+                <span>{isSubmitting ? "Invio in corso…" : ctaButtonText}</span>
                 <ArrowRight className="w-4 h-4" />
               </motion.button>
 
@@ -355,7 +467,7 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
                   onClick={handleInstantDemoSimulation}
                   className="text-xs text-stone-500 hover:text-stone-900 underline underline-offset-4 cursor-pointer"
                 >
-                  Stai provando la demo? Clicca qui per vedere cosa riceve l&apos;azienda →
+                  Stai provando la demo? Simula l&apos;invio per vedere la scheda lead →
                 </button>
               </div>
             </motion.form>
@@ -365,6 +477,8 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
           {step === 4 && (
             <motion.div
               key="step-4"
+              role="status"
+              aria-live="polite"
               initial={{ opacity: 0, scale: 0.98 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.25 }}
@@ -388,11 +502,11 @@ export default function InteractiveQuiz({ data }: InteractiveQuizProps) {
                 <div className="space-y-1.5 text-stone-700">
                   <div>
                     <span className="text-stone-500">Cliente:</span>{" "}
-                    <strong className="text-stone-900">{fullName || "Marco Bianchi"}</strong>
+                    <strong className="text-stone-900">{fullName.trim() || "Marco Bianchi"}</strong>
                   </div>
                   <div>
-                    <span className="text-stone-500">Telefono:</span>{" "}
-                    <strong className="text-stone-900">{phoneOrEmail || "340 892 3411"}</strong>
+                    <span className="text-stone-500">{contactSummaryLabel}</span>{" "}
+                    <strong className="text-stone-900 break-all">{submittedContact}</strong>
                   </div>
                   <div>
                     <span className="text-stone-500">Immobile / Intervento:</span>{" "}

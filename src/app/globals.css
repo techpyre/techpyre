@@ -1,9 +1,9 @@
 @import "tailwindcss";
 
-@theme {
-  --font-serif: var(--font-serif), "EB Garamond", Garamond, Georgia, serif;
-  --font-sans: var(--font-sans), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
-  --font-mono: var(--font-sans), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+@theme inline {
+  --font-serif: var(--font-eb-garamond), "EB Garamond", Garamond, Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
   --color-alabaster: #F8F7F4;
   --color-alabaster-card: #FFFFFF;
@@ -85,11 +85,13 @@
 
 .demo-section {
   padding-block: 48px;
+  scroll-margin-top: 6.75rem;
 }
 
 @media (min-width: 768px) {
   .demo-section {
     padding-block: 80px;
+    scroll-margin-top: 8rem;
   }
 }
 
@@ -173,9 +175,11 @@
   transition: transform 150ms cubic-bezier(0.22, 1, 0.36, 1), filter 150ms ease, background-color 150ms ease, border-color 150ms ease;
 }
 
-.demo-btn:hover:not(:disabled) {
-  transform: translateY(-1px);
-  filter: brightness(0.95);
+@media (hover: hover) {
+  .demo-btn:hover:not(:disabled) {
+    transform: translateY(-1px);
+    filter: brightness(0.95);
+  }
 }
 
 .demo-btn:active:not(:disabled) {

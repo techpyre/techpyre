@@ -192,6 +192,8 @@ export async function runTrueMobileAuditAndScreenshot(url, screenshotPath, waitM
     await new Promise((r) => setTimeout(r, waitMs));
     await send('Runtime.evaluate', { expression: 'window.scrollBy(0, 2500);' });
     await new Promise((r) => setTimeout(r, 2000));
+    await send('Runtime.evaluate', { expression: 'window.scrollTo(0, 0);' });
+    await new Promise((r) => setTimeout(r, 400));
 
     const evalRes = await send('Runtime.evaluate', {
       returnByValue: true,

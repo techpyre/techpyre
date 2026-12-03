@@ -54,6 +54,8 @@ test("validateUserCredentials checks ADMIN_USERS_JSON without hardcoded fallback
       assert.equal(ok?.role, "admin");
       assert.equal(validateUserCredentials("alice", "bad-pass"), null);
       assert.equal(validateUserCredentials("unknown", "Alpha-Pass-99"), null);
+      assert.equal(validateUserCredentials("constructor", "Alpha-Pass-99"), null);
+      assert.equal(validateUserCredentials("__proto__", "Alpha-Pass-99"), null);
     }
   );
 });

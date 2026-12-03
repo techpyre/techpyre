@@ -68,7 +68,8 @@ async function hasValidAdminCookie(token: string | undefined): Promise<boolean> 
 
 export async function middleware(request: NextRequest) {
   const url = request.nextUrl.clone();
-  const host = request.headers.get("host") || "";
+  const rawHost = request.headers.get("x-forwarded-host") || request.headers.get("host") || "";
+  const host = rawHost.split(",")[0].trim().toLowerCase();
 
   if (host.startsWith("outbound.")) {
     if (url.pathname === "/") {
@@ -89,6 +90,26 @@ export async function middleware(request: NextRequest) {
     const token = request.cookies.get(COOKIE_NAME)?.value;
     if (!(await hasValidAdminCookie(token))) {
       return NextResponse.json({ error: "Accesso non autorizzato" }, { status: 401 });
+    }
+  }
+
+  const isMutatingAdminApi =
+    url.pathname.startsWith("/api/admin/") &&
+    ["POST", "PUT", "PATCH", "DELETE"].includes(request.method);
+  if (isMutatingAdminApi) {
+    const secFetchSite = request.headers.get("sec-fetch-site")?.toLowerCase();
+    if (secFetchSite === "cross-site") {
+      return NextResponse.json({ error: "Richiesta cross-site non consentita" }, { status: 403 });
+    }
+    const origin = request.headers.get("origin");
+    if (origin) {
+      try {
+        if (new URL(origin).host.toLowerCase() !== host) {
+          return NextResponse.json({ error: "Origine non autorizzata" }, { status: 403 });
+        }
+      } catch {
+        return NextResponse.json({ error: "Origine non valida" }, { status: 403 });
+      }
     }
   }
 

@@ -246,8 +246,17 @@ async function notionFetch(token, endpoint, init = {}, retries = 3) {
     });
 
     if (res.status === 429 && attempt < retries) {
-      const retrySec = Number(res.headers.get("retry-after") || "2");
-      await sleep(Math.max(1000, retrySec * 1000));
+      const rawRetry = res.headers.get("retry-after");
+      const retrySec = rawRetry ? Number(rawRetry) : NaN;
+      const retryDateMs =
+        !Number.isFinite(retrySec) && rawRetry ? Date.parse(rawRetry) - Date.now() : NaN;
+      const delayMs =
+        Number.isFinite(retrySec) && retrySec > 0
+          ? Math.max(1000, retrySec * 1000)
+          : Number.isFinite(retryDateMs) && retryDateMs > 0
+          ? Math.max(1000, retryDateMs)
+          : 2000;
+      await sleep(delayMs);
       continue;
     }
 

@@ -98,7 +98,7 @@ export default function Footer() {
                     Dati Fiscali
                   </span>
                   <p className="text-[#A4B3C6] pt-0.5">
-                    P.IVA: <span className="text-[#F8F7F4] font-medium">Disponibile su richiesta commerciale</span>
+                    P.IVA: <span className="text-[#F8F7F4] font-medium">{brand.vatNumber}</span>
                   </p>
                 </div>
 
@@ -116,7 +116,7 @@ export default function Footer() {
                     <a
                       href={`https://wa.me/${cleanPhoneDigits}`}
                       target="_blank"
-                      rel="noreferrer"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 font-semibold transition-colors py-0.5"
                     >
                       <WhatsAppIcon className="w-3.5 h-3.5 text-[#25D366] shrink-0" />
@@ -143,19 +143,19 @@ export default function Footer() {
               <button
                 type="button"
                 onClick={() => setIsPrivacyModalOpen(true)}
-                className="hover:text-[#C5A059] transition-colors cursor-pointer underline decoration-white/20"
+                className="py-1.5 hover:text-[#C5A059] transition-colors cursor-pointer underline decoration-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-xs"
               >
                 Privacy Policy (GDPR)
               </button>
-              <span>·</span>
+              <span aria-hidden="true">·</span>
               <button
                 type="button"
                 onClick={() => setIsPrivacyModalOpen(true)}
-                className="hover:text-[#C5A059] transition-colors cursor-pointer underline decoration-white/20"
+                className="py-1.5 hover:text-[#C5A059] transition-colors cursor-pointer underline decoration-white/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#C5A059] rounded-xs"
               >
                 Cookie Policy
               </button>
-              <span>·</span>
+              <span aria-hidden="true">·</span>
               <span>Codice proprietario senza lock-in</span>
             </div>
           </div>
