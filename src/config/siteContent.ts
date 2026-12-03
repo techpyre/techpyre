@@ -7,6 +7,10 @@ import { SiteContent } from "@/types/content";
  */
 const FOUNDER_NAME =
   process.env.NEXT_PUBLIC_FOUNDER_NAME || "TechPYRE Engineering";
+const CONTACT_EMAIL =
+  process.env.NEXT_PUBLIC_CONTACT_EMAIL || "riccardo.granza@techpyre.eu";
+const CONTACT_PHONE =
+  process.env.NEXT_PUBLIC_CONTACT_PHONE || "+39 379 115 9352";
 
 export const siteContent: SiteContent = {
   brand: {
@@ -14,8 +18,8 @@ export const siteContent: SiteContent = {
     founder: FOUNDER_NAME,
     tagline:
       "Studio di Ingegneria ed Ecosistemi Digitali per imprese B2B.",
-    contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu",
-    phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "",
+    contactEmail: CONTACT_EMAIL,
+    phone: CONTACT_PHONE,
     location: "Sicilia, Italia · Operatività nazionale",
     headquarters: "Operatività da remoto · B2B Italia",
     vatNumber: "Disponibile su richiesta commerciale",
@@ -313,18 +317,18 @@ export const siteContent: SiteContent = {
     channels: [
       {
         label: "Email Diretta",
-        value: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu",
+        value: CONTACT_EMAIL,
         subtext: "Riscontro entro la giornata lavorativa",
-        href: `mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu"}`,
+        href: `mailto:${CONTACT_EMAIL}`,
       },
       {
         label: "Canale Diretto B2B",
-        value: process.env.NEXT_PUBLIC_CONTACT_PHONE || "Prenota sessione online",
+        value: CONTACT_PHONE || "Prenota sessione online",
         subtext: "Confronto tecnico diretto con il team",
-        href: process.env.NEXT_PUBLIC_CONTACT_PHONE
-          ? `https://wa.me/${process.env.NEXT_PUBLIC_CONTACT_PHONE.replace(/\D/g, "")}`
+        href: CONTACT_PHONE
+          ? `https://wa.me/${CONTACT_PHONE.replace(/\D/g, "")}`
           : "#contatto",
-        isExternal: Boolean(process.env.NEXT_PUBLIC_CONTACT_PHONE),
+        isExternal: Boolean(CONTACT_PHONE),
       },
       {
         label: "Repository GitHub",
@@ -347,7 +351,7 @@ export const siteContent: SiteContent = {
       successReset: "Invia una nuova richiesta",
       errorTitle: "Impossibile inviare il modulo.",
       errorMessage:
-        `Invio non riuscito. Verifica la connessione e riprova, oppure scrivi a ${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu"}.`,
+        `Invio non riuscito. Verifica la connessione e riprova, oppure scrivi a ${CONTACT_EMAIL}.`,
     },
   },
 
@@ -379,19 +383,19 @@ export const siteContent: SiteContent = {
         title: "Recapiti Diretti",
         items: [
           {
-            label: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu",
-            href: `mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL || "info@techpyre.eu"}`,
+            label: CONTACT_EMAIL,
+            href: `mailto:${CONTACT_EMAIL}`,
           },
-          ...(process.env.NEXT_PUBLIC_CONTACT_PHONE
+          ...(CONTACT_PHONE
             ? [
                 {
-                  label: `WhatsApp: ${process.env.NEXT_PUBLIC_CONTACT_PHONE}`,
-                  href: `https://wa.me/${process.env.NEXT_PUBLIC_CONTACT_PHONE.replace(/\D/g, "")}`,
+                  label: `WhatsApp: ${CONTACT_PHONE}`,
+                  href: `https://wa.me/${CONTACT_PHONE.replace(/\D/g, "")}`,
                   isExternal: true,
                 },
                 {
-                  label: `Telefono: ${process.env.NEXT_PUBLIC_CONTACT_PHONE}`,
-                  href: `tel:${process.env.NEXT_PUBLIC_CONTACT_PHONE.replace(/\s+/g, "")}`,
+                  label: `Telefono: ${CONTACT_PHONE}`,
+                  href: `tel:${CONTACT_PHONE.replace(/\s+/g, "")}`,
                 },
               ]
             : []),
