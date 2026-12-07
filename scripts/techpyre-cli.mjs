@@ -21,8 +21,27 @@ import { fileURLToPath } from "url";
 const __filename = fileURLToPath(import.meta.url);
 const ROOT_DIR = path.resolve(path.dirname(__filename), "..");
 
+function ensureBundledCaNodeOptions(existing = "") {
+  const trimmed = String(existing || "").trim();
+  if (/(?:^|\s)--use-(?:bundled|openssl|system)-ca(?:\s|$)/.test(trimmed)) {
+    return trimmed;
+  }
+  return trimmed ? `${trimmed} --use-bundled-ca` : "--use-bundled-ca";
+}
+
 // Fast path: `sync-crm` usa solo moduli `.mjs` nativi e non richiede compilazione `npx tsx`
 if (process.argv[2] === "sync-crm") {
+  if (!process.env.__TECHPYRE_CLI_CA_READY && process.env.SSL_CERT_FILE) {
+    const res = spawnSync(process.execPath, [__filename, ...process.argv.slice(2)], {
+      stdio: "inherit",
+      env: {
+        ...process.env,
+        NODE_OPTIONS: ensureBundledCaNodeOptions(process.env.NODE_OPTIONS),
+        __TECHPYRE_CLI_CA_READY: "1",
+      },
+    });
+    process.exit(res.status ?? 0);
+  }
   const dryRun = process.argv.includes("--dry-run");
   const fullHistory = process.argv.includes("--full");
   const skipExcel = process.argv.includes("--skip-excel");
@@ -51,6 +70,7 @@ if (!process.env.__TECHPYRE_CLI_TSX) {
     env: {
       ...process.env,
       PATH: `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH || ""}`,
+      NODE_OPTIONS: ensureBundledCaNodeOptions(process.env.NODE_OPTIONS),
       __TECHPYRE_CLI_TSX: "1",
     },
   });

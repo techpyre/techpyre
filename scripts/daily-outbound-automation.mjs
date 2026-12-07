@@ -26,6 +26,14 @@ const __filename = fileURLToPath(import.meta.url);
 const ROOT_DIR = path.resolve(path.dirname(__filename), "..");
 process.chdir(ROOT_DIR);
 
+function ensureBundledCaNodeOptions(existing = "") {
+  const trimmed = String(existing || "").trim();
+  if (/(?:^|\s)--use-(?:bundled|openssl|system)-ca(?:\s|$)/.test(trimmed)) {
+    return trimmed;
+  }
+  return trimmed ? `${trimmed} --use-bundled-ca` : "--use-bundled-ca";
+}
+
 if (!process.env.__TECHPYRE_DAILY_TSX) {
   const res = spawnSync("npx", ["tsx", __filename, ...process.argv.slice(2)], {
     stdio: "inherit",
@@ -33,6 +41,7 @@ if (!process.env.__TECHPYRE_DAILY_TSX) {
     env: {
       ...process.env,
       PATH: `/opt/homebrew/bin:/usr/local/bin:${process.env.PATH || ""}`,
+      NODE_OPTIONS: ensureBundledCaNodeOptions(process.env.NODE_OPTIONS),
       __TECHPYRE_DAILY_TSX: "1",
     },
   });
@@ -204,9 +213,10 @@ async function isLiveDemoReachable(slug) {
       redirect: "follow",
       signal: AbortSignal.timeout(6000),
     });
-    return res.status === 200;
-  } catch {
-    return false;
+    return { ok: res.status === 200, reason: `HTTP ${res.status}` };
+  } catch (err) {
+    const detail = err?.cause?.code || err?.cause?.message || err?.message || "errore rete";
+    return { ok: false, reason: detail };
   }
 }
 
@@ -493,11 +503,11 @@ async function runFollowUpPhase({
     }
 
     if (requireLiveDemo) {
-      const demoOk = await isLiveDemoReachable(cand.slug);
-      if (!demoOk) {
+      const demoCheck = await isLiveDemoReachable(cand.slug);
+      if (!demoCheck.ok) {
         skippedDemo404++;
         console.log(
-          `    [SKIP] Step ${stepNumber} [${cand.slug}]: demo https://www.techpyre.eu/demo/${cand.slug} non risponde HTTP 200.`
+          `    [SKIP] Step ${stepNumber} [${cand.slug}]: demo https://www.techpyre.eu/demo/${cand.slug} non raggiungibile (${demoCheck.reason}).`
         );
         continue;
       }
@@ -1185,11 +1195,15 @@ async function main() {
     if (!skipGit) {
       console.log("\nFASE 6/6 · Commit selettivo (solo dati/asset/report outbound) e push GitHub...");
       try {
-        const existingPaths = OUTBOUND_GIT_PATHS.filter((p) =>
-          fs.existsSync(path.join(ROOT_DIR, p))
-        );
-        if (existingPaths.length > 0) {
-          spawnSync("git", ["add", "--", ...existingPaths], {
+        const stageablePaths = OUTBOUND_GIT_PATHS.filter((p) => {
+          if (!fs.existsSync(path.join(ROOT_DIR, p))) return false;
+          const ignoredCheck = spawnSync("git", ["check-ignore", "-q", "--", p], {
+            cwd: ROOT_DIR,
+          });
+          return ignoredCheck.status !== 0;
+        });
+        if (stageablePaths.length > 0) {
+          spawnSync("git", ["add", "--", ...stageablePaths], {
             stdio: "inherit",
             cwd: ROOT_DIR,
           });
@@ -1251,16 +1265,47 @@ async function main() {
     if (!skipDeploy) {
       try {
         console.log("\n[DEPLOY] Verifica deploy Vercel Production...");
-        const deployRes = spawnSync("vercel", ["--prod", "--yes"], {
-          stdio: "inherit",
+        const deployEnv = {
+          ...process.env,
+          CI: "1",
+          NO_UPDATE_NOTIFIER: "1",
+          NODE_OPTIONS: ensureBundledCaNodeOptions(process.env.NODE_OPTIONS),
+        };
+        const verCheck = spawnSync("vercel", ["--version"], {
+          encoding: "utf-8",
+          stdio: ["ignore", "pipe", "pipe"],
           cwd: ROOT_DIR,
+          env: deployEnv,
+          timeout: 8000,
+        });
+        const localMajor = Number(
+          String(verCheck.stdout || "").match(/(\d+)\.\d+\.\d+/)?.[1] || 0
+        );
+        const useNpxLatest = verCheck.status !== 0 || localMajor < 60;
+        const deployCmd = useNpxLatest ? "npx" : "vercel";
+        const deployArgs = useNpxLatest
+          ? ["--yes", "vercel@latest", "--prod", "--yes", "--non-interactive"]
+          : ["--prod", "--yes", "--non-interactive"];
+        if (useNpxLatest) {
+          console.log(
+            `  [DEPLOY] Vercel CLI locale v${localMajor || "?"} obsoleta per Node ${process.version}: uso \`npx --yes vercel@latest\`.`
+          );
+        }
+        const deployRes = spawnSync(deployCmd, deployArgs, {
+          stdio: ["ignore", "inherit", "inherit"],
+          cwd: ROOT_DIR,
+          env: deployEnv,
+          timeout: 300_000,
         });
         if (deployRes.status === 0) {
           vercelCliDeployed = true;
           console.log("  [DEPLOY] Vercel Production aggiornato via CLI.");
         } else {
+          const reason = deployRes.error
+            ? deployRes.error.message
+            : `exit ${deployRes.status ?? "null"}`;
           console.warn(
-            `  [WARN] Vercel CLI fallito o non autenticato (exit ${deployRes.status ?? "null"}). Le nuove demo andranno live tramite auto-deploy GitHub -> Vercel.`
+            `  [WARN] Vercel CLI fallito o non autenticato (${reason}). Le nuove demo andranno live tramite auto-deploy GitHub -> Vercel.`
           );
         }
       } catch (deployErr) {
