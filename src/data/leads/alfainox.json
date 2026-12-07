@@ -1,0 +1,149 @@
+{
+  "slug": "alfainox",
+  "archetype": "local-leadgen",
+  "meta": {
+    "companyName": "Alfa Inox",
+    "decisionMakerName": "Direzione Alfa Inox",
+    "decisionMakerFirstName": null,
+    "decisionMakerRole": "Direzione Aziendale",
+    "isGenericInbox": true,
+    "emailScore": 35,
+    "targetEmail": "info@alfainox.it",
+    "phone": "+39 059 938700",
+    "city": "San Cesario sul Panaro",
+    "vatNumber": "00905210365",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Alfa%20Inox",
+    "originalLandingUrl": "https://www.alfainox.it",
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<708251ee-9ef0-e129-4b94-054629eeecee@techpyre.eu>",
+    "threadMessageIds": [
+      "<708251ee-9ef0-e129-4b94-054629eeecee@techpyre.eu>"
+    ]
+  },
+  "audit": {
+    "originalLcpSeconds": 8.9,
+    "mobileScore": 24,
+    "renderBlockingCount": 24,
+    "runsAds": false,
+    "detectedTrackingSignals": [],
+    "threeCriticalFlaws": [
+      "Perdita di richieste di preventivo su mobile: caricamento di 8.9s (24 risorse bloccanti) che spinge i visitatori da smartphone ad abbandonare la pagina prima di contattare l'ufficio commerciale.",
+      "Assenza di pre-qualifica automatica: il sito non filtra le richieste per tipologia di intervento, budget o tempistiche prima di inviarle ai referenti tecnici di Alfa Inox.",
+      "Colli di bottiglia commerciali: le richieste arrivano come semplici email isolate senza instradamento automatico e senza tracciamento strutturato della trattativa."
+    ],
+    "activeAdHeadline": "Alfainox - San Cesario s/P - MODENA",
+    "activeAdCopySummary": "Alfa Inox S.r.l è un’azienda specializzata nelle lavorazioni metalliche di precisione. Fondata nel 1979 a Modena, la nostra impresa si è dis..."
+  },
+  "theme": {
+    "primaryHex": "#00a0d0",
+    "accentHex": "#2563EB",
+    "darkBgHex": "#0B1E36",
+    "borderRadius": "12px",
+    "headerBgMode": "dark",
+    "headerBgHex": "#0E1013",
+    "logoBrightness": "light"
+  },
+  "content": {
+    "badgeTop": "Alfa Inox · Sicurezza e Protezione (San Cesario sul Panaro)",
+    "heroHeadline": "Alfainox - San Cesario s/P - MODENA",
+    "heroSubheadline": "Alfa Inox S.r.l è un’azienda specializzata nelle lavorazioni metalliche di precisione. Fondata nel 1979 a Modena, la nostra impresa si è distinta negli anni grazie alla qualità delle materie e dei servizi che o",
+    "heroBullets": [
+      "Interventi tempestivi a domicilio con tecnici qualificati sul territorio",
+      "Sistemi di sicurezza e serrature certificate antiscasso di ultima generazione",
+      "Preventivo chiaro prima dell'uscita e garanzia diretta sui componenti"
+    ],
+    "ctaButtonText": "Calcola il Tuo Preventivo Rapido",
+    "trustMicrocopy": "Richiesta gratuita e senza impegno · Risposta rapida dal nostro ufficio tecnico",
+    "logoLocalPath": "/leads/alfainox/logo.png",
+    "heroImageLocalPath": "/leads/alfainox/hero.jpg",
+    "heroImageCaption": "Alfa Inox · Sede operativa e realizzazioni (San Cesario sul Panaro)",
+    "quiz": {
+      "question1": {
+        "title": "Di quale intervento di sicurezza hai bisogno?",
+        "options": [
+          "Installazione sistema antifurto o videosorveglianza",
+          "Sostituzione serratura europea o porta blindata",
+          "Assistenza tecnica urgente su porte e serrature"
+        ]
+      },
+      "question2": {
+        "title": "Dove va eseguito l'intervento?",
+        "options": [
+          "Appartamento o abitazione indipendente",
+          "Ufficio, negozio o studio professionale",
+          "Condominio o autorimessa"
+        ]
+      },
+      "finalStepTitle": "Richiesta registrata. Inserisci i tuoi recapiti per un contatto rapido dal tecnico:"
+    },
+    "valueProps": [
+      {
+        "title": "Analisi Punti Critici e Consulenza Diretta",
+        "description": "Verifichiamo accessi, serramenti e vulnerabilita dell'immobile a San Cesario sul Panaro proponendo solo le protezioni realmente utili.",
+        "metric": "Sopralluogo Rapido"
+      },
+      {
+        "title": "Componenti Certificati Alta Sicurezza",
+        "description": "Alfa Inox installa dispositivi affidabili per proteggere la tua famiglia e i tuoi beni senza falsi allarmi.",
+        "metric": "Alta Affidabilita"
+      },
+      {
+        "title": "Assistenza Diretta H24 sul Territorio",
+        "description": "Un referente locale reale sempre reperibile per configurazioni, manutenzioni e urgenze.",
+        "metric": "Pronto Intervento"
+      }
+    ],
+    "socialProof": {
+      "mainStatValue": "98%",
+      "mainStatLabel": "Interventi risolti alla prima uscita con garanzia scritta",
+      "reviewsSummary": "4.9/5 da famiglie e attivita a San Cesario sul Panaro",
+      "testimonials": [
+        {
+          "name": "Roberto T.",
+          "location": "San Cesario sul Panaro",
+          "quote": "Intervenuti in giornata per l'aggiornamento delle serrature. Lavoro pulito, veloce e prezzo assolutamente corretto.",
+          "roleOrContext": "Sicurezza abitazione"
+        },
+        {
+          "name": "Giulia N.",
+          "location": "San Cesario sul Panaro e provincia",
+          "quote": "Sistema di allarme semplice da usare da smartphone e installato senza cavi a vista. Consigliatissimi.",
+          "roleOrContext": "Impianto antintrusione"
+        }
+      ]
+    }
+  },
+  "outreach": {
+    "emailSubject": "Alla c.a. Direzione Alfa Inox - lentezza da smartphone (8.9s) e filtro richieste preventivo",
+    "emailPlainTextBody": "Buongiorno,\n\nda una verifica sul sito di Alfa Inox, aprendolo da smartphone passano 8.9 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Alfa Inox una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+    "followUpWithLinkBody": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Alfa Inox, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/alfainox\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+    "step1FirstTouch": {
+      "dayOffset": 1,
+      "subject": "Alla c.a. Direzione Alfa Inox - lentezza da smartphone (8.9s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nda una verifica sul sito di Alfa Inox, aprendolo da smartphone passano 8.9 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Alfa Inox una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+      "inThread": false,
+      "requiresFollowUpCall": false
+    },
+    "step2FollowUpLink": {
+      "dayOffset": 4,
+      "subject": "Re: Alla c.a. Direzione Alfa Inox - lentezza da smartphone (8.9s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Alfa Inox, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/alfainox\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step3ValueDropAndCallTrigger": {
+      "dayOffset": 8,
+      "subject": "Re: Alla c.a. Direzione Alfa Inox - lentezza da smartphone (8.9s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nOltre ad azzerare i 8.9 secondi di attesa su mobile, il simulatore filtra le richieste fuori target prima di inviarle su WhatsApp o al vostro CRM.\n\nPer non disturbarvi con chiamate a freddo, se mi mandate anche solo un veloce messaggio su WhatsApp al +39 379 115 9352 (o rispondete qui sotto) vi giro subito in chat i dettagli per Alfa Inox.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step4Breakup": {
+      "dayOffset": 13,
+      "subject": "Re: Alla c.a. Direzione Alfa Inox - lentezza da smartphone (8.9s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nimmagino che ottimizzare i tempi mobile e la qualifica contatti di Alfa Inox non sia una priorita in questo trimestre.\n\nVi lascio comunque attiva la demo (https://www.techpyre.eu/demo/alfainox) ancora per qualche giorno se voleste darci un'occhiata in futuro. Resto a disposizione su WhatsApp o via email se le priorita dovessero cambiare.\n\nUn cordiale saluto e buon lavoro,\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    }
+  }
+}

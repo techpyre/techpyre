@@ -14,10 +14,11 @@
     "vatNumber": "03276330366",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=AA%20e%20AA%20Consulting",
     "originalLandingUrl": "http://www.aaeaaconsulting.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<17f8e7db-8eb2-2b39-8bd2-3c6393b6ede4@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<69cf1927-993e-3ab7-1338-cf3d2dd3dc17@techpyre.eu>",
     "threadMessageIds": [
-      "<17f8e7db-8eb2-2b39-8bd2-3c6393b6ede4@techpyre.eu>"
+      "<17f8e7db-8eb2-2b39-8bd2-3c6393b6ede4@techpyre.eu>",
+      "<69cf1927-993e-3ab7-1338-cf3d2dd3dc17@techpyre.eu>"
     ]
   },
   "audit": {

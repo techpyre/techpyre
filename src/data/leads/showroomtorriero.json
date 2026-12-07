@@ -14,10 +14,11 @@
     "vatNumber": "02621120605",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Showroom%20Torriero%20Srl",
     "originalLandingUrl": "http://www.showroomtorriero.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<58f93f67-8dc5-b43e-068a-34d00b00d303@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2a434907-ebb2-cea6-6fe2-96ab8a134550@techpyre.eu>",
     "threadMessageIds": [
-      "<58f93f67-8dc5-b43e-068a-34d00b00d303@techpyre.eu>"
+      "<58f93f67-8dc5-b43e-068a-34d00b00d303@techpyre.eu>",
+      "<2a434907-ebb2-cea6-6fe2-96ab8a134550@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03497170369",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Giannone%20e%20Cappellini",
     "originalLandingUrl": "http://www.giannoneecappellini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2b3c2de7-ecab-a5b3-b828-9f098ebc8aa8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<984e0e19-b8d3-3a40-17c5-98cc70f8bf0c@techpyre.eu>",
     "threadMessageIds": [
-      "<2b3c2de7-ecab-a5b3-b828-9f098ebc8aa8@techpyre.eu>"
+      "<2b3c2de7-ecab-a5b3-b828-9f098ebc8aa8@techpyre.eu>",
+      "<984e0e19-b8d3-3a40-17c5-98cc70f8bf0c@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "09540230969",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ASISA%20Dental.%20Clinica%20Asisa%20Milano%20Srl",
     "originalLandingUrl": "https://asisa-care.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<82f6e5e6-445c-9e6d-69af-7747cf452a78@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1d921752-84a9-a328-e08d-ca6daba79deb@techpyre.eu>",
     "threadMessageIds": [
-      "<82f6e5e6-445c-9e6d-69af-7747cf452a78@techpyre.eu>"
+      "<82f6e5e6-445c-9e6d-69af-7747cf452a78@techpyre.eu>",
+      "<1d921752-84a9-a328-e08d-ca6daba79deb@techpyre.eu>"
     ]
   },
   "audit": {

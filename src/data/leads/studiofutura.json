@@ -14,10 +14,11 @@
     "vatNumber": "06864090011",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Centro%20Radiodiagnostico",
     "originalLandingUrl": "http://www.studiofutura.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<92c80d3c-4237-379f-edf2-0ca6caa946c7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<66cca661-126e-5c0b-554c-4ae9a5d04caf@techpyre.eu>",
     "threadMessageIds": [
-      "<92c80d3c-4237-379f-edf2-0ca6caa946c7@techpyre.eu>"
+      "<92c80d3c-4237-379f-edf2-0ca6caa946c7@techpyre.eu>",
+      "<66cca661-126e-5c0b-554c-4ae9a5d04caf@techpyre.eu>"
     ]
   },
   "audit": {

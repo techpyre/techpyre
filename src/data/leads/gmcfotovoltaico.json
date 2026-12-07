@@ -14,10 +14,11 @@
     "vatNumber": "02146530510",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Gmc%20Srl%20Copyright",
     "originalLandingUrl": "https://gmcfotovoltaico.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1b1a523e-3ee5-9fed-de1b-a54092dbb317@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0aec4190-e397-d8ee-ebcf-772f4b6946ab@techpyre.eu>",
     "threadMessageIds": [
-      "<1b1a523e-3ee5-9fed-de1b-a54092dbb317@techpyre.eu>"
+      "<1b1a523e-3ee5-9fed-de1b-a54092dbb317@techpyre.eu>",
+      "<0aec4190-e397-d8ee-ebcf-772f4b6946ab@techpyre.eu>"
     ]
   },
   "audit": {

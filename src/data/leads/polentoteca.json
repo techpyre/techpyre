@@ -14,10 +14,11 @@
     "vatNumber": "02212860130",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Polentoteca",
     "originalLandingUrl": "http://www.polentoteca.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a6dd35d0-11fd-986f-4dc9-a0295edbb507@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5632ac55-06a9-1df7-968e-d3662d01e932@techpyre.eu>",
     "threadMessageIds": [
-      "<a6dd35d0-11fd-986f-4dc9-a0295edbb507@techpyre.eu>"
+      "<a6dd35d0-11fd-986f-4dc9-a0295edbb507@techpyre.eu>",
+      "<5632ac55-06a9-1df7-968e-d3662d01e932@techpyre.eu>"
     ]
   },
   "audit": {

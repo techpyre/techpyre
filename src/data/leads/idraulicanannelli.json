@@ -14,10 +14,11 @@
     "vatNumber": "00399340488",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Idraulica%20Nannelli",
     "originalLandingUrl": "http://www.idraulicanannelli.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3df32337-fdde-44a8-e707-a328be578a13@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<685b4858-6c93-089d-357c-afd26463f018@techpyre.eu>",
     "threadMessageIds": [
-      "<3df32337-fdde-44a8-e707-a328be578a13@techpyre.eu>"
+      "<3df32337-fdde-44a8-e707-a328be578a13@techpyre.eu>",
+      "<685b4858-6c93-089d-357c-afd26463f018@techpyre.eu>"
     ]
   },
   "audit": {

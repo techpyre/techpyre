@@ -14,11 +14,12 @@
     "vatNumber": "00243330511",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=CEG%20ELETTRONICA%20INDUSTRIALE",
     "originalLandingUrl": "http://www.cegelettronica.com",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<78f6db0f-33e5-aaa5-88ac-e10ded447aae@techpyre.eu>",
     "threadMessageIds": [
       "<78f6db0f-33e5-aaa5-88ac-e10ded447aae@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Thu, 03 Dec 2026 11:59:47 +0100) su chiaracanaccini@cegelettronica.com."
   },
   "audit": {
     "originalLcpSeconds": 11.1,

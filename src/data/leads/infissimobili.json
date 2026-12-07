@@ -14,11 +14,12 @@
     "vatNumber": "09634660964",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=M.OTTO%20Infissi%20mobili",
     "originalLandingUrl": "http://www.infissimobili.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<7b4bd580-e031-f2f8-f3ad-215299c2a9d7@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<b6d968ae-74c3-fa40-6be0-aadafdd133c1@techpyre.eu>",
     "threadMessageIds": [
       "<ae7db213-2a40-fbff-31e2-386663b6bc2d@techpyre.eu>",
-      "<7b4bd580-e031-f2f8-f3ad-215299c2a9d7@techpyre.eu>"
+      "<7b4bd580-e031-f2f8-f3ad-215299c2a9d7@techpyre.eu>",
+      "<b6d968ae-74c3-fa40-6be0-aadafdd133c1@techpyre.eu>"
     ]
   },
   "audit": {

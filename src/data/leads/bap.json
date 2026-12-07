@@ -14,10 +14,11 @@
     "vatNumber": "03241780174",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BAP%20SRL",
     "originalLandingUrl": "https://www.bap.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3c7f9dc4-48c1-342f-864c-8ab1d8a4e7e5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<29bae90a-67ab-09e6-2f8d-cbeec7c04c1f@techpyre.eu>",
     "threadMessageIds": [
-      "<3c7f9dc4-48c1-342f-864c-8ab1d8a4e7e5@techpyre.eu>"
+      "<3c7f9dc4-48c1-342f-864c-8ab1d8a4e7e5@techpyre.eu>",
+      "<29bae90a-67ab-09e6-2f8d-cbeec7c04c1f@techpyre.eu>"
     ]
   },
   "audit": {

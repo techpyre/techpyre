@@ -14,12 +14,13 @@
     "vatNumber": "01295020281",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Adriatica%20Impianti.",
     "originalLandingUrl": "http://adriaticaimpianti.it",
-    "status": "CONTACTED_STEP_3",
-    "lastSentMessageId": "<93927392-c0f6-8201-8069-8f32bf21e5eb@techpyre.eu>",
+    "status": "CONTACTED_STEP_4",
+    "lastSentMessageId": "<f98acf78-24b2-4f73-0989-3c4201420e7f@techpyre.eu>",
     "threadMessageIds": [
       "<c3854489-0418-3166-0dcd-6e2a9bfca5a2@techpyre.eu>",
       "<9e05e812-cd94-46cc-3969-bcfdd565f63f@techpyre.eu>",
-      "<93927392-c0f6-8201-8069-8f32bf21e5eb@techpyre.eu>"
+      "<93927392-c0f6-8201-8069-8f32bf21e5eb@techpyre.eu>",
+      "<f98acf78-24b2-4f73-0989-3c4201420e7f@techpyre.eu>"
     ]
   },
   "audit": {

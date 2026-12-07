@@ -14,10 +14,11 @@
     "vatNumber": "03828880264",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=tutti%20i%20diritti%20riservati",
     "originalLandingUrl": "https://www.falegnameriatubiana.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<24d90a53-486c-b7c3-f72f-a8bd95ca64e1@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0f8029c5-7300-0631-873c-47ae9dc5ef16@techpyre.eu>",
     "threadMessageIds": [
-      "<24d90a53-486c-b7c3-f72f-a8bd95ca64e1@techpyre.eu>"
+      "<24d90a53-486c-b7c3-f72f-a8bd95ca64e1@techpyre.eu>",
+      "<0f8029c5-7300-0631-873c-47ae9dc5ef16@techpyre.eu>"
     ]
   },
   "audit": {

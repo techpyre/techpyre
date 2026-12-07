@@ -14,10 +14,11 @@
     "vatNumber": "02593700160",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Progetto%20Rinnovo%20S.r.l.",
     "originalLandingUrl": "https://www.progettorinnovo.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b7ea66c6-264c-01e3-1c78-044dc1aff24a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<997cf395-4fdd-bd33-a2ad-79b5f94f141a@techpyre.eu>",
     "threadMessageIds": [
-      "<b7ea66c6-264c-01e3-1c78-044dc1aff24a@techpyre.eu>"
+      "<b7ea66c6-264c-01e3-1c78-044dc1aff24a@techpyre.eu>",
+      "<997cf395-4fdd-bd33-a2ad-79b5f94f141a@techpyre.eu>"
     ]
   },
   "audit": {

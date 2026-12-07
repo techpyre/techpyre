@@ -14,10 +14,11 @@
     "vatNumber": "11423251005",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=C.A.I.",
     "originalLandingUrl": "https://mektra.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<70dc5c6c-c8e3-42a8-2688-1d568bd72d01@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7727c579-9895-db4f-7eeb-222066fb7498@techpyre.eu>",
     "threadMessageIds": [
-      "<70dc5c6c-c8e3-42a8-2688-1d568bd72d01@techpyre.eu>"
+      "<70dc5c6c-c8e3-42a8-2688-1d568bd72d01@techpyre.eu>",
+      "<7727c579-9895-db4f-7eeb-222066fb7498@techpyre.eu>"
     ]
   },
   "audit": {

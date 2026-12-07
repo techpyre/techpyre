@@ -14,10 +14,11 @@
     "vatNumber": "03396910170",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vetreria%20Mar-Tin",
     "originalLandingUrl": "http://www.vetreriamartin.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<555c04eb-69a5-47ed-16a2-0a3d4b02ae85@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c37eb475-96f3-76b1-431d-226268eda58c@techpyre.eu>",
     "threadMessageIds": [
-      "<555c04eb-69a5-47ed-16a2-0a3d4b02ae85@techpyre.eu>"
+      "<555c04eb-69a5-47ed-16a2-0a3d4b02ae85@techpyre.eu>",
+      "<c37eb475-96f3-76b1-431d-226268eda58c@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "01741640344",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Camin%20%26%20Corchia",
     "originalLandingUrl": "https://www.camincorchia.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0d8be67b-098a-37aa-4b22-650989408709@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<82ad7b03-a10b-68ef-7040-02b9ca020a05@techpyre.eu>",
     "threadMessageIds": [
-      "<0d8be67b-098a-37aa-4b22-650989408709@techpyre.eu>"
+      "<0d8be67b-098a-37aa-4b22-650989408709@techpyre.eu>",
+      "<82ad7b03-a10b-68ef-7040-02b9ca020a05@techpyre.eu>"
     ]
   },
   "audit": {

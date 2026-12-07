@@ -14,10 +14,11 @@
     "vatNumber": "08279200961",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Maliz",
     "originalLandingUrl": "https://www.maliz.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d20217c1-81ea-4a75-d1b1-aff6aae7422a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9cae1ece-6720-b2c9-a69d-60b3fd1d76e1@techpyre.eu>",
     "threadMessageIds": [
-      "<d20217c1-81ea-4a75-d1b1-aff6aae7422a@techpyre.eu>"
+      "<d20217c1-81ea-4a75-d1b1-aff6aae7422a@techpyre.eu>",
+      "<9cae1ece-6720-b2c9-a69d-60b3fd1d76e1@techpyre.eu>"
     ]
   },
   "audit": {

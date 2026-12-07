@@ -14,11 +14,12 @@
     "vatNumber": "02742880988",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BELLICINI%20PORTE%20SERRAMENTI",
     "originalLandingUrl": "http://www.bpsbellicini.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<afb3fda6-2249-dd2e-b6b9-6672c8b0ba7f@techpyre.eu>",
     "threadMessageIds": [
       "<afb3fda6-2249-dd2e-b6b9-6672c8b0ba7f@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Thu, 03 Dec 2026 11:48:10 +0100) su commerciale@bpsbellicini.it."
   },
   "audit": {
     "originalLcpSeconds": 5.2,

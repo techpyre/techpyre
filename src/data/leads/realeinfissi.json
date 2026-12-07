@@ -14,11 +14,12 @@
     "vatNumber": "04690060282",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Reale%20Infissi%20srl",
     "originalLandingUrl": "http://www.realeinfissi.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<8d0ac151-b648-4678-a6a5-e3d6aa37b401@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<5c4f84bf-76e4-f9d2-9ed4-baf3368d60e4@techpyre.eu>",
     "threadMessageIds": [
       "<1d7db4a3-0c01-56bf-3d6d-cf0d42176dc6@techpyre.eu>",
-      "<8d0ac151-b648-4678-a6a5-e3d6aa37b401@techpyre.eu>"
+      "<8d0ac151-b648-4678-a6a5-e3d6aa37b401@techpyre.eu>",
+      "<5c4f84bf-76e4-f9d2-9ed4-baf3368d60e4@techpyre.eu>"
     ]
   },
   "audit": {

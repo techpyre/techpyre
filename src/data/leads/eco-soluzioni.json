@@ -14,10 +14,11 @@
     "vatNumber": "07116320487",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Eco%20Soluzioni",
     "originalLandingUrl": "http://www.eco-soluzioni.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7a385796-0a42-d9e1-12ac-4c87ae1279d5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<27c3edd1-f768-52d3-9013-b1dcfaccf9c2@techpyre.eu>",
     "threadMessageIds": [
-      "<7a385796-0a42-d9e1-12ac-4c87ae1279d5@techpyre.eu>"
+      "<7a385796-0a42-d9e1-12ac-4c87ae1279d5@techpyre.eu>",
+      "<27c3edd1-f768-52d3-9013-b1dcfaccf9c2@techpyre.eu>"
     ]
   },
   "audit": {

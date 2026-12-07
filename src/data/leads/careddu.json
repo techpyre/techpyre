@@ -14,10 +14,11 @@
     "vatNumber": "02860160171",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Careddu%20Group%20S.r.l.",
     "originalLandingUrl": "https://careddu.org",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<bacdafde-fc6f-1b4c-12ac-e7bf0ea21b2a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<6aca89a7-2283-af89-0be3-5717ba1929ae@techpyre.eu>",
     "threadMessageIds": [
-      "<bacdafde-fc6f-1b4c-12ac-e7bf0ea21b2a@techpyre.eu>"
+      "<bacdafde-fc6f-1b4c-12ac-e7bf0ea21b2a@techpyre.eu>",
+      "<6aca89a7-2283-af89-0be3-5717ba1929ae@techpyre.eu>"
     ]
   },
   "audit": {

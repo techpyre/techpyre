@@ -14,11 +14,12 @@
     "vatNumber": "00062240288",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Bortoletto%20Serramenti",
     "originalLandingUrl": "https://www.bortolettoserramenti.com",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<a4196cb9-dd32-d538-9e93-b3c66075c4d9@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<198057b3-38ae-8627-82ee-61da14a35a70@techpyre.eu>",
     "threadMessageIds": [
       "<ab1edcdc-42e4-9e4e-c6e2-dc470e347630@techpyre.eu>",
-      "<a4196cb9-dd32-d538-9e93-b3c66075c4d9@techpyre.eu>"
+      "<a4196cb9-dd32-d538-9e93-b3c66075c4d9@techpyre.eu>",
+      "<198057b3-38ae-8627-82ee-61da14a35a70@techpyre.eu>"
     ]
   },
   "audit": {

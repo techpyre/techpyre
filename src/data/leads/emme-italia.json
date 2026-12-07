@@ -14,12 +14,13 @@
     "vatNumber": "11208251006",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=EMME%20Antincendio%20S.r.l.%20unipersonale.",
     "originalLandingUrl": "https://www.emme-italia.com",
-    "status": "CONTACTED_STEP_3",
-    "lastSentMessageId": "<626c2d4b-a59f-4e4c-d3e1-5d254a3b01d1@techpyre.eu>",
+    "status": "CONTACTED_STEP_4",
+    "lastSentMessageId": "<1edb213a-50e8-9d1d-60e2-40ea00803996@techpyre.eu>",
     "threadMessageIds": [
       "<4ac04be9-28c3-f9fa-7a82-ff1c651ed3ac@techpyre.eu>",
       "<19861a40-87f2-4ff6-9168-6e71b9b51295@techpyre.eu>",
-      "<626c2d4b-a59f-4e4c-d3e1-5d254a3b01d1@techpyre.eu>"
+      "<626c2d4b-a59f-4e4c-d3e1-5d254a3b01d1@techpyre.eu>",
+      "<1edb213a-50e8-9d1d-60e2-40ea00803996@techpyre.eu>"
     ]
   },
   "audit": {
