@@ -14,10 +14,11 @@
     "vatNumber": "02933570166",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=P.L.%20LATTONERIA%20EDILE%20SRL",
     "originalLandingUrl": "http://www.pllattoneria.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7d824815-0f4d-d36d-d277-f9ce78887de8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1d6fc610-46b8-c516-4730-fca2587e54a9@techpyre.eu>",
     "threadMessageIds": [
-      "<7d824815-0f4d-d36d-d277-f9ce78887de8@techpyre.eu>"
+      "<7d824815-0f4d-d36d-d277-f9ce78887de8@techpyre.eu>",
+      "<1d6fc610-46b8-c516-4730-fca2587e54a9@techpyre.eu>"
     ]
   },
   "audit": {

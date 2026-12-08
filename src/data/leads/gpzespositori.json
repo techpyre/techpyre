@@ -14,10 +14,11 @@
     "vatNumber": "02332190244",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=G.P.Z.",
     "originalLandingUrl": "https://www.gpzespositori.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<81fd2086-9d43-8413-73cb-b56ccdc1ed94@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ef5dc49e-79e5-b94a-c7ee-25c4401c29d1@techpyre.eu>",
     "threadMessageIds": [
-      "<81fd2086-9d43-8413-73cb-b56ccdc1ed94@techpyre.eu>"
+      "<81fd2086-9d43-8413-73cb-b56ccdc1ed94@techpyre.eu>",
+      "<ef5dc49e-79e5-b94a-c7ee-25c4401c29d1@techpyre.eu>"
     ]
   },
   "audit": {

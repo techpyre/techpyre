@@ -14,10 +14,11 @@
     "vatNumber": "00551120983",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Becchetti%20Angelo%20Bal",
     "originalLandingUrl": "http://www.becchettibal.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<78c2b390-ec1d-012d-7285-f9df3bac5e6f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ab6eebf5-a7a7-cb67-b2df-412b24f40f88@techpyre.eu>",
     "threadMessageIds": [
-      "<78c2b390-ec1d-012d-7285-f9df3bac5e6f@techpyre.eu>"
+      "<78c2b390-ec1d-012d-7285-f9df3bac5e6f@techpyre.eu>",
+      "<ab6eebf5-a7a7-cb67-b2df-412b24f40f88@techpyre.eu>"
     ]
   },
   "audit": {

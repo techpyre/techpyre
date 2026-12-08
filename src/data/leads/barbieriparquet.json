@@ -14,10 +14,11 @@
     "vatNumber": "02788110985",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Fratelli%20Barbieri%2010",
     "originalLandingUrl": "https://barbieriparquet.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<fcc0be9b-758e-bb85-8212-12deb84198a8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5eb7a33d-7988-f8ac-5f9b-cf09b11e91d1@techpyre.eu>",
     "threadMessageIds": [
-      "<fcc0be9b-758e-bb85-8212-12deb84198a8@techpyre.eu>"
+      "<fcc0be9b-758e-bb85-8212-12deb84198a8@techpyre.eu>",
+      "<5eb7a33d-7988-f8ac-5f9b-cf09b11e91d1@techpyre.eu>"
     ]
   },
   "audit": {

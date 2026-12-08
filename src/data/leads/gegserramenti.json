@@ -14,10 +14,11 @@
     "vatNumber": "01810190163",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=G%26G%20Serramenti%20S.r.l.",
     "originalLandingUrl": "https://www.gegserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<89c73ef9-549e-8869-0902-f8e73a151e03@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<001f6751-dd68-b2d6-d843-ee9544d46209@techpyre.eu>",
     "threadMessageIds": [
-      "<89c73ef9-549e-8869-0902-f8e73a151e03@techpyre.eu>"
+      "<89c73ef9-549e-8869-0902-f8e73a151e03@techpyre.eu>",
+      "<001f6751-dd68-b2d6-d843-ee9544d46209@techpyre.eu>"
     ]
   },
   "audit": {

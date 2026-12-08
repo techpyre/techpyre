@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:58:29.850Z",
+  "updatedAt": "2026-12-08T08:43:35.699Z",
   "keywords": {
     "serramenti legno alluminio bergamo": {
       "lastRunAt": "2026-12-02T08:47:30.802Z",
@@ -189,6 +189,41 @@
     "infissi alluminio verona": {
       "lastRunAt": "2026-12-07T14:58:29.850Z",
       "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "pergole bioclimatiche verona": {
+      "lastRunAt": "2026-12-08T08:21:56.946Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "vetrate panoramiche verona": {
+      "lastRunAt": "2026-12-08T08:23:03.071Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "fotovoltaico industriale bari": {
+      "lastRunAt": "2026-12-08T08:23:26.560Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "tende da sole motorizzate verona": {
+      "lastRunAt": "2026-12-08T08:24:11.070Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "piattaforme aeree noleggio bologna": {
+      "lastRunAt": "2026-12-08T08:25:23.149Z",
+      "discoveredCount": 4,
+      "emptyStreak": 0
+    },
+    "serramenti legno alluminio verona": {
+      "lastRunAt": "2026-12-08T08:26:57.496Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "climatizzazione industriale udine": {
+      "lastRunAt": "2026-12-08T08:43:35.699Z",
+      "discoveredCount": 2,
       "emptyStreak": 0
     }
   }

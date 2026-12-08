@@ -14,10 +14,11 @@
     "vatNumber": "02342550247",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Assistenza%20Inverter",
     "originalLandingUrl": "https://assistenza-inverter.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f3654874-dad8-9063-63d2-1b744311c96e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b36ce9f9-29a1-7def-342e-b3f7a0344db6@techpyre.eu>",
     "threadMessageIds": [
-      "<f3654874-dad8-9063-63d2-1b744311c96e@techpyre.eu>"
+      "<f3654874-dad8-9063-63d2-1b744311c96e@techpyre.eu>",
+      "<b36ce9f9-29a1-7def-342e-b3f7a0344db6@techpyre.eu>"
     ]
   },
   "audit": {

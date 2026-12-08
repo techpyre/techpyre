@@ -14,9 +14,12 @@
     "vatNumber": "02179660168",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Autotrasporti%20Mongodi",
     "originalLandingUrl": "https://www.mongodi.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "",
-    "threadMessageIds": [],
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ff3a3f6a-d373-7571-5a44-fcd53022be48@techpyre.eu>",
+    "threadMessageIds": [
+      "<91ca609e-e471-4d82-f4d6-e45ebb6f3027@techpyre.eu>",
+      "<ff3a3f6a-d373-7571-5a44-fcd53022be48@techpyre.eu>"
+    ],
     "notes": "Sostituita email in bounce commerciale@mongodi.com con info@mongodi.com (MX Outlook verificato)."
   },
   "audit": {

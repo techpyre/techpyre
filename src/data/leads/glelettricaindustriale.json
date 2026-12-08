@@ -14,10 +14,11 @@
     "vatNumber": "03022860179",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=All%20Rights%20Reserved.%20Via%20Padania",
     "originalLandingUrl": "https://www.glelettricaindustriale.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6c6c5764-046f-f359-4616-3c5288945dcc@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ccaa7a83-f3fd-42ef-8d95-bce802365897@techpyre.eu>",
     "threadMessageIds": [
-      "<6c6c5764-046f-f359-4616-3c5288945dcc@techpyre.eu>"
+      "<6c6c5764-046f-f359-4616-3c5288945dcc@techpyre.eu>",
+      "<ccaa7a83-f3fd-42ef-8d95-bce802365897@techpyre.eu>"
     ]
   },
   "audit": {

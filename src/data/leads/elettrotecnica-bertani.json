@@ -14,10 +14,11 @@
     "vatNumber": "02438170348",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=L'ELETTROTECNICA%20DI%20BERTANI%202026",
     "originalLandingUrl": "http://www.elettrotecnica-bertani.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f3e3a1c1-78d6-909d-4eb1-e2898b074a01@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5048f744-0e62-aaaa-9308-82e584c2fe81@techpyre.eu>",
     "threadMessageIds": [
-      "<f3e3a1c1-78d6-909d-4eb1-e2898b074a01@techpyre.eu>"
+      "<f3e3a1c1-78d6-909d-4eb1-e2898b074a01@techpyre.eu>",
+      "<5048f744-0e62-aaaa-9308-82e584c2fe81@techpyre.eu>"
     ]
   },
   "audit": {

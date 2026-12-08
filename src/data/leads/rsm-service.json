@@ -14,10 +14,11 @@
     "vatNumber": "12340430011",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=RSM%20Service%20srl.",
     "originalLandingUrl": "https://rsm-service.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<44d48127-a239-ea96-8283-03cfe67ac125@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f4d4da00-3baa-9c4f-8a71-79ef5b4db4dd@techpyre.eu>",
     "threadMessageIds": [
-      "<44d48127-a239-ea96-8283-03cfe67ac125@techpyre.eu>"
+      "<44d48127-a239-ea96-8283-03cfe67ac125@techpyre.eu>",
+      "<f4d4da00-3baa-9c4f-8a71-79ef5b4db4dd@techpyre.eu>"
     ]
   },
   "audit": {

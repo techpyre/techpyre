@@ -14,10 +14,11 @@
     "vatNumber": "03704261209",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=zerometano",
     "originalLandingUrl": "http://www.zerometano.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0c781da0-103e-987f-bdb2-296d0fb3f304@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d0424c2c-8490-b1f5-404c-f8bb2d4befd8@techpyre.eu>",
     "threadMessageIds": [
-      "<0c781da0-103e-987f-bdb2-296d0fb3f304@techpyre.eu>"
+      "<0c781da0-103e-987f-bdb2-296d0fb3f304@techpyre.eu>",
+      "<d0424c2c-8490-b1f5-404c-f8bb2d4befd8@techpyre.eu>"
     ]
   },
   "audit": {

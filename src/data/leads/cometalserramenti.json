@@ -14,12 +14,13 @@
     "emailScore": 35,
     "decisionMakerFirstName": null,
     "decisionMakerRole": "Direzione Aziendale",
-    "lastSentMessageId": "<5e7aa471-0675-cbe3-7ce0-d441a51d2e2c@techpyre.eu>",
+    "lastSentMessageId": "<2ee29916-1dfc-674c-49d0-66b35cf7fe05@techpyre.eu>",
     "threadMessageIds": [
       "<5667de9b-dde0-9db1-bfdc-1dee4eb42dfd@techpyre.eu>",
-      "<5e7aa471-0675-cbe3-7ce0-d441a51d2e2c@techpyre.eu>"
+      "<5e7aa471-0675-cbe3-7ce0-d441a51d2e2c@techpyre.eu>",
+      "<2ee29916-1dfc-674c-49d0-66b35cf7fe05@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_2"
+    "status": "CONTACTED_STEP_3"
   },
   "audit": {
     "originalLcpSeconds": 6.6,

@@ -14,10 +14,11 @@
     "vatNumber": "02878640982",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Serramenti%20Savoldelli%20S.r.l.",
     "originalLandingUrl": "http://www.serramentisavoldelli.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<757eb138-e970-21ea-33ce-9c7a5671e871@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b751a825-7c4c-3060-7a67-1b32401face1@techpyre.eu>",
     "threadMessageIds": [
-      "<757eb138-e970-21ea-33ce-9c7a5671e871@techpyre.eu>"
+      "<757eb138-e970-21ea-33ce-9c7a5671e871@techpyre.eu>",
+      "<b751a825-7c4c-3060-7a67-1b32401face1@techpyre.eu>"
     ]
   },
   "audit": {

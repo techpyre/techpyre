@@ -14,10 +14,11 @@
     "vatNumber": "00235550506",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Edilizia%20Petri%20S.r.l.",
     "originalLandingUrl": "https://www.ediliziapetri.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<38ceb5fc-97c4-f0a5-2272-642b5c1bf9eb@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<044e18d2-8e8e-4ac2-e084-d239e8627dbb@techpyre.eu>",
     "threadMessageIds": [
-      "<38ceb5fc-97c4-f0a5-2272-642b5c1bf9eb@techpyre.eu>"
+      "<38ceb5fc-97c4-f0a5-2272-642b5c1bf9eb@techpyre.eu>",
+      "<044e18d2-8e8e-4ac2-e084-d239e8627dbb@techpyre.eu>"
     ]
   },
   "audit": {

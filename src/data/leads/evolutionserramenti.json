@@ -14,10 +14,11 @@
     "vatNumber": "04401300167",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Evolution%20Serramenti%20-%20Oknoplast",
     "originalLandingUrl": "http://www.evolutionserramenti.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<08e72fb1-c838-762c-e4cb-54351740b138@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7152e676-fa40-28f1-dd5c-def3d1d6cb07@techpyre.eu>",
     "threadMessageIds": [
-      "<08e72fb1-c838-762c-e4cb-54351740b138@techpyre.eu>"
+      "<08e72fb1-c838-762c-e4cb-54351740b138@techpyre.eu>",
+      "<7152e676-fa40-28f1-dd5c-def3d1d6cb07@techpyre.eu>"
     ]
   },
   "audit": {

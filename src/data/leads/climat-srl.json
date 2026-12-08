@@ -14,10 +14,11 @@
     "vatNumber": "04003330166",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Climat%20Srl",
     "originalLandingUrl": "https://climat-srl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a0a3d103-c639-7011-de71-af65cbdfa314@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<aa612f15-6712-75c3-2283-f975ae4dd7ae@techpyre.eu>",
     "threadMessageIds": [
-      "<a0a3d103-c639-7011-de71-af65cbdfa314@techpyre.eu>"
+      "<a0a3d103-c639-7011-de71-af65cbdfa314@techpyre.eu>",
+      "<aa612f15-6712-75c3-2283-f975ae4dd7ae@techpyre.eu>"
     ]
   },
   "audit": {

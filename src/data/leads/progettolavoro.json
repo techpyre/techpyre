@@ -21,7 +21,8 @@
       "<de757351-38b8-4bf4-1ac7-c0a73e0e6eb2@techpyre.eu>",
       "<9755f7ab-5560-4541-6c63-b4cca843adb0@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_4"
+    "status": "INVALID_TICKET_INBOX",
+    "notes": "Auto-triage IMAP bounce (Mon, 07 Dec 2026 15:38:14 +0100) su szini@progettolavoro.it."
   },
   "audit": {
     "originalLcpSeconds": 9.9,

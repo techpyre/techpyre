@@ -14,10 +14,11 @@
     "vatNumber": "04200570374",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Azzurro%20Gas%20snc.",
     "originalLandingUrl": "http://www.azzurrogas.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ef28206a-eee1-ac18-9ade-02a5580e9ff9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d0af417c-cd2a-b386-a607-5b5eafcd6215@techpyre.eu>",
     "threadMessageIds": [
-      "<ef28206a-eee1-ac18-9ade-02a5580e9ff9@techpyre.eu>"
+      "<ef28206a-eee1-ac18-9ade-02a5580e9ff9@techpyre.eu>",
+      "<d0af417c-cd2a-b386-a607-5b5eafcd6215@techpyre.eu>"
     ]
   },
   "audit": {

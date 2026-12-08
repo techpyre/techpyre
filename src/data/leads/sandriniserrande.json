@@ -14,10 +14,11 @@
     "vatNumber": "02209850987",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Sandrini%20Serrande%20S.r.l.",
     "originalLandingUrl": "https://www.sandriniserrande.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b2dad936-4272-cf79-58c4-0edc82f386a2@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a1e34c94-ef1b-4ba5-4884-e5b1b449a4cc@techpyre.eu>",
     "threadMessageIds": [
-      "<b2dad936-4272-cf79-58c4-0edc82f386a2@techpyre.eu>"
+      "<b2dad936-4272-cf79-58c4-0edc82f386a2@techpyre.eu>",
+      "<a1e34c94-ef1b-4ba5-4884-e5b1b449a4cc@techpyre.eu>"
     ]
   },
   "audit": {

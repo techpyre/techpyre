@@ -14,10 +14,11 @@
     "vatNumber": "04492780269",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BUOSI%20IMPIANTI%20srl",
     "originalLandingUrl": "http://www.buosiivano.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<c4b9036f-4a9e-88f2-c6f5-e0582862658d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7858284a-55bf-ac76-a625-5bad1c359544@techpyre.eu>",
     "threadMessageIds": [
-      "<c4b9036f-4a9e-88f2-c6f5-e0582862658d@techpyre.eu>"
+      "<c4b9036f-4a9e-88f2-c6f5-e0582862658d@techpyre.eu>",
+      "<7858284a-55bf-ac76-a625-5bad1c359544@techpyre.eu>"
     ]
   },
   "audit": {

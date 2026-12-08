@@ -14,10 +14,11 @@
     "vatNumber": "02185990989",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=IN%20Infissi%20snc",
     "originalLandingUrl": "http://www.ininfissi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2e93ef70-3b86-ec14-9860-6249e81d0ea8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<4fa58591-778d-93dd-2ec4-ea9cdd208041@techpyre.eu>",
     "threadMessageIds": [
-      "<2e93ef70-3b86-ec14-9860-6249e81d0ea8@techpyre.eu>"
+      "<2e93ef70-3b86-ec14-9860-6249e81d0ea8@techpyre.eu>",
+      "<4fa58591-778d-93dd-2ec4-ea9cdd208041@techpyre.eu>"
     ]
   },
   "audit": {

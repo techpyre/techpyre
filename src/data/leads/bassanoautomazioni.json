@@ -14,11 +14,12 @@
     "vatNumber": "02250950249",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Bassano%20Automazioni",
     "originalLandingUrl": "http://www.bassanoautomazioni.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<eb2286ab-253e-b21d-76af-38e695c199f9@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<091ede12-ee95-4f67-8fc5-967595c25e0a@techpyre.eu>",
     "threadMessageIds": [
       "<4e422966-c4b7-95af-1a82-5b700cc4c12c@techpyre.eu>",
-      "<eb2286ab-253e-b21d-76af-38e695c199f9@techpyre.eu>"
+      "<eb2286ab-253e-b21d-76af-38e695c199f9@techpyre.eu>",
+      "<091ede12-ee95-4f67-8fc5-967595c25e0a@techpyre.eu>"
     ]
   },
   "audit": {
