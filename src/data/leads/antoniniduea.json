@@ -14,10 +14,11 @@
     "vatNumber": "03680740283",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=DUE%20A%20SRL",
     "originalLandingUrl": "https://www.antoniniduea.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a8cc0624-b757-7342-a1db-b12757443be8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<42d935bc-dddd-bd73-1a2e-b896a42fa165@techpyre.eu>",
     "threadMessageIds": [
-      "<a8cc0624-b757-7342-a1db-b12757443be8@techpyre.eu>"
+      "<a8cc0624-b757-7342-a1db-b12757443be8@techpyre.eu>",
+      "<42d935bc-dddd-bd73-1a2e-b896a42fa165@techpyre.eu>"
     ]
   },
   "audit": {

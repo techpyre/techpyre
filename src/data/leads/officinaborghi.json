@@ -14,12 +14,13 @@
     "emailScore": 90,
     "decisionMakerFirstName": "Giorgia",
     "decisionMakerRole": "Direzione",
-    "lastSentMessageId": "<3eab1459-36ef-3edb-64a1-4406562d1bbf@techpyre.eu>",
+    "lastSentMessageId": "<f5934262-2c89-27b8-b119-54ae99175dd4@techpyre.eu>",
     "threadMessageIds": [
       "<8ad9b25f-7c42-71e8-62f3-031027e09d80@techpyre.eu>",
-      "<3eab1459-36ef-3edb-64a1-4406562d1bbf@techpyre.eu>"
+      "<3eab1459-36ef-3edb-64a1-4406562d1bbf@techpyre.eu>",
+      "<f5934262-2c89-27b8-b119-54ae99175dd4@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_2"
+    "status": "CONTACTED_STEP_3"
   },
   "audit": {
     "originalLcpSeconds": 1.1,

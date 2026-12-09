@@ -14,10 +14,11 @@
     "vatNumber": "02161010208",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Immobiliare%20Baratti",
     "originalLandingUrl": "http://www.immobiliarebaratti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f02a45eb-1a09-5a4f-fa38-2b004afb7927@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<88206605-5dcc-3728-9086-bc4b47eac916@techpyre.eu>",
     "threadMessageIds": [
-      "<f02a45eb-1a09-5a4f-fa38-2b004afb7927@techpyre.eu>"
+      "<f02a45eb-1a09-5a4f-fa38-2b004afb7927@techpyre.eu>",
+      "<88206605-5dcc-3728-9086-bc4b47eac916@techpyre.eu>"
     ]
   },
   "audit": {

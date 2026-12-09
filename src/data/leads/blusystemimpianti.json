@@ -14,10 +14,11 @@
     "vatNumber": "02771730393",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BLU%20SYSTEM%20IMPIANTI%20DI%20CALLETTI%20MARIA",
     "originalLandingUrl": "https://blusystemimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0b71d3c6-0459-6d89-63e2-19c2d3cd948b@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1be97a70-e4d1-ffb1-d8f7-9f4ee3909a78@techpyre.eu>",
     "threadMessageIds": [
-      "<0b71d3c6-0459-6d89-63e2-19c2d3cd948b@techpyre.eu>"
+      "<0b71d3c6-0459-6d89-63e2-19c2d3cd948b@techpyre.eu>",
+      "<1be97a70-e4d1-ffb1-d8f7-9f4ee3909a78@techpyre.eu>"
     ]
   },
   "audit": {

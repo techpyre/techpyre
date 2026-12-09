@@ -14,10 +14,11 @@
     "vatNumber": "01745700169",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=MV%20Serramenti",
     "originalLandingUrl": "http://www.mvserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<27017a0d-7cce-6eb9-2e04-33995f28cc1e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<32dde791-03eb-a0ed-999b-af0981abd4c8@techpyre.eu>",
     "threadMessageIds": [
-      "<27017a0d-7cce-6eb9-2e04-33995f28cc1e@techpyre.eu>"
+      "<27017a0d-7cce-6eb9-2e04-33995f28cc1e@techpyre.eu>",
+      "<32dde791-03eb-a0ed-999b-af0981abd4c8@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "00458040318",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Misigoj%20Massimo%20Impianti%20Elettrici",
     "originalLandingUrl": "http://www.impiantimisigoj.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<def4a3c1-d97c-048d-f5dc-15349d35ebdd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ff68c578-445b-4064-eac1-9fa8062971f6@techpyre.eu>",
     "threadMessageIds": [
-      "<def4a3c1-d97c-048d-f5dc-15349d35ebdd@techpyre.eu>"
+      "<def4a3c1-d97c-048d-f5dc-15349d35ebdd@techpyre.eu>",
+      "<ff68c578-445b-4064-eac1-9fa8062971f6@techpyre.eu>"
     ]
   },
   "audit": {

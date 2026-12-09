@@ -14,10 +14,11 @@
     "vatNumber": "02320480391",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Energy%20Service",
     "originalLandingUrl": "http://www.assistenzaenergyservice.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<bee00a0a-1731-a90c-44e5-4fa031253e82@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<fc97ba55-f9b8-82ec-6ca6-83859d262e22@techpyre.eu>",
     "threadMessageIds": [
-      "<bee00a0a-1731-a90c-44e5-4fa031253e82@techpyre.eu>"
+      "<bee00a0a-1731-a90c-44e5-4fa031253e82@techpyre.eu>",
+      "<fc97ba55-f9b8-82ec-6ca6-83859d262e22@techpyre.eu>"
     ]
   },
   "audit": {

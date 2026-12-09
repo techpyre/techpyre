@@ -14,10 +14,11 @@
     "vatNumber": "00751760158",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=S.M.M.A.%20Manutenzione%20Montaggio%20Ascensori",
     "originalLandingUrl": "http://www.smma-ascensori.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b9ea6f0e-593d-026d-99d8-6b76ee973904@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9fa7da8f-d00e-3eda-9e94-243f89efc3ff@techpyre.eu>",
     "threadMessageIds": [
-      "<b9ea6f0e-593d-026d-99d8-6b76ee973904@techpyre.eu>"
+      "<b9ea6f0e-593d-026d-99d8-6b76ee973904@techpyre.eu>",
+      "<9fa7da8f-d00e-3eda-9e94-243f89efc3ff@techpyre.eu>"
     ]
   },
   "audit": {

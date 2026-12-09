@@ -14,11 +14,12 @@
     "vatNumber": "03059640130",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Fusi%20Egidio",
     "originalLandingUrl": "https://www.fusiegidiosas.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<618db814-f1b1-9cf9-1708-f0a52d16a30e@techpyre.eu>",
     "threadMessageIds": [
       "<618db814-f1b1-9cf9-1708-f0a52d16a30e@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Tue, 08 Dec 2026 09:23:35 +0100) su info@fusiegidiosas.it."
   },
   "audit": {
     "originalLcpSeconds": 6.2,

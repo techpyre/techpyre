@@ -14,10 +14,11 @@
     "vatNumber": "04080760988",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Real%20Service%2024%20Group",
     "originalLandingUrl": "https://www.realservice24.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<93471089-b0f1-630d-0ce0-f09c910bf2eb@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<37fa9d17-854f-bbff-a144-5714ee01817d@techpyre.eu>",
     "threadMessageIds": [
-      "<93471089-b0f1-630d-0ce0-f09c910bf2eb@techpyre.eu>"
+      "<93471089-b0f1-630d-0ce0-f09c910bf2eb@techpyre.eu>",
+      "<37fa9d17-854f-bbff-a144-5714ee01817d@techpyre.eu>"
     ]
   },
   "audit": {

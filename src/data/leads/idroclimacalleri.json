@@ -1,0 +1,151 @@
+{
+  "slug": "idroclimacalleri",
+  "archetype": "local-leadgen",
+  "meta": {
+    "companyName": "IDROCLIMA sas di Calleri Franco & C.",
+    "decisionMakerName": "Direzione IDROCLIMA sas di Calleri Franco & C.",
+    "decisionMakerFirstName": null,
+    "decisionMakerRole": "Direzione Aziendale",
+    "isGenericInbox": true,
+    "emailScore": 35,
+    "targetEmail": "info@idroclimacalleri.it",
+    "phone": "+39 0174 597254",
+    "city": "Villanova Mondovì",
+    "vatNumber": "01839340047",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=IDROCLIMA%20sas%20di%20Calleri%20Franco%20%26%20C.",
+    "originalLandingUrl": "https://www.idroclimacalleri.it",
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<8961d728-d9f9-e144-db01-96f02d400a80@techpyre.eu>",
+    "threadMessageIds": [
+      "<8961d728-d9f9-e144-db01-96f02d400a80@techpyre.eu>"
+    ]
+  },
+  "audit": {
+    "originalLcpSeconds": 8.6,
+    "mobileScore": 27,
+    "renderBlockingCount": 42,
+    "runsAds": false,
+    "detectedTrackingSignals": [
+      "Google Tag Manager (Analytics)"
+    ],
+    "threeCriticalFlaws": [
+      "Perdita di richieste di preventivo su mobile: caricamento di 8.6s (42 risorse bloccanti) che spinge i visitatori da smartphone ad abbandonare la pagina prima di contattare l'ufficio commerciale.",
+      "Assenza di pre-qualifica automatica: il sito non filtra le richieste per tipologia di intervento, budget o tempistiche prima di inviarle ai referenti tecnici di IDROCLIMA sas di Calleri Franco & C..",
+      "Colli di bottiglia commerciali: le richieste arrivano come semplici email isolate senza instradamento automatico e senza tracciamento strutturato della trattativa."
+    ],
+    "activeAdHeadline": "Idroclima sas di Calleri",
+    "activeAdCopySummary": "La Idroclima sas di Calleri F. & C. da oltre 40 anni si occupa dell’installazione e manutenzione di impianti idrotermosanitari, di riscaldam..."
+  },
+  "theme": {
+    "primaryHex": "#3060a0",
+    "accentHex": "#2563EB",
+    "darkBgHex": "#0B1E36",
+    "borderRadius": "12px",
+    "headerBgMode": "light",
+    "headerBgHex": "#FFFFFF",
+    "logoBrightness": "dark"
+  },
+  "content": {
+    "badgeTop": "IDROCLIMA sas di Calleri Franco & C. · Operativi a Villanova Mondovì e provincia",
+    "heroHeadline": "Idroclima sas di Calleri",
+    "heroSubheadline": "La Idroclima sas di Calleri F. & C. da oltre 40 anni si occupa dell’installazione e manutenzione di impianti idrotermosanitari, di riscaldamento e condizionamento. Realizza sistemi integrati per la climatizzazi",
+    "heroBullets": [
+      "Sopralluogo gratuito e preventivo dettagliato senza costi nascosti",
+      "Squadre operative esperte con attrezzature proprie e copertura assicurativa",
+      "Rispetto rigoroso delle tempistiche concordate e unico referente tecnico"
+    ],
+    "ctaButtonText": "Calcola il Tuo Preventivo Rapido",
+    "trustMicrocopy": "Richiesta gratuita e senza impegno · Risposta rapida dal nostro ufficio tecnico",
+    "logoLocalPath": "/leads/idroclimacalleri/logo.png",
+    "heroImageLocalPath": "/leads/idroclimacalleri/hero.jpg",
+    "heroImageCaption": "IDROCLIMA sas di Calleri Franco & C. · Sede operativa e realizzazioni (Villanova Mondovì)",
+    "quiz": {
+      "question1": {
+        "title": "Di quale servizio o soluzione hai bisogno?",
+        "options": [
+          "Richiesta preventivo dettagliato su misura",
+          "Consulenza tecnica e sopralluogo operativo",
+          "Intervento rapido o assistenza prioritaria"
+        ]
+      },
+      "question2": {
+        "title": "Entro quando vorresti avviare il progetto?",
+        "options": [
+          "Il prima possibile (Entro 2 settimane)",
+          "Entro 1 - 2 mesi",
+          "Sto valutando diverse soluzioni"
+        ]
+      },
+      "finalStepTitle": "Perfetto. Inserisci i tuoi dati per ricevere una proposta personalizzata senza impegno:"
+    },
+    "valueProps": [
+      {
+        "title": "Pianificazione Accurata e Zero Ritardi",
+        "description": "Organizziamo mezzi, personale e materiali prima di iniziare l'intervento a Villanova Mondovì per rispettare ogni scadenza.",
+        "metric": "Tempi Certi"
+      },
+      {
+        "title": "Massima Cura e Sicurezza in Cantiere",
+        "description": "IDROCLIMA sas di Calleri Franco & C. lavora con protezioni dedicate, personale in regola e assicurazione completa su ogni fase.",
+        "metric": "100% Assicurato"
+      },
+      {
+        "title": "Preventivo Chiuso e Referente Unico",
+        "description": "Sai subito quanto spendi e hai un contatto diretto dall'avvio fino alla chiusura dei lavori.",
+        "metric": "Zero Sorprese"
+      }
+    ],
+    "socialProof": {
+      "mainStatValue": "98%",
+      "mainStatLabel": "Interventi completati nei tempi e nel budget concordato",
+      "reviewsSummary": "Azienda apprezzata a Villanova Mondovì per puntualita e cura",
+      "testimonials": [
+        {
+          "name": "Marco R.",
+          "location": "Villanova Mondovì",
+          "quote": "Organizzazione impeccabile fin dal sopralluogo. Squadra veloce, educata e attenta ad ogni dettaglio.",
+          "roleOrContext": "Intervento completato"
+        },
+        {
+          "name": "Laura B.",
+          "location": "Villanova Mondovì e provincia",
+          "quote": "Preventivo rispettato alla lettera e tempi anche piu rapidi del previsto. Un riferimento serio sul territorio.",
+          "roleOrContext": "Cliente verificato"
+        }
+      ]
+    }
+  },
+  "outreach": {
+    "emailSubject": "Alla c.a. Direzione IDROCLIMA sas di Calleri Franco & C. - lentezza da smartphone (8.6s) e filtro richieste preventivo",
+    "emailPlainTextBody": "Buongiorno,\n\nda una verifica sul sito di IDROCLIMA sas di Calleri Franco & C., aprendolo da smartphone passano 8.6 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per IDROCLIMA sas di Calleri Franco & C. una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+    "followUpWithLinkBody": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per IDROCLIMA sas di Calleri Franco & C., con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/idroclimacalleri\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+    "step1FirstTouch": {
+      "dayOffset": 1,
+      "subject": "Alla c.a. Direzione IDROCLIMA sas di Calleri Franco & C. - lentezza da smartphone (8.6s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nda una verifica sul sito di IDROCLIMA sas di Calleri Franco & C., aprendolo da smartphone passano 8.6 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per IDROCLIMA sas di Calleri Franco & C. una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+      "inThread": false,
+      "requiresFollowUpCall": false
+    },
+    "step2FollowUpLink": {
+      "dayOffset": 4,
+      "subject": "Re: Alla c.a. Direzione IDROCLIMA sas di Calleri Franco & C. - lentezza da smartphone (8.6s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per IDROCLIMA sas di Calleri Franco & C., con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/idroclimacalleri\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step3ValueDropAndCallTrigger": {
+      "dayOffset": 8,
+      "subject": "Re: Alla c.a. Direzione IDROCLIMA sas di Calleri Franco & C. - lentezza da smartphone (8.6s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nOltre ad azzerare i 8.6 secondi di attesa su mobile, il simulatore filtra le richieste fuori target prima di inviarle su WhatsApp o al vostro CRM.\n\nPer non disturbarvi con chiamate a freddo, se mi mandate anche solo un veloce messaggio su WhatsApp al +39 379 115 9352 (o rispondete qui sotto) vi giro subito in chat i dettagli per IDROCLIMA sas di Calleri Franco & C..\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step4Breakup": {
+      "dayOffset": 13,
+      "subject": "Re: Alla c.a. Direzione IDROCLIMA sas di Calleri Franco & C. - lentezza da smartphone (8.6s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nimmagino che ottimizzare i tempi mobile e la qualifica contatti di IDROCLIMA sas di Calleri Franco & C. non sia una priorita in questo trimestre.\n\nVi lascio comunque attiva la demo (https://www.techpyre.eu/demo/idroclimacalleri) ancora per qualche giorno se voleste darci un'occhiata in futuro. Resto a disposizione su WhatsApp o via email se le priorita dovessero cambiare.\n\nUn cordiale saluto e buon lavoro,\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    }
+  }
+}

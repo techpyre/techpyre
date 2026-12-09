@@ -14,10 +14,11 @@
     "vatNumber": "02890581206",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Elevators",
     "originalLandingUrl": "https://www.neulift.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0710125e-8877-38d3-8a26-8a446a3e337c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ede280b2-f145-fa6e-a743-f3dbe2eccc28@techpyre.eu>",
     "threadMessageIds": [
-      "<0710125e-8877-38d3-8a26-8a446a3e337c@techpyre.eu>"
+      "<0710125e-8877-38d3-8a26-8a446a3e337c@techpyre.eu>",
+      "<ede280b2-f145-fa6e-a743-f3dbe2eccc28@techpyre.eu>"
     ]
   },
   "audit": {

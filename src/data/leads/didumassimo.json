@@ -14,10 +14,11 @@
     "vatNumber": "12684000966",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Didu%20Porte%20%26%20Finestre",
     "originalLandingUrl": "http://www.didumassimo.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3ea75b71-b0d7-d477-d899-db41a836075e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<32bf7c15-0b67-bbcf-2a1a-735cdfa224ac@techpyre.eu>",
     "threadMessageIds": [
-      "<3ea75b71-b0d7-d477-d899-db41a836075e@techpyre.eu>"
+      "<3ea75b71-b0d7-d477-d899-db41a836075e@techpyre.eu>",
+      "<32bf7c15-0b67-bbcf-2a1a-735cdfa224ac@techpyre.eu>"
     ]
   },
   "audit": {

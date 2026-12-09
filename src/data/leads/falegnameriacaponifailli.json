@@ -14,9 +14,12 @@
     "vatNumber": "01194170518",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Falegnameria%20Artigiana",
     "originalLandingUrl": "https://falegnameriacaponifailli.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "",
-    "threadMessageIds": [],
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2fbb13a3-003b-f27b-d3ca-4d54805e9a40@techpyre.eu>",
+    "threadMessageIds": [
+      "<53029759-dac3-2b1c-3b5c-57fc470afbec@techpyre.eu>",
+      "<2fbb13a3-003b-f27b-d3ca-4d54805e9a40@techpyre.eu>"
+    ],
     "notes": "Sostituita email in bounce info@falegnameriacaponifailli.com con falegnameriacaponifailli@gmail.com (MX Gmail verificato)."
   },
   "audit": {

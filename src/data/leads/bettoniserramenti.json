@@ -14,10 +14,11 @@
     "vatNumber": "00918320169",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Bettoni%20Giovanni%20%26%20C.%20s.n.c.",
     "originalLandingUrl": "http://www.bettoniserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<c8c5232f-18e3-56eb-c9ed-51757402612c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<59d5f901-65cf-b8be-d6b0-ab19594f6071@techpyre.eu>",
     "threadMessageIds": [
-      "<c8c5232f-18e3-56eb-c9ed-51757402612c@techpyre.eu>"
+      "<c8c5232f-18e3-56eb-c9ed-51757402612c@techpyre.eu>",
+      "<59d5f901-65cf-b8be-d6b0-ab19594f6071@techpyre.eu>"
     ]
   },
   "audit": {

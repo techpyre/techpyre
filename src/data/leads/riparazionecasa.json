@@ -14,10 +14,11 @@
     "vatNumber": "04279300273",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Riparazione%20Casa%20.",
     "originalLandingUrl": "https://riparazionecasa.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<14b1ac87-0990-1f10-4e0e-8e0d08a112b2@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<007f69d7-b38b-b4a7-9afb-72871d01fc78@techpyre.eu>",
     "threadMessageIds": [
-      "<14b1ac87-0990-1f10-4e0e-8e0d08a112b2@techpyre.eu>"
+      "<14b1ac87-0990-1f10-4e0e-8e0d08a112b2@techpyre.eu>",
+      "<007f69d7-b38b-b4a7-9afb-72871d01fc78@techpyre.eu>"
     ]
   },
   "audit": {

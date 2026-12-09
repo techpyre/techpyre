@@ -14,10 +14,11 @@
     "vatNumber": "01666550171",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Gilberti%20%26%20Gilberti%20Sas",
     "originalLandingUrl": "https://www.gilberti.org",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8fd0c40e-5da8-5252-ad6b-be7edf2f7b60@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b8b278b8-cb16-a930-9020-d298c3ffaf49@techpyre.eu>",
     "threadMessageIds": [
-      "<8fd0c40e-5da8-5252-ad6b-be7edf2f7b60@techpyre.eu>"
+      "<8fd0c40e-5da8-5252-ad6b-be7edf2f7b60@techpyre.eu>",
+      "<b8b278b8-cb16-a930-9020-d298c3ffaf49@techpyre.eu>"
     ]
   },
   "audit": {

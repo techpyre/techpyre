@@ -14,10 +14,11 @@
     "vatNumber": "03491110163",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Togni%20Coperture",
     "originalLandingUrl": "http://www.tognicoperture.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a92f5e05-4349-a54e-ddf3-32c42b0a42a0@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<8022d0f9-5545-7783-d8b8-718c55872bae@techpyre.eu>",
     "threadMessageIds": [
-      "<a92f5e05-4349-a54e-ddf3-32c42b0a42a0@techpyre.eu>"
+      "<a92f5e05-4349-a54e-ddf3-32c42b0a42a0@techpyre.eu>",
+      "<8022d0f9-5545-7783-d8b8-718c55872bae@techpyre.eu>"
     ]
   },
   "audit": {

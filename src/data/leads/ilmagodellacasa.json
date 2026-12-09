@@ -14,10 +14,11 @@
     "vatNumber": "03275831208",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Il%20Mago%20della%20Casa",
     "originalLandingUrl": "https://ilmagodellacasa.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4129ed35-4bb8-3bc1-6604-d35abb31f7ac@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9f74f19d-42de-a606-c1fb-9c56fdaf0519@techpyre.eu>",
     "threadMessageIds": [
-      "<4129ed35-4bb8-3bc1-6604-d35abb31f7ac@techpyre.eu>"
+      "<4129ed35-4bb8-3bc1-6604-d35abb31f7ac@techpyre.eu>",
+      "<9f74f19d-42de-a606-c1fb-9c56fdaf0519@techpyre.eu>"
     ]
   },
   "audit": {

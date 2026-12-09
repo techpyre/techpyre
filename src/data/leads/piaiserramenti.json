@@ -1,0 +1,149 @@
+{
+  "slug": "piaiserramenti",
+  "archetype": "local-leadgen",
+  "meta": {
+    "companyName": "Piai Giuseppe - Tende da Sole e Serramenti",
+    "decisionMakerName": "Giuseppe Piai",
+    "decisionMakerFirstName": "Giuseppe",
+    "decisionMakerRole": "Direzione",
+    "isGenericInbox": true,
+    "emailScore": 0,
+    "targetEmail": "piai.giuseppe@gmail.com",
+    "phone": "+39 0445 893258",
+    "city": "Chiuppano",
+    "vatNumber": "02651210243",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Piai%20Giuseppe%20-%20Tende%20da%20Sole%20e%20Serramenti",
+    "originalLandingUrl": "https://www.piaiserramenti.it",
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<3426fbe9-467a-a6c9-2de1-9b24a9da2f03@techpyre.eu>",
+    "threadMessageIds": [
+      "<3426fbe9-467a-a6c9-2de1-9b24a9da2f03@techpyre.eu>"
+    ]
+  },
+  "audit": {
+    "originalLcpSeconds": 13.1,
+    "mobileScore": 15,
+    "renderBlockingCount": 3,
+    "runsAds": false,
+    "detectedTrackingSignals": [],
+    "threeCriticalFlaws": [
+      "Perdita di richieste di preventivo su mobile: caricamento di 13.1s (3 risorse bloccanti) che spinge i visitatori da smartphone ad abbandonare la pagina prima di contattare l'ufficio commerciale.",
+      "Assenza di pre-qualifica automatica: il sito non filtra le richieste per tipologia di intervento, budget o tempistiche prima di inviarle ai referenti tecnici di Piai Giuseppe - Tende da Sole e Serramenti.",
+      "Colli di bottiglia commerciali: le richieste arrivano come semplici email isolate senza instradamento automatico e senza tracciamento strutturato della trattativa."
+    ],
+    "activeAdHeadline": "Serramenti su misura",
+    "activeAdCopySummary": "Scopri i serramenti in legno, in pvc e in alluminio; le tapparelle; i balconi (scuri) alla vicentina, alla padovana o alla veneziana; le per..."
+  },
+  "theme": {
+    "primaryHex": "#f02020",
+    "accentHex": "#2563EB",
+    "darkBgHex": "#0B1E36",
+    "borderRadius": "12px",
+    "headerBgMode": "light",
+    "headerBgHex": "#FFFFFF",
+    "logoBrightness": "dark"
+  },
+  "content": {
+    "badgeTop": "Piai Giuseppe - Tende da Sole e Serramenti · Outdoor e Schermature Solari (Chiuppano)",
+    "heroHeadline": "Serramenti su misura",
+    "heroSubheadline": "Scopri i serramenti in legno, in pvc e in alluminio; le tapparelle; i balconi (scuri) alla vicentina, alla padovana o alla veneziana; le pergole; le zanzariere; le tende da sole a capottina, bracci estensibili,",
+    "heroBullets": [
+      "Rilievo misure a domicilio e progettazione su misura per balconi e giardini",
+      "Tessuti tecnici e strutture resistenti a sole, vento e pioggia",
+      "Motorizzazioni silenziose, sensoristica vento/pioggia e gestione pratiche"
+    ],
+    "ctaButtonText": "Calcola il Tuo Preventivo Rapido",
+    "trustMicrocopy": "Richiesta gratuita e senza impegno · Risposta rapida dal nostro ufficio tecnico",
+    "logoLocalPath": "/leads/piaiserramenti/logo.png",
+    "heroImageLocalPath": "/leads/piaiserramenti/hero.jpg",
+    "heroImageCaption": "Piai Giuseppe - Tende da Sole e Serramenti · Sede operativa e realizzazioni (Chiuppano)",
+    "quiz": {
+      "question1": {
+        "title": "Quale soluzione per esterni desideri installare?",
+        "options": [
+          "Pergola bioclimatica o pergotenda su misura",
+          "Tenda da sole per terrazzo o balcone",
+          "Chiusura con vetrate panoramiche o zanzariere"
+        ]
+      },
+      "question2": {
+        "title": "Che superficie indicativa vuoi coprire?",
+        "options": [
+          "Fino a 15 mq (balcone o piccolo terrazzo)",
+          "Da 15 a 35 mq (terrazzo o giardino privato)",
+          "Oltre 35 mq (ampio spazio esterno o attivita)"
+        ]
+      },
+      "finalStepTitle": "Perfetto. Lascia i tuoi dati per prenotare il rilievo misure e ricevere il preventivo:"
+    },
+    "valueProps": [
+      {
+        "title": "Progettazione Estetica Su Misura",
+        "description": "Adattiamo ogni pergola o tenda da sole all'architettura del tuo edificio a Chiuppano con finiture e tessuti coordinati.",
+        "metric": "Su Misura"
+      },
+      {
+        "title": "Materiali Certificati ad Alta Durata",
+        "description": "Piai Giuseppe - Tende da Sole e Serramenti utilizza strutture in alluminio verniciato e motorizzazioni garantite per resistere negli anni.",
+        "metric": "Garanzia Scritta"
+      },
+      {
+        "title": "Installazione Rapida e Pulita",
+        "description": "Montaggio completo curato dai nostri tecnici interni con collaudo finale e assistenza diretta sul territorio.",
+        "metric": "Chiavi in Mano"
+      }
+    ],
+    "socialProof": {
+      "mainStatValue": "98%",
+      "mainStatLabel": "Installazioni outdoor completate nei tempi concordati",
+      "reviewsSummary": "4.9/5 da privati e attivita a Chiuppano",
+      "testimonials": [
+        {
+          "name": "Andrea M.",
+          "location": "Chiuppano",
+          "quote": "La pergola installata da Piai Giuseppe - Tende da Sole e Serramenti ha trasformato il nostro terrazzo. Finiture impeccabili e montaggio velocissimo.",
+          "roleOrContext": "Pergola bioclimatica"
+        },
+        {
+          "name": "Chiara L.",
+          "location": "Chiuppano e provincia",
+          "quote": "Consulenza chiara sui tessuti e sulle detrazioni disponibili. Puntuali e super ordinati durante l'installazione.",
+          "roleOrContext": "Tende da sole motorizzate"
+        }
+      ]
+    }
+  },
+  "outreach": {
+    "emailSubject": "Per Giuseppe Piai - lentezza da smartphone (13.1s) e filtro richieste preventivo di Piai Giuseppe - Tende da Sole e Serramenti",
+    "emailPlainTextBody": "Buongiorno Giuseppe,\n\nda una verifica sul sito di Piai Giuseppe - Tende da Sole e Serramenti, aprendolo da smartphone passano 13.1 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Piai Giuseppe - Tende da Sole e Serramenti una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+    "followUpWithLinkBody": "Buongiorno Giuseppe,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Piai Giuseppe - Tende da Sole e Serramenti, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/piaiserramenti\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+    "step1FirstTouch": {
+      "dayOffset": 1,
+      "subject": "Per Giuseppe Piai - lentezza da smartphone (13.1s) e filtro richieste preventivo di Piai Giuseppe - Tende da Sole e Serramenti",
+      "body": "Buongiorno Giuseppe,\n\nda una verifica sul sito di Piai Giuseppe - Tende da Sole e Serramenti, aprendolo da smartphone passano 13.1 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Piai Giuseppe - Tende da Sole e Serramenti una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+      "inThread": false,
+      "requiresFollowUpCall": false
+    },
+    "step2FollowUpLink": {
+      "dayOffset": 4,
+      "subject": "Re: Per Giuseppe Piai - lentezza da smartphone (13.1s) e filtro richieste preventivo di Piai Giuseppe - Tende da Sole e Serramenti",
+      "body": "Buongiorno Giuseppe,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Piai Giuseppe - Tende da Sole e Serramenti, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/piaiserramenti\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step3ValueDropAndCallTrigger": {
+      "dayOffset": 8,
+      "subject": "Re: Per Giuseppe Piai - lentezza da smartphone (13.1s) e filtro richieste preventivo di Piai Giuseppe - Tende da Sole e Serramenti",
+      "body": "Buongiorno Giuseppe,\n\nOltre ad azzerare i 13.1 secondi di attesa su mobile, il simulatore filtra le richieste fuori target prima di inviarle su WhatsApp o al vostro CRM.\n\nPer non disturbarvi con chiamate a freddo, se mi mandate anche solo un veloce messaggio su WhatsApp al +39 379 115 9352 (o rispondete qui sotto) vi giro subito in chat i dettagli per Piai Giuseppe - Tende da Sole e Serramenti.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step4Breakup": {
+      "dayOffset": 13,
+      "subject": "Re: Per Giuseppe Piai - lentezza da smartphone (13.1s) e filtro richieste preventivo di Piai Giuseppe - Tende da Sole e Serramenti",
+      "body": "Buongiorno Giuseppe,\n\nimmagino che ottimizzare i tempi mobile e la qualifica contatti di Piai Giuseppe - Tende da Sole e Serramenti non sia una priorita in questo trimestre.\n\nVi lascio comunque attiva la demo (https://www.techpyre.eu/demo/piaiserramenti) ancora per qualche giorno se voleste darci un'occhiata in futuro. Resto a disposizione su WhatsApp o via email se le priorita dovessero cambiare.\n\nUn cordiale saluto e buon lavoro,\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    }
+  }
+}

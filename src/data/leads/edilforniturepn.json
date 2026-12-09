@@ -14,10 +14,11 @@
     "vatNumber": "00123230930",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Edilforniture",
     "originalLandingUrl": "https://www.edilforniturepn.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2e380a4d-5f52-786e-2ed5-2218b4a6ae9c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0640d5ed-b0a4-fda7-f664-e2023f5f7602@techpyre.eu>",
     "threadMessageIds": [
-      "<2e380a4d-5f52-786e-2ed5-2218b4a6ae9c@techpyre.eu>"
+      "<2e380a4d-5f52-786e-2ed5-2218b4a6ae9c@techpyre.eu>",
+      "<0640d5ed-b0a4-fda7-f664-e2023f5f7602@techpyre.eu>"
     ]
   },
   "audit": {

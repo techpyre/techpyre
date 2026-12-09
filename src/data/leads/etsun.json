@@ -14,10 +14,11 @@
     "vatNumber": "03491671206",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Etsun",
     "originalLandingUrl": "https://etsun.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b17b3e7e-1140-f14a-8982-8fd560301af4@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<17b7039e-15fe-ce6a-7c80-dac651594aa4@techpyre.eu>",
     "threadMessageIds": [
-      "<b17b3e7e-1140-f14a-8982-8fd560301af4@techpyre.eu>"
+      "<b17b3e7e-1140-f14a-8982-8fd560301af4@techpyre.eu>",
+      "<17b7039e-15fe-ce6a-7c80-dac651594aa4@techpyre.eu>"
     ]
   },
   "audit": {

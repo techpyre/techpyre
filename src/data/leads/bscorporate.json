@@ -14,10 +14,11 @@
     "vatNumber": "02869380358",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Business%20Solutions%20Corporate",
     "originalLandingUrl": "https://www.bscorporate.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<40249dbd-44cc-547f-4168-d65125eef33c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a6ef0b8f-3748-2cd2-a0a1-2a674fe979ee@techpyre.eu>",
     "threadMessageIds": [
-      "<40249dbd-44cc-547f-4168-d65125eef33c@techpyre.eu>"
+      "<40249dbd-44cc-547f-4168-d65125eef33c@techpyre.eu>",
+      "<a6ef0b8f-3748-2cd2-a0a1-2a674fe979ee@techpyre.eu>"
     ]
   },
   "audit": {

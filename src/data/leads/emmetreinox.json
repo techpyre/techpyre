@@ -14,10 +14,11 @@
     "vatNumber": "03156400230",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Emmetre",
     "originalLandingUrl": "https://www.emmetreinox.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<da0b895a-d8be-fc44-345a-89f2e49dfa49@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<fe457fdb-a79d-ff7b-ed54-0ad57dd11f7b@techpyre.eu>",
     "threadMessageIds": [
-      "<da0b895a-d8be-fc44-345a-89f2e49dfa49@techpyre.eu>"
+      "<da0b895a-d8be-fc44-345a-89f2e49dfa49@techpyre.eu>",
+      "<fe457fdb-a79d-ff7b-ed54-0ad57dd11f7b@techpyre.eu>"
     ]
   },
   "audit": {
