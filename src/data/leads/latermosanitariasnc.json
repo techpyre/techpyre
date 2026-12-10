@@ -14,10 +14,11 @@
     "vatNumber": "01517951206",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Latermosanitariasnc",
     "originalLandingUrl": "http://www.latermosanitariasnc.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ddc81776-e49c-7f94-e942-cfd44c0d82eb@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0978908e-b8a8-f8d1-5d6a-142e7a6a9765@techpyre.eu>",
     "threadMessageIds": [
-      "<ddc81776-e49c-7f94-e942-cfd44c0d82eb@techpyre.eu>"
+      "<ddc81776-e49c-7f94-e942-cfd44c0d82eb@techpyre.eu>",
+      "<0978908e-b8a8-f8d1-5d6a-142e7a6a9765@techpyre.eu>"
     ]
   },
   "audit": {

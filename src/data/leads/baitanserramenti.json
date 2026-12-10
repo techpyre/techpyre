@@ -14,10 +14,11 @@
     "vatNumber": "02266630983",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Baitan%20Serramenti",
     "originalLandingUrl": "https://www.baitanserramenti.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<bfc0ce7f-d8ea-2c1e-2f13-326ef13eb805@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1f891e98-70cc-605c-2982-d0302b2fd891@techpyre.eu>",
     "threadMessageIds": [
-      "<bfc0ce7f-d8ea-2c1e-2f13-326ef13eb805@techpyre.eu>"
+      "<bfc0ce7f-d8ea-2c1e-2f13-326ef13eb805@techpyre.eu>",
+      "<1f891e98-70cc-605c-2982-d0302b2fd891@techpyre.eu>"
     ]
   },
   "audit": {

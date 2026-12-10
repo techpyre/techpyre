@@ -14,10 +14,11 @@
     "vatNumber": "00806490082",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Serall",
     "originalLandingUrl": "http://www.serramentiserall.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<26259fda-5d19-9760-91b2-cd15e38ab4cd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3ed15de0-918a-2472-243c-10dc831c7ebf@techpyre.eu>",
     "threadMessageIds": [
-      "<26259fda-5d19-9760-91b2-cd15e38ab4cd@techpyre.eu>"
+      "<26259fda-5d19-9760-91b2-cd15e38ab4cd@techpyre.eu>",
+      "<3ed15de0-918a-2472-243c-10dc831c7ebf@techpyre.eu>"
     ]
   },
   "audit": {

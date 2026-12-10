@@ -14,10 +14,11 @@
     "vatNumber": "06678150159",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Dentalfarini%20Clinica%20Odontoiatrica",
     "originalLandingUrl": "https://www.dentalfarini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<efc5a60c-04f6-2fd4-6ce4-969b64e9d253@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a706ea5f-27ae-731e-7657-77b457ddb4f6@techpyre.eu>",
     "threadMessageIds": [
-      "<efc5a60c-04f6-2fd4-6ce4-969b64e9d253@techpyre.eu>"
+      "<efc5a60c-04f6-2fd4-6ce4-969b64e9d253@techpyre.eu>",
+      "<a706ea5f-27ae-731e-7657-77b457ddb4f6@techpyre.eu>"
     ]
   },
   "audit": {

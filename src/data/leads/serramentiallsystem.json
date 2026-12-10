@@ -14,10 +14,11 @@
     "vatNumber": "03721260168",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=All%20System",
     "originalLandingUrl": "http://www.serramentiallsystem.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<fcf64164-4bef-f616-146a-1851ee078fd9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ff857a3d-07db-ec04-228b-abad8299149e@techpyre.eu>",
     "threadMessageIds": [
-      "<fcf64164-4bef-f616-146a-1851ee078fd9@techpyre.eu>"
+      "<fcf64164-4bef-f616-146a-1851ee078fd9@techpyre.eu>",
+      "<ff857a3d-07db-ec04-228b-abad8299149e@techpyre.eu>"
     ]
   },
   "audit": {

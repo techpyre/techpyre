@@ -14,10 +14,11 @@
     "vatNumber": "03522110984",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=DENTALBLU%20S.R.L.",
     "originalLandingUrl": "https://www.sevenvalley.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<e650c7e5-54c2-3c57-822d-4cb5737c13c0@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d057d564-688b-f35d-eb5f-993fe3d94f13@techpyre.eu>",
     "threadMessageIds": [
-      "<e650c7e5-54c2-3c57-822d-4cb5737c13c0@techpyre.eu>"
+      "<e650c7e5-54c2-3c57-822d-4cb5737c13c0@techpyre.eu>",
+      "<d057d564-688b-f35d-eb5f-993fe3d94f13@techpyre.eu>"
     ]
   },
   "audit": {

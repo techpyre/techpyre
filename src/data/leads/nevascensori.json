@@ -14,10 +14,11 @@
     "vatNumber": "04986630236",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Nev%20Elevator",
     "originalLandingUrl": "https://www.nevascensori.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<db2bd633-8280-493b-a46b-fb96236310c7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<fadf432d-cdac-7c88-bdf5-b40c727ed038@techpyre.eu>",
     "threadMessageIds": [
-      "<db2bd633-8280-493b-a46b-fb96236310c7@techpyre.eu>"
+      "<db2bd633-8280-493b-a46b-fb96236310c7@techpyre.eu>",
+      "<fadf432d-cdac-7c88-bdf5-b40c727ed038@techpyre.eu>"
     ]
   },
   "audit": {

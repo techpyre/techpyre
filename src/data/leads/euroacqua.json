@@ -14,11 +14,12 @@
     "vatNumber": "02308600036",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Euroacqua%20Group%20Srl",
     "originalLandingUrl": "http://www.euroacqua.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<d4bd53a9-2465-09d8-52be-8939713c39d2@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<821400a4-65ac-b496-fa39-f71a0d12e990@techpyre.eu>",
     "threadMessageIds": [
       "<2a8c7c65-d0ed-ffeb-c035-af06c1268765@techpyre.eu>",
-      "<d4bd53a9-2465-09d8-52be-8939713c39d2@techpyre.eu>"
+      "<d4bd53a9-2465-09d8-52be-8939713c39d2@techpyre.eu>",
+      "<821400a4-65ac-b496-fa39-f71a0d12e990@techpyre.eu>"
     ]
   },
   "audit": {

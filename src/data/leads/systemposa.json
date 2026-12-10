@@ -14,12 +14,13 @@
     "emailScore": 20,
     "decisionMakerFirstName": "Systemposa",
     "decisionMakerRole": "Direzione",
-    "lastSentMessageId": "<f823fbf2-c963-d4d3-4cf6-0836beebf842@techpyre.eu>",
+    "lastSentMessageId": "<0473111c-9d12-0838-558e-72ef57f4bbe4@techpyre.eu>",
     "threadMessageIds": [
       "<dee02b73-5b2a-e06f-6960-1366229a10e2@techpyre.eu>",
-      "<f823fbf2-c963-d4d3-4cf6-0836beebf842@techpyre.eu>"
+      "<f823fbf2-c963-d4d3-4cf6-0836beebf842@techpyre.eu>",
+      "<0473111c-9d12-0838-558e-72ef57f4bbe4@techpyre.eu>"
     ],
-    "status": "CONTACTED_STEP_2"
+    "status": "CONTACTED_STEP_3"
   },
   "audit": {
     "originalLcpSeconds": 5.5,

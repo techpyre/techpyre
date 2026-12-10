@@ -14,10 +14,11 @@
     "vatNumber": "04607220284",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Socialdent%202020",
     "originalLandingUrl": "http://www.socialdentbrescia.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4cc6c48a-974d-9ac9-1baf-9262157ea904@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<89820b72-221b-a27d-68ec-6842ea7a3470@techpyre.eu>",
     "threadMessageIds": [
-      "<4cc6c48a-974d-9ac9-1baf-9262157ea904@techpyre.eu>"
+      "<4cc6c48a-974d-9ac9-1baf-9262157ea904@techpyre.eu>",
+      "<89820b72-221b-a27d-68ec-6842ea7a3470@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03606480402",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ear%20Group%20Impianti%20Fotovoltaici",
     "originalLandingUrl": "http://www.eargroup.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<91af85c5-fc91-1e9a-e00b-464b23393482@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5278bc95-c411-7feb-ead3-fb430af45aff@techpyre.eu>",
     "threadMessageIds": [
-      "<91af85c5-fc91-1e9a-e00b-464b23393482@techpyre.eu>"
+      "<91af85c5-fc91-1e9a-e00b-464b23393482@techpyre.eu>",
+      "<5278bc95-c411-7feb-ead3-fb430af45aff@techpyre.eu>"
     ]
   },
   "audit": {

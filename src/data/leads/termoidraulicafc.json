@@ -14,10 +14,11 @@
     "vatNumber": "02282310354",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Termoidraulica%20Fc",
     "originalLandingUrl": "http://www.termoidraulicafc.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2e5f26d6-9a7d-1c2b-e9bd-cd5e75c1fa54@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a971ef1b-7b20-7409-4ad4-833ba4b727b1@techpyre.eu>",
     "threadMessageIds": [
-      "<2e5f26d6-9a7d-1c2b-e9bd-cd5e75c1fa54@techpyre.eu>"
+      "<2e5f26d6-9a7d-1c2b-e9bd-cd5e75c1fa54@techpyre.eu>",
+      "<a971ef1b-7b20-7409-4ad4-833ba4b727b1@techpyre.eu>"
     ]
   },
   "audit": {

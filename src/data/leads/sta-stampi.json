@@ -14,10 +14,11 @@
     "vatNumber": "00521881201",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=STA%20S.P.A.",
     "originalLandingUrl": "https://www.sta-stampi.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<9d02fe54-f8fa-1844-52e0-e3c8a599fd00@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b29ad3c8-6e81-b487-fca8-a274e4cc20c8@techpyre.eu>",
     "threadMessageIds": [
-      "<9d02fe54-f8fa-1844-52e0-e3c8a599fd00@techpyre.eu>"
+      "<9d02fe54-f8fa-1844-52e0-e3c8a599fd00@techpyre.eu>",
+      "<b29ad3c8-6e81-b487-fca8-a274e4cc20c8@techpyre.eu>"
     ]
   },
   "audit": {

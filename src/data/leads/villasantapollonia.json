@@ -14,10 +14,11 @@
     "vatNumber": "01740120165",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Villa%20Sant'Apollonia%20S.r.l.",
     "originalLandingUrl": "https://villasantapollonia.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ab579997-85b8-df9a-26d1-99d30c3f07cf@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1dce6976-4d35-c110-0514-224203ec5343@techpyre.eu>",
     "threadMessageIds": [
-      "<ab579997-85b8-df9a-26d1-99d30c3f07cf@techpyre.eu>"
+      "<ab579997-85b8-df9a-26d1-99d30c3f07cf@techpyre.eu>",
+      "<1dce6976-4d35-c110-0514-224203ec5343@techpyre.eu>"
     ]
   },
   "audit": {

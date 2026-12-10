@@ -14,10 +14,11 @@
     "vatNumber": "03510700176",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Erregi%20Impianti",
     "originalLandingUrl": "https://www.erregi-impianti.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a1093a02-72fe-704c-dff7-2d77a32692bf@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9b09907e-8921-17cb-10e3-f236e441ab8f@techpyre.eu>",
     "threadMessageIds": [
-      "<a1093a02-72fe-704c-dff7-2d77a32692bf@techpyre.eu>"
+      "<a1093a02-72fe-704c-dff7-2d77a32692bf@techpyre.eu>",
+      "<9b09907e-8921-17cb-10e3-f236e441ab8f@techpyre.eu>"
     ]
   },
   "audit": {

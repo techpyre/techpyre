@@ -14,10 +14,11 @@
     "vatNumber": "04251440980",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=subito%20serramenti%20di%20Galli%20Alessandro",
     "originalLandingUrl": "https://subitoserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<5f6be157-edce-20a3-9f60-8ae171dfb3d6@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3395de12-d0fa-2bc3-2e42-49ea6ef668f5@techpyre.eu>",
     "threadMessageIds": [
-      "<5f6be157-edce-20a3-9f60-8ae171dfb3d6@techpyre.eu>"
+      "<5f6be157-edce-20a3-9f60-8ae171dfb3d6@techpyre.eu>",
+      "<3395de12-d0fa-2bc3-2e42-49ea6ef668f5@techpyre.eu>"
     ]
   },
   "audit": {

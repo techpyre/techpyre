@@ -14,10 +14,11 @@
     "vatNumber": "Non trovata",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Alpilaser",
     "originalLandingUrl": "https://www.alpilaser.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a0a37c1a-7a12-fe99-5baf-f8a4fae41f20@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9510185d-1752-e068-f087-50f4383f23d3@techpyre.eu>",
     "threadMessageIds": [
-      "<a0a37c1a-7a12-fe99-5baf-f8a4fae41f20@techpyre.eu>"
+      "<a0a37c1a-7a12-fe99-5baf-f8a4fae41f20@techpyre.eu>",
+      "<9510185d-1752-e068-f087-50f4383f23d3@techpyre.eu>"
     ]
   },
   "audit": {

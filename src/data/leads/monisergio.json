@@ -14,10 +14,11 @@
     "vatNumber": "01374350393",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Moni%20Sergio%20S.r.l.%20-%20Riscaldamento",
     "originalLandingUrl": "https://www.monisergio.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<5f3c93a3-cacc-82e0-1ce9-a86cd487fc5b@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d7a8adce-0cd4-bc30-a4b3-d582fe3fa10e@techpyre.eu>",
     "threadMessageIds": [
-      "<5f3c93a3-cacc-82e0-1ce9-a86cd487fc5b@techpyre.eu>"
+      "<5f3c93a3-cacc-82e0-1ce9-a86cd487fc5b@techpyre.eu>",
+      "<d7a8adce-0cd4-bc30-a4b3-d582fe3fa10e@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "02434970428",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Tecno%20Wood",
     "originalLandingUrl": "http://www.tecnowooditalia.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f8323c11-a66c-03de-0558-5b8efdd35164@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<6d428893-435a-df83-be41-51c3137e4592@techpyre.eu>",
     "threadMessageIds": [
-      "<f8323c11-a66c-03de-0558-5b8efdd35164@techpyre.eu>"
+      "<f8323c11-a66c-03de-0558-5b8efdd35164@techpyre.eu>",
+      "<6d428893-435a-df83-be41-51c3137e4592@techpyre.eu>"
     ]
   },
   "audit": {

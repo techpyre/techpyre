@@ -14,10 +14,11 @@
     "vatNumber": "06893720489",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Blindo%20Serramenti",
     "originalLandingUrl": "https://blindoserramentifirenze.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0c11d76b-b6e2-ce88-d73e-a378a3049993@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ed49dd2b-bb57-41c3-26ec-60c05675e965@techpyre.eu>",
     "threadMessageIds": [
-      "<0c11d76b-b6e2-ce88-d73e-a378a3049993@techpyre.eu>"
+      "<0c11d76b-b6e2-ce88-d73e-a378a3049993@techpyre.eu>",
+      "<ed49dd2b-bb57-41c3-26ec-60c05675e965@techpyre.eu>"
     ]
   },
   "audit": {

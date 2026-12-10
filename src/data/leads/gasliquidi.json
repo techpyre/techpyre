@@ -14,10 +14,11 @@
     "vatNumber": "11963970014",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Deposito%20Gas%20Liquidi%20srls",
     "originalLandingUrl": "http://www.gasliquidi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b782e8ec-c2f6-e788-8bdc-59ebb5d0ec90@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<edf806fd-aff8-a7ad-2f7a-ecb6e50275b8@techpyre.eu>",
     "threadMessageIds": [
-      "<b782e8ec-c2f6-e788-8bdc-59ebb5d0ec90@techpyre.eu>"
+      "<b782e8ec-c2f6-e788-8bdc-59ebb5d0ec90@techpyre.eu>",
+      "<edf806fd-aff8-a7ad-2f7a-ecb6e50275b8@techpyre.eu>"
     ]
   },
   "audit": {

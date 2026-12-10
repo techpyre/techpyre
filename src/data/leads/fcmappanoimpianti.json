@@ -14,10 +14,11 @@
     "vatNumber": "07985380018",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=F.C.%20MAPPANO%20IMPIANTI",
     "originalLandingUrl": "http://www.fcmappanoimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f1fb7c51-411d-82e8-1e39-8e23e90affc1@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<96f15fa2-e3a9-7e96-a76d-97eff2d32262@techpyre.eu>",
     "threadMessageIds": [
-      "<f1fb7c51-411d-82e8-1e39-8e23e90affc1@techpyre.eu>"
+      "<f1fb7c51-411d-82e8-1e39-8e23e90affc1@techpyre.eu>",
+      "<96f15fa2-e3a9-7e96-a76d-97eff2d32262@techpyre.eu>"
     ]
   },
   "audit": {

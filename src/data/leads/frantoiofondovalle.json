@@ -14,10 +14,11 @@
     "vatNumber": "00279260368",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=s%202025%20Frantoio%20Fondovalle%20Srl",
     "originalLandingUrl": "http://www.frantoiofondovalle.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<457b365b-23f6-fd2a-91a2-5dec78a856c9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ae7182e4-a0f8-7b19-de84-22653ae5badf@techpyre.eu>",
     "threadMessageIds": [
-      "<457b365b-23f6-fd2a-91a2-5dec78a856c9@techpyre.eu>"
+      "<457b365b-23f6-fd2a-91a2-5dec78a856c9@techpyre.eu>",
+      "<ae7182e4-a0f8-7b19-de84-22653ae5badf@techpyre.eu>"
     ]
   },
   "audit": {
