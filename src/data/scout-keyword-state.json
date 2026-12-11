@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T08:33:41.984Z",
+  "updatedAt": "2026-12-11T08:53:31.108Z",
   "keywords": {
     "serramenti legno alluminio bergamo": {
       "lastRunAt": "2026-12-02T08:47:30.802Z",
@@ -347,9 +347,9 @@
       "emptyStreak": 0
     },
     "tende da sole motorizzate padova": {
-      "lastRunAt": "2026-12-10T08:28:29.979Z",
-      "discoveredCount": 2,
-      "emptyStreak": 0
+      "lastRunAt": "2026-12-11T08:30:33.918Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
     },
     "robotica industriale brescia": {
       "lastRunAt": "2026-12-10T08:29:33.492Z",
@@ -362,8 +362,8 @@
       "emptyStreak": 1
     },
     "porte blindate showroom padova": {
-      "lastRunAt": "2026-12-10T08:31:31.064Z",
-      "discoveredCount": 4,
+      "lastRunAt": "2026-12-11T08:31:45.884Z",
+      "discoveredCount": 3,
       "emptyStreak": 0
     },
     "climatizzazione industriale pisa": {
@@ -372,8 +372,113 @@
       "emptyStreak": 0
     },
     "portoni sezionali padova": {
-      "lastRunAt": "2026-12-10T08:33:41.984Z",
+      "lastRunAt": "2026-12-11T08:33:23.132Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "pompe di calore installazione milano": {
+      "lastRunAt": "2026-12-11T08:32:58.703Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "scaffalature industriali torino": {
+      "lastRunAt": "2026-12-11T08:34:47.776Z",
+      "discoveredCount": 7,
+      "emptyStreak": 0
+    },
+    "persiane oscuranti alluminio treviso": {
+      "lastRunAt": "2026-12-11T08:37:01.045Z",
       "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "climatizzazione industriale milano": {
+      "lastRunAt": "2026-12-11T08:37:43.194Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "serramenti pvc showroom treviso": {
+      "lastRunAt": "2026-12-11T08:39:00.461Z",
+      "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "trattamento aria industriale treviso": {
+      "lastRunAt": "2026-12-11T08:40:43.081Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "infissi alluminio treviso": {
+      "lastRunAt": "2026-12-11T08:41:22.048Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "porte rapide industriali torino": {
+      "lastRunAt": "2026-12-11T08:42:10.928Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "pergole bioclimatiche treviso": {
+      "lastRunAt": "2026-12-11T08:43:15.139Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "installazione condizionatori milano": {
+      "lastRunAt": "2026-12-11T08:43:45.726Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "vetrate panoramiche treviso": {
+      "lastRunAt": "2026-12-11T08:45:18.737Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "automazione industriale torino": {
+      "lastRunAt": "2026-12-11T08:46:21.074Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "tende da sole motorizzate treviso": {
+      "lastRunAt": "2026-12-11T08:47:30.071Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "serramenti legno alluminio treviso": {
+      "lastRunAt": "2026-12-11T08:48:00.637Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "efficientamento energetico aziende milano": {
+      "lastRunAt": "2026-12-11T08:48:05.037Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "porte blindate showroom treviso": {
+      "lastRunAt": "2026-12-11T08:49:03.427Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "ascensori montacarichi torino": {
+      "lastRunAt": "2026-12-11T08:49:26.976Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "portoni sezionali treviso": {
+      "lastRunAt": "2026-12-11T08:50:24.041Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "fotovoltaico industriale brescia": {
+      "lastRunAt": "2026-12-11T08:51:45.073Z",
+      "discoveredCount": 4,
+      "emptyStreak": 0
+    },
+    "facciate continue alluminio treviso": {
+      "lastRunAt": "2026-12-11T08:52:59.585Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "compressori industriali treviso": {
+      "lastRunAt": "2026-12-11T08:53:31.108Z",
+      "discoveredCount": 4,
       "emptyStreak": 0
     }
   }

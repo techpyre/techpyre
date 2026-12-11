@@ -3,9 +3,9 @@
   "archetype": "b2b-authority",
   "meta": {
     "companyName": "A.T.I. DAINESE DI DAINESE ROBERTO",
-    "decisionMakerName": "Titolare A.T.I. DAINESE DI DAINESE ROBERTO",
+    "decisionMakerName": "Direzione A.T.I. DAINESE DI DAINESE ROBERTO",
     "decisionMakerFirstName": null,
-    "decisionMakerRole": null,
+    "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,
     "emailScore": 38,
     "targetEmail": "richieste@atidainese.com",
@@ -14,7 +14,11 @@
     "vatNumber": "01270900283",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=A.T.I.%20DAINESE%20DI%20DAINESE%20ROBERTO",
     "originalLandingUrl": "http://www.atidainese.com",
-    "status": "NEW"
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<4221a9d9-a397-a42a-f629-692f7628b906@techpyre.eu>",
+    "threadMessageIds": [
+      "<4221a9d9-a397-a42a-f629-692f7628b906@techpyre.eu>"
+    ]
   },
   "audit": {
     "originalLcpSeconds": 5.5,
@@ -42,7 +46,7 @@
   "content": {
     "badgeTop": "A.T.I. DAINESE DI DAINESE ROBERTO · Produzione Industriale e Carpenteria (Ponso)",
     "heroHeadline": "A misura delle tue esigenze",
-    "heroSubheadline": "Rivolgiti ad ATI Dainese per l&#039;installazione di porte sezionali, pieghevoli e tagliafuoco. Per aziende e privati. Scopri tutti i nostri prodotti!",
+    "heroSubheadline": "Rivolgiti ad ATI Dainese per l'installazione di porte sezionali, pieghevoli e tagliafuoco. Per aziende e privati. Scopri tutti i nostri prodotti!",
     "heroBullets": [
       "Analisi disegni CAD/STEP e studio di fattibilita con tempi di consegna certi",
       "Controllo dimensionale su lotti piccoli, medi e serie continuative",

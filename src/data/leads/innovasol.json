@@ -14,10 +14,11 @@
     "vatNumber": "05796950870",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Innovasol%20s.r.l.",
     "originalLandingUrl": "https://innovasol.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<898b105a-9474-e6b0-3d8e-29701cd8c518@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<562ce3e7-d42c-c615-8b41-f4aa1960b28e@techpyre.eu>",
     "threadMessageIds": [
-      "<898b105a-9474-e6b0-3d8e-29701cd8c518@techpyre.eu>"
+      "<898b105a-9474-e6b0-3d8e-29701cd8c518@techpyre.eu>",
+      "<562ce3e7-d42c-c615-8b41-f4aa1960b28e@techpyre.eu>"
     ]
   },
   "audit": {

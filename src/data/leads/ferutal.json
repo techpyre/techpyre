@@ -14,10 +14,11 @@
     "vatNumber": "00545800245",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ferutal%20-%20Utensileria",
     "originalLandingUrl": "http://www.ferutal.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<92ab87c8-e7f7-d700-c120-2595ca304cdd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c35668b8-d939-5156-66a7-f5e57d401c45@techpyre.eu>",
     "threadMessageIds": [
-      "<92ab87c8-e7f7-d700-c120-2595ca304cdd@techpyre.eu>"
+      "<92ab87c8-e7f7-d700-c120-2595ca304cdd@techpyre.eu>",
+      "<c35668b8-d939-5156-66a7-f5e57d401c45@techpyre.eu>"
     ]
   },
   "audit": {

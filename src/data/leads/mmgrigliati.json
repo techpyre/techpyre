@@ -14,10 +14,11 @@
     "vatNumber": "02984500302",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=M.M.%20srl%20a%20socio%20unico",
     "originalLandingUrl": "https://www.mmgrigliati.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<5ea52119-ca8c-132d-a0f1-bdce7bd5d0e9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a1757b36-b1d8-a137-e45e-a9a1db6cc1f6@techpyre.eu>",
     "threadMessageIds": [
-      "<5ea52119-ca8c-132d-a0f1-bdce7bd5d0e9@techpyre.eu>"
+      "<5ea52119-ca8c-132d-a0f1-bdce7bd5d0e9@techpyre.eu>",
+      "<a1757b36-b1d8-a137-e45e-a9a1db6cc1f6@techpyre.eu>"
     ]
   },
   "audit": {

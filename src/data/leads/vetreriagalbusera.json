@@ -14,10 +14,11 @@
     "vatNumber": "01271010132",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=F.lli%20Galbusera",
     "originalLandingUrl": "https://vetreriagalbusera.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<918feee7-0366-1691-cec8-0135308427c0@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ade0c5d7-cc18-3646-3128-4f78a96d7afa@techpyre.eu>",
     "threadMessageIds": [
-      "<918feee7-0366-1691-cec8-0135308427c0@techpyre.eu>"
+      "<918feee7-0366-1691-cec8-0135308427c0@techpyre.eu>",
+      "<ade0c5d7-cc18-3646-3128-4f78a96d7afa@techpyre.eu>"
     ]
   },
   "audit": {

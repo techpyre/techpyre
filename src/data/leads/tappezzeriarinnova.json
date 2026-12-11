@@ -14,10 +14,11 @@
     "vatNumber": "04606580233",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ex%C3%A9lixi%20srl",
     "originalLandingUrl": "http://www.tappezzeriarinnova.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ff0c4952-356d-3df8-fe19-35a4774cdfaf@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5ff6edf4-10f1-806a-6056-106b2c09fb21@techpyre.eu>",
     "threadMessageIds": [
-      "<ff0c4952-356d-3df8-fe19-35a4774cdfaf@techpyre.eu>"
+      "<ff0c4952-356d-3df8-fe19-35a4774cdfaf@techpyre.eu>",
+      "<5ff6edf4-10f1-806a-6056-106b2c09fb21@techpyre.eu>"
     ]
   },
   "audit": {

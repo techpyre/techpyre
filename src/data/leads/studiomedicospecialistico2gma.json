@@ -14,10 +14,11 @@
     "vatNumber": "02080130681",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Studio%20Medico%20Specialistico%202%20G.M.A.",
     "originalLandingUrl": "https://www.studiomedicospecialistico2gma.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a38413e5-a677-958e-e4da-562f1a4b1b75@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<dd9846c2-f4c2-e46c-c518-1f25a98ae8ab@techpyre.eu>",
     "threadMessageIds": [
-      "<a38413e5-a677-958e-e4da-562f1a4b1b75@techpyre.eu>"
+      "<a38413e5-a677-958e-e4da-562f1a4b1b75@techpyre.eu>",
+      "<dd9846c2-f4c2-e46c-c518-1f25a98ae8ab@techpyre.eu>"
     ]
   },
   "audit": {

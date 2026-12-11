@@ -14,10 +14,11 @@
     "vatNumber": "00569560980",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Moliser",
     "originalLandingUrl": "https://www.moliser.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a2489898-9794-6c7e-8f92-ec6c3fd3e615@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ca816583-a0c1-fa75-5fa8-143de088585f@techpyre.eu>",
     "threadMessageIds": [
-      "<a2489898-9794-6c7e-8f92-ec6c3fd3e615@techpyre.eu>"
+      "<a2489898-9794-6c7e-8f92-ec6c3fd3e615@techpyre.eu>",
+      "<ca816583-a0c1-fa75-5fa8-143de088585f@techpyre.eu>"
     ]
   },
   "audit": {

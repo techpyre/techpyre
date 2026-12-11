@@ -14,10 +14,11 @@
     "vatNumber": "03990380481",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cioni%20Alessio",
     "originalLandingUrl": "https://www.cionialessio.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a57ddf55-9a6f-f175-10c7-11e60f2e9588@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3489693d-01fa-ff80-f32d-8952e02de0f4@techpyre.eu>",
     "threadMessageIds": [
-      "<a57ddf55-9a6f-f175-10c7-11e60f2e9588@techpyre.eu>"
+      "<a57ddf55-9a6f-f175-10c7-11e60f2e9588@techpyre.eu>",
+      "<3489693d-01fa-ff80-f32d-8952e02de0f4@techpyre.eu>"
     ]
   },
   "audit": {

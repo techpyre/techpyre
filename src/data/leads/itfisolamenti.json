@@ -14,10 +14,11 @@
     "vatNumber": "05058490722",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ITF%20Isolamenti",
     "originalLandingUrl": "https://www.itfisolamenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7e4cd8ab-7e54-5e30-ca52-c456c1c12ef2@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<15340780-5d72-77cf-ee19-5bedd306a0ff@techpyre.eu>",
     "threadMessageIds": [
-      "<7e4cd8ab-7e54-5e30-ca52-c456c1c12ef2@techpyre.eu>"
+      "<7e4cd8ab-7e54-5e30-ca52-c456c1c12ef2@techpyre.eu>",
+      "<15340780-5d72-77cf-ee19-5bedd306a0ff@techpyre.eu>"
     ]
   },
   "audit": {

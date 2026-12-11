@@ -14,10 +14,11 @@
     "vatNumber": "02820000350",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=FTA%20Frati%20Trattamento%20acque",
     "originalLandingUrl": "https://fratifta.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7e591445-b16e-5681-bfff-7b9e850a9469@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<4d821d17-3d3f-ce1b-5417-633a266eca47@techpyre.eu>",
     "threadMessageIds": [
-      "<7e591445-b16e-5681-bfff-7b9e850a9469@techpyre.eu>"
+      "<7e591445-b16e-5681-bfff-7b9e850a9469@techpyre.eu>",
+      "<4d821d17-3d3f-ce1b-5417-633a266eca47@techpyre.eu>"
     ]
   },
   "audit": {

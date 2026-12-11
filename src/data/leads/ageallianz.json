@@ -14,10 +14,11 @@
     "vatNumber": "01332780350",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Allianz%20-%20Agente%20Valenza%20Mauro",
     "originalLandingUrl": "https://www.ageallianz.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<803a27bc-a86e-1ec4-43f3-b4a9c8c560de@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<18508109-fcbf-6bad-357d-efdd72610b70@techpyre.eu>",
     "threadMessageIds": [
-      "<803a27bc-a86e-1ec4-43f3-b4a9c8c560de@techpyre.eu>"
+      "<803a27bc-a86e-1ec4-43f3-b4a9c8c560de@techpyre.eu>",
+      "<18508109-fcbf-6bad-357d-efdd72610b70@techpyre.eu>"
     ]
   },
   "audit": {

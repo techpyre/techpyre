@@ -14,10 +14,11 @@
     "vatNumber": "00905210365",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Alfa%20Inox",
     "originalLandingUrl": "https://www.alfainox.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<708251ee-9ef0-e129-4b94-054629eeecee@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<84baaf8d-c9ef-f39c-9a71-4552fde08c35@techpyre.eu>",
     "threadMessageIds": [
-      "<708251ee-9ef0-e129-4b94-054629eeecee@techpyre.eu>"
+      "<708251ee-9ef0-e129-4b94-054629eeecee@techpyre.eu>",
+      "<84baaf8d-c9ef-f39c-9a71-4552fde08c35@techpyre.eu>"
     ]
   },
   "audit": {

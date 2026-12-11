@@ -14,11 +14,12 @@
     "vatNumber": "03008641205",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Dimensione%20Serramenti%20Srl%20a%20s.u",
     "originalLandingUrl": "http://www.dimensioneserramenti.com",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<072444fc-869f-7098-3512-5d963f151209@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<c13663a3-c421-52fe-bed9-6f87c4b0d599@techpyre.eu>",
     "threadMessageIds": [
       "<ec642aea-8ec3-eb4d-049f-542ed7e9c3b5@techpyre.eu>",
-      "<072444fc-869f-7098-3512-5d963f151209@techpyre.eu>"
+      "<072444fc-869f-7098-3512-5d963f151209@techpyre.eu>",
+      "<c13663a3-c421-52fe-bed9-6f87c4b0d599@techpyre.eu>"
     ]
   },
   "audit": {

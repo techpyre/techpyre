@@ -14,10 +14,11 @@
     "vatNumber": "00619950280",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ADRIATICA%20COMMERCIALE%20MACCHINE%20Srl",
     "originalLandingUrl": "http://www.adriatica-macchine.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<9159e962-b128-bddc-5de8-247d564af80c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<931629c5-5f44-57f0-9ed9-7493f6e90431@techpyre.eu>",
     "threadMessageIds": [
-      "<9159e962-b128-bddc-5de8-247d564af80c@techpyre.eu>"
+      "<9159e962-b128-bddc-5de8-247d564af80c@techpyre.eu>",
+      "<931629c5-5f44-57f0-9ed9-7493f6e90431@techpyre.eu>"
     ]
   },
   "audit": {

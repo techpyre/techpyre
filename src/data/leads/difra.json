@@ -14,10 +14,11 @@
     "vatNumber": "12123370962",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Difra",
     "originalLandingUrl": "https://www.difra.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4656da9c-f0d7-9c90-04c8-b69c5062cc58@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<710a8b7a-c50e-e513-d6c8-27b1b7f0a2c4@techpyre.eu>",
     "threadMessageIds": [
-      "<4656da9c-f0d7-9c90-04c8-b69c5062cc58@techpyre.eu>"
+      "<4656da9c-f0d7-9c90-04c8-b69c5062cc58@techpyre.eu>",
+      "<710a8b7a-c50e-e513-d6c8-27b1b7f0a2c4@techpyre.eu>"
     ]
   },
   "audit": {

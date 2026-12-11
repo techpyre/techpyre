@@ -14,10 +14,11 @@
     "vatNumber": "03448780233",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=LUCIDATURA%20ZANCANELLA%20PAMELA",
     "originalLandingUrl": "https://zprestauroinfissi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ee723827-9fa4-da9a-0692-afdbe34132a7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d6427dc7-8a8f-c784-fc7e-2f269c13387b@techpyre.eu>",
     "threadMessageIds": [
-      "<ee723827-9fa4-da9a-0692-afdbe34132a7@techpyre.eu>"
+      "<ee723827-9fa4-da9a-0692-afdbe34132a7@techpyre.eu>",
+      "<d6427dc7-8a8f-c784-fc7e-2f269c13387b@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "12078300014",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=DC%20Clinic",
     "originalLandingUrl": "https://www.dcclinic.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<71bc4e06-34c9-7b2a-1b58-0ee350b30af6@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<59f5c86c-b3d0-d1b0-dedb-3c0555f78456@techpyre.eu>",
     "threadMessageIds": [
-      "<71bc4e06-34c9-7b2a-1b58-0ee350b30af6@techpyre.eu>"
+      "<71bc4e06-34c9-7b2a-1b58-0ee350b30af6@techpyre.eu>",
+      "<59f5c86c-b3d0-d1b0-dedb-3c0555f78456@techpyre.eu>"
     ]
   },
   "audit": {

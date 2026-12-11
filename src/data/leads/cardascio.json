@@ -14,10 +14,11 @@
     "vatNumber": "07620690722",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cardascio%20-%20Climatec%20Five",
     "originalLandingUrl": "https://www.cardascio.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ba0870f5-c66d-5348-8fc8-f0eda9073859@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<cb486134-d5c9-a30a-085d-ffdc623888a5@techpyre.eu>",
     "threadMessageIds": [
-      "<ba0870f5-c66d-5348-8fc8-f0eda9073859@techpyre.eu>"
+      "<ba0870f5-c66d-5348-8fc8-f0eda9073859@techpyre.eu>",
+      "<cb486134-d5c9-a30a-085d-ffdc623888a5@techpyre.eu>"
     ]
   },
   "audit": {

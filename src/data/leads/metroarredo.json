@@ -14,11 +14,12 @@
     "vatNumber": "08835110969",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Metroarredo",
     "originalLandingUrl": "http://www.metroarredo.com",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<1bf04df8-468d-3d33-14a0-826e3286a904@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<767d17e1-e09f-bfec-a3b6-0184d79cfb30@techpyre.eu>",
     "threadMessageIds": [
       "<6d5c425c-fcb4-34e0-b438-745efe83134d@techpyre.eu>",
-      "<1bf04df8-468d-3d33-14a0-826e3286a904@techpyre.eu>"
+      "<1bf04df8-468d-3d33-14a0-826e3286a904@techpyre.eu>",
+      "<767d17e1-e09f-bfec-a3b6-0184d79cfb30@techpyre.eu>"
     ]
   },
   "audit": {

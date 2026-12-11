@@ -14,10 +14,11 @@
     "vatNumber": "04983240872",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Raelettrosistemi",
     "originalLandingUrl": "https://raelettrosistemisrl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<77b98951-670b-34c4-45b3-499f0d298773@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a0b696bf-f82e-fa39-0639-a068677d7f2e@techpyre.eu>",
     "threadMessageIds": [
-      "<77b98951-670b-34c4-45b3-499f0d298773@techpyre.eu>"
+      "<77b98951-670b-34c4-45b3-499f0d298773@techpyre.eu>",
+      "<a0b696bf-f82e-fa39-0639-a068677d7f2e@techpyre.eu>"
     ]
   },
   "audit": {

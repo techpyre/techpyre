@@ -14,10 +14,11 @@
     "vatNumber": "00579830241",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cos.Metal%20srl",
     "originalLandingUrl": "http://www.cos-metal.eu",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8b74f551-c4b4-23b7-34eb-daf2676d9a22@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ff7d67f8-7713-396b-661d-9eb2897724c2@techpyre.eu>",
     "threadMessageIds": [
-      "<8b74f551-c4b4-23b7-34eb-daf2676d9a22@techpyre.eu>"
+      "<8b74f551-c4b4-23b7-34eb-daf2676d9a22@techpyre.eu>",
+      "<ff7d67f8-7713-396b-661d-9eb2897724c2@techpyre.eu>"
     ]
   },
   "audit": {

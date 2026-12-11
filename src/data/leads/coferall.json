@@ -14,10 +14,11 @@
     "vatNumber": "00240980201",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Coferall",
     "originalLandingUrl": "https://www.coferall.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<775683ac-0abe-043b-5883-ebe0c04d3116@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<155ad2a0-9c26-43f1-4125-46155caf8517@techpyre.eu>",
     "threadMessageIds": [
-      "<775683ac-0abe-043b-5883-ebe0c04d3116@techpyre.eu>"
+      "<775683ac-0abe-043b-5883-ebe0c04d3116@techpyre.eu>",
+      "<155ad2a0-9c26-43f1-4125-46155caf8517@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "12345678910",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Comar%20Lift%20dal%201983%20di%20Corsale",
     "originalLandingUrl": "https://comarlift.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<91169975-0653-6b93-88b7-8c723ca9799f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<64e10bba-a43b-f816-76e6-df2b193cb108@techpyre.eu>",
     "threadMessageIds": [
-      "<91169975-0653-6b93-88b7-8c723ca9799f@techpyre.eu>"
+      "<91169975-0653-6b93-88b7-8c723ca9799f@techpyre.eu>",
+      "<64e10bba-a43b-f816-76e6-df2b193cb108@techpyre.eu>"
     ]
   },
   "audit": {

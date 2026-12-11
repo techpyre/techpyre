@@ -14,10 +14,11 @@
     "vatNumber": "01665310882",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=MCelettronica",
     "originalLandingUrl": "https://www.mcelettronicashop.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<211f54f2-b2c8-e3ac-e195-b7cab10bd046@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<144d3777-6b51-f90b-dca2-99908e6f7dca@techpyre.eu>",
     "threadMessageIds": [
-      "<211f54f2-b2c8-e3ac-e195-b7cab10bd046@techpyre.eu>"
+      "<211f54f2-b2c8-e3ac-e195-b7cab10bd046@techpyre.eu>",
+      "<144d3777-6b51-f90b-dca2-99908e6f7dca@techpyre.eu>"
     ]
   },
   "audit": {

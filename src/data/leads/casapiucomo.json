@@ -14,10 +14,11 @@
     "vatNumber": "01388840132",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Casapi%C3%B9",
     "originalLandingUrl": "http://casapiucomo.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ce7b708f-9b36-33ab-aa09-c055ca637512@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<817211f9-ed66-33e4-5fdc-02c2d7e31adc@techpyre.eu>",
     "threadMessageIds": [
-      "<ce7b708f-9b36-33ab-aa09-c055ca637512@techpyre.eu>"
+      "<ce7b708f-9b36-33ab-aa09-c055ca637512@techpyre.eu>",
+      "<817211f9-ed66-33e4-5fdc-02c2d7e31adc@techpyre.eu>"
     ]
   },
   "audit": {

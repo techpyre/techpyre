@@ -14,10 +14,11 @@
     "vatNumber": "03494250263",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=pavansistemi",
     "originalLandingUrl": "https://www.pavansistemi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<114801f2-ec6e-33e5-5dd8-2836be8f986f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<11dce4a7-8702-f10a-6eb2-01f2baab8075@techpyre.eu>",
     "threadMessageIds": [
-      "<114801f2-ec6e-33e5-5dd8-2836be8f986f@techpyre.eu>"
+      "<114801f2-ec6e-33e5-5dd8-2836be8f986f@techpyre.eu>",
+      "<11dce4a7-8702-f10a-6eb2-01f2baab8075@techpyre.eu>"
     ]
   },
   "audit": {
