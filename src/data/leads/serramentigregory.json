@@ -14,10 +14,11 @@
     "vatNumber": "04515490243",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SERRAMENTI%20GREGORY",
     "originalLandingUrl": "https://serramentigregory.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<c9fdb168-758c-da0a-8a3a-f57c952fc5a2@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<85f07e36-8b51-69ab-826d-522d8967aee4@techpyre.eu>",
     "threadMessageIds": [
-      "<c9fdb168-758c-da0a-8a3a-f57c952fc5a2@techpyre.eu>"
+      "<c9fdb168-758c-da0a-8a3a-f57c952fc5a2@techpyre.eu>",
+      "<85f07e36-8b51-69ab-826d-522d8967aee4@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "06853150826",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Interventi%20in%20Fune",
     "originalLandingUrl": "http://www.interventinfune.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d8f6533b-bd58-d3f2-dcf5-75cb0fdc8c69@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a9b68b9e-391e-7921-7b2f-5d430db8ab9c@techpyre.eu>",
     "threadMessageIds": [
-      "<d8f6533b-bd58-d3f2-dcf5-75cb0fdc8c69@techpyre.eu>"
+      "<d8f6533b-bd58-d3f2-dcf5-75cb0fdc8c69@techpyre.eu>",
+      "<a9b68b9e-391e-7921-7b2f-5d430db8ab9c@techpyre.eu>"
     ]
   },
   "audit": {

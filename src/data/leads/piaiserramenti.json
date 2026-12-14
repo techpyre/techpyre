@@ -14,10 +14,11 @@
     "vatNumber": "02651210243",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Piai%20Giuseppe%20-%20Tende%20da%20Sole%20e%20Serramenti",
     "originalLandingUrl": "https://www.piaiserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3426fbe9-467a-a6c9-2de1-9b24a9da2f03@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<01cdf41c-c360-2740-b373-87ad4d4cbe15@techpyre.eu>",
     "threadMessageIds": [
-      "<3426fbe9-467a-a6c9-2de1-9b24a9da2f03@techpyre.eu>"
+      "<3426fbe9-467a-a6c9-2de1-9b24a9da2f03@techpyre.eu>",
+      "<01cdf41c-c360-2740-b373-87ad4d4cbe15@techpyre.eu>"
     ]
   },
   "audit": {

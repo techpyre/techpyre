@@ -14,11 +14,12 @@
     "vatNumber": "11823760019",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Sector%20Security",
     "originalLandingUrl": "https://sector-security.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<982b1e27-aa51-de0f-f97b-e0c2011c5e0f@techpyre.eu>",
     "threadMessageIds": [
       "<982b1e27-aa51-de0f-f97b-e0c2011c5e0f@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Fri, 11 Dec 2026 09:46:46 +0100) su hello@sector-security.it."
   },
   "audit": {
     "originalLcpSeconds": 5.8,

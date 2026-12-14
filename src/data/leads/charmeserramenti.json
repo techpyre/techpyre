@@ -14,10 +14,11 @@
     "vatNumber": "04129880243",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Charme",
     "originalLandingUrl": "http://www.charmeserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<43299361-3590-1048-53c0-b0112fc780fa@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<53279afa-5212-74f7-6b2d-2823a8eb2bfc@techpyre.eu>",
     "threadMessageIds": [
-      "<43299361-3590-1048-53c0-b0112fc780fa@techpyre.eu>"
+      "<43299361-3590-1048-53c0-b0112fc780fa@techpyre.eu>",
+      "<53279afa-5212-74f7-6b2d-2823a8eb2bfc@techpyre.eu>"
     ]
   },
   "audit": {

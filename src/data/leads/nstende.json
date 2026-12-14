@@ -14,10 +14,11 @@
     "vatNumber": "05177750287",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Non%20Solo%20Tende%20Srls",
     "originalLandingUrl": "https://www.nstende.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2f3fe01e-7d82-3567-5088-5ff9edd6a74e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<a0f8d47a-916f-0b7f-e430-81846a4aea10@techpyre.eu>",
     "threadMessageIds": [
-      "<2f3fe01e-7d82-3567-5088-5ff9edd6a74e@techpyre.eu>"
+      "<2f3fe01e-7d82-3567-5088-5ff9edd6a74e@techpyre.eu>",
+      "<a0f8d47a-916f-0b7f-e430-81846a4aea10@techpyre.eu>"
     ]
   },
   "audit": {

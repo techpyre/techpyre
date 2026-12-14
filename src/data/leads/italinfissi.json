@@ -14,12 +14,13 @@
     "vatNumber": "12053190968",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ITALINFISSI",
     "originalLandingUrl": "https://italinfissi.it",
-    "status": "CONTACTED_STEP_3",
-    "lastSentMessageId": "<29f1b9b6-f640-ac7f-0f8a-3dd745c1fb27@techpyre.eu>",
+    "status": "CONTACTED_STEP_4",
+    "lastSentMessageId": "<dbde6a60-5a14-a7d6-087b-b3d42d2d13d7@techpyre.eu>",
     "threadMessageIds": [
       "<80b41706-b954-ba74-14c5-21f171dcd935@techpyre.eu>",
       "<ff9c7850-7205-c55e-1707-1b03a2098f5c@techpyre.eu>",
-      "<29f1b9b6-f640-ac7f-0f8a-3dd745c1fb27@techpyre.eu>"
+      "<29f1b9b6-f640-ac7f-0f8a-3dd745c1fb27@techpyre.eu>",
+      "<dbde6a60-5a14-a7d6-087b-b3d42d2d13d7@techpyre.eu>"
     ]
   },
   "audit": {

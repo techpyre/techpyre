@@ -14,10 +14,11 @@
     "vatNumber": "03970540963",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Italiaonline",
     "originalLandingUrl": "https://www.iol.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<622e7363-df39-7c66-be92-48cd02f125a3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<349fd017-2c9c-9c27-85ba-82c08a80e010@techpyre.eu>",
     "threadMessageIds": [
-      "<622e7363-df39-7c66-be92-48cd02f125a3@techpyre.eu>"
+      "<622e7363-df39-7c66-be92-48cd02f125a3@techpyre.eu>",
+      "<349fd017-2c9c-9c27-85ba-82c08a80e010@techpyre.eu>"
     ]
   },
   "audit": {

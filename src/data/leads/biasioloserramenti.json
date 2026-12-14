@@ -14,10 +14,11 @@
     "vatNumber": "04565550243",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=BIASIOLO%20SERRAMENTI%20S.R.L.",
     "originalLandingUrl": "http://www.biasioloserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0ece537e-8c18-05e8-88a1-a79bc1440f9a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c727d88b-04ce-b5f6-189b-ca0dfa1bc187@techpyre.eu>",
     "threadMessageIds": [
-      "<0ece537e-8c18-05e8-88a1-a79bc1440f9a@techpyre.eu>"
+      "<0ece537e-8c18-05e8-88a1-a79bc1440f9a@techpyre.eu>",
+      "<c727d88b-04ce-b5f6-189b-ca0dfa1bc187@techpyre.eu>"
     ]
   },
   "audit": {

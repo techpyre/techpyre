@@ -14,10 +14,11 @@
     "vatNumber": "02037280266",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vip%20Tende%20-%20Tende%20da%20Sole%20e%20Coperture",
     "originalLandingUrl": "http://www.viptende.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<865ae4ef-67fd-69b0-a26c-3ad049f10958@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c29c86d3-a4c6-8956-9947-edaf27f83ee9@techpyre.eu>",
     "threadMessageIds": [
-      "<865ae4ef-67fd-69b0-a26c-3ad049f10958@techpyre.eu>"
+      "<865ae4ef-67fd-69b0-a26c-3ad049f10958@techpyre.eu>",
+      "<c29c86d3-a4c6-8956-9947-edaf27f83ee9@techpyre.eu>"
     ]
   },
   "audit": {

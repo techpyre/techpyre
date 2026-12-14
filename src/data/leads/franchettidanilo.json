@@ -14,10 +14,11 @@
     "vatNumber": "05165490284",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Franchetti%20%26%20Olma",
     "originalLandingUrl": "https://www.franchettidanilo.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b4da1bd9-3a3f-1b40-69ca-c411b2049549@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<124b6c56-8488-55b2-d457-1efc7b056e10@techpyre.eu>",
     "threadMessageIds": [
-      "<b4da1bd9-3a3f-1b40-69ca-c411b2049549@techpyre.eu>"
+      "<b4da1bd9-3a3f-1b40-69ca-c411b2049549@techpyre.eu>",
+      "<124b6c56-8488-55b2-d457-1efc7b056e10@techpyre.eu>"
     ]
   },
   "audit": {

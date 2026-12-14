@@ -14,10 +14,11 @@
     "vatNumber": "01780040281",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Falegnameria%20Barco%20snc",
     "originalLandingUrl": "http://www.falegnameriabarco.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<5028938f-dbe4-d3f9-dc95-2da8ff3ac1f2@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e3bf5fb0-2929-23ee-86ea-255e27119b88@techpyre.eu>",
     "threadMessageIds": [
-      "<5028938f-dbe4-d3f9-dc95-2da8ff3ac1f2@techpyre.eu>"
+      "<5028938f-dbe4-d3f9-dc95-2da8ff3ac1f2@techpyre.eu>",
+      "<e3bf5fb0-2929-23ee-86ea-255e27119b88@techpyre.eu>"
     ]
   },
   "audit": {

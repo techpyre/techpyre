@@ -14,10 +14,11 @@
     "vatNumber": "03961560277",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Falegnamerie%20Moderne",
     "originalLandingUrl": "https://www.falegnameriemoderne.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<96150abc-50f5-29e7-3f1d-8dd2dbe50cdb@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e22f5893-ce1b-06a7-318a-7b94b2c869fe@techpyre.eu>",
     "threadMessageIds": [
-      "<96150abc-50f5-29e7-3f1d-8dd2dbe50cdb@techpyre.eu>"
+      "<96150abc-50f5-29e7-3f1d-8dd2dbe50cdb@techpyre.eu>",
+      "<e22f5893-ce1b-06a7-318a-7b94b2c869fe@techpyre.eu>"
     ]
   },
   "audit": {

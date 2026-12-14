@@ -14,10 +14,11 @@
     "vatNumber": "03570110373",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Marzocchini",
     "originalLandingUrl": "https://marzocchini.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0c8c532f-2c49-d12d-c612-bb24ae69e241@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0dc462bb-2849-3ef0-f59a-bc2a28c7f6ab@techpyre.eu>",
     "threadMessageIds": [
-      "<0c8c532f-2c49-d12d-c612-bb24ae69e241@techpyre.eu>"
+      "<0c8c532f-2c49-d12d-c612-bb24ae69e241@techpyre.eu>",
+      "<0dc462bb-2849-3ef0-f59a-bc2a28c7f6ab@techpyre.eu>"
     ]
   },
   "audit": {

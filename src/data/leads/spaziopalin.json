@@ -14,10 +14,11 @@
     "vatNumber": "03865630242",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=LA%20TENDA%20SRL",
     "originalLandingUrl": "https://www.spaziopalin.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<75977c5b-d476-40bc-0273-53dafaa7862e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<403d53f0-c0cb-45e0-89f0-229c29158c51@techpyre.eu>",
     "threadMessageIds": [
-      "<75977c5b-d476-40bc-0273-53dafaa7862e@techpyre.eu>"
+      "<75977c5b-d476-40bc-0273-53dafaa7862e@techpyre.eu>",
+      "<403d53f0-c0cb-45e0-89f0-229c29158c51@techpyre.eu>"
     ]
   },
   "audit": {

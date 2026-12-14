@@ -14,10 +14,11 @@
     "vatNumber": "03466210238",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Finex%20S.r.l.",
     "originalLandingUrl": "https://www.finex.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8e5823c6-dc53-8b7e-f097-934999654ec0@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<13bfea33-6d76-a9da-7cb6-cfe10dec1830@techpyre.eu>",
     "threadMessageIds": [
-      "<8e5823c6-dc53-8b7e-f097-934999654ec0@techpyre.eu>"
+      "<8e5823c6-dc53-8b7e-f097-934999654ec0@techpyre.eu>",
+      "<13bfea33-6d76-a9da-7cb6-cfe10dec1830@techpyre.eu>"
     ]
   },
   "audit": {

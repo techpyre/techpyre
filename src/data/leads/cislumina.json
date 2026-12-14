@@ -14,10 +14,11 @@
     "vatNumber": "01964410243",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Centro%20Infissi%20Security",
     "originalLandingUrl": "http://www.cislumina.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d366bd0d-827c-a73e-df4e-140b83006723@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<488818b7-bd4a-b9c5-3d2f-53bdee01d982@techpyre.eu>",
     "threadMessageIds": [
-      "<d366bd0d-827c-a73e-df4e-140b83006723@techpyre.eu>"
+      "<d366bd0d-827c-a73e-df4e-140b83006723@techpyre.eu>",
+      "<488818b7-bd4a-b9c5-3d2f-53bdee01d982@techpyre.eu>"
     ]
   },
   "audit": {

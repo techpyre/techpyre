@@ -14,10 +14,11 @@
     "vatNumber": "02478810233",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=La%20Tenda%20-%20F.lli%20Bonazzi%20S.n.c.",
     "originalLandingUrl": "https://www.bonazzitende.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2fbb0018-4f69-28b1-75e8-11d34fb19476@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<85dd11b7-66d7-f0b7-be25-c35f997f7cbd@techpyre.eu>",
     "threadMessageIds": [
-      "<2fbb0018-4f69-28b1-75e8-11d34fb19476@techpyre.eu>"
+      "<2fbb0018-4f69-28b1-75e8-11d34fb19476@techpyre.eu>",
+      "<85dd11b7-66d7-f0b7-be25-c35f997f7cbd@techpyre.eu>"
     ]
   },
   "audit": {

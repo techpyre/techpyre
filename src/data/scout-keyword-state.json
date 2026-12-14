@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:53:31.108Z",
+  "updatedAt": "2026-12-14T08:32:50.953Z",
   "keywords": {
     "serramenti legno alluminio bergamo": {
       "lastRunAt": "2026-12-02T08:47:30.802Z",
@@ -479,6 +479,71 @@
     "compressori industriali treviso": {
       "lastRunAt": "2026-12-11T08:53:31.108Z",
       "discoveredCount": 4,
+      "emptyStreak": 0
+    },
+    "portoni sezionali venezia": {
+      "lastRunAt": "2026-12-14T08:13:38.972Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "facciate continue alluminio venezia": {
+      "lastRunAt": "2026-12-14T08:14:01.242Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "pompe di calore installazione padova": {
+      "lastRunAt": "2026-12-14T08:14:56.794Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "persiane oscuranti alluminio venezia": {
+      "lastRunAt": "2026-12-14T08:15:39.743Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "logistica integrata vicenza": {
+      "lastRunAt": "2026-12-14T08:16:54.266Z",
+      "discoveredCount": 5,
+      "emptyStreak": 0
+    },
+    "infissi alluminio udine": {
+      "lastRunAt": "2026-12-14T08:18:41.513Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "installazione condizionatori verona": {
+      "lastRunAt": "2026-12-14T08:20:57.643Z",
+      "discoveredCount": 4,
+      "emptyStreak": 0
+    },
+    "pergole bioclimatiche udine": {
+      "lastRunAt": "2026-12-14T08:22:52.249Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "compressori industriali brescia": {
+      "lastRunAt": "2026-12-14T08:24:47.844Z",
+      "discoveredCount": 7,
+      "emptyStreak": 0
+    },
+    "vetrate panoramiche udine": {
+      "lastRunAt": "2026-12-14T08:27:38.498Z",
+      "discoveredCount": 7,
+      "emptyStreak": 0
+    },
+    "piattaforme aeree noleggio vicenza": {
+      "lastRunAt": "2026-12-14T08:30:03.512Z",
+      "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "tende da sole motorizzate udine": {
+      "lastRunAt": "2026-12-14T08:31:40.133Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "efficientamento energetico aziende verona": {
+      "lastRunAt": "2026-12-14T08:32:50.953Z",
+      "discoveredCount": 2,
       "emptyStreak": 0
     }
   }

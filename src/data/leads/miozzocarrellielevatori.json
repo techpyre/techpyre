@@ -14,10 +14,11 @@
     "vatNumber": "01159610268",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Miozzo",
     "originalLandingUrl": "https://www.miozzocarrellielevatori.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<20601062-0264-933e-aa00-b9fdb93aec31@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1ba0d635-ea9b-1b10-a702-7304b43baee6@techpyre.eu>",
     "threadMessageIds": [
-      "<20601062-0264-933e-aa00-b9fdb93aec31@techpyre.eu>"
+      "<20601062-0264-933e-aa00-b9fdb93aec31@techpyre.eu>",
+      "<1ba0d635-ea9b-1b10-a702-7304b43baee6@techpyre.eu>"
     ]
   },
   "audit": {
