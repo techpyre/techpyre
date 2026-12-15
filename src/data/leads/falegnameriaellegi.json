@@ -14,10 +14,11 @@
     "vatNumber": "01856780232",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Falegnamerie%20Ellegi%20Snc.",
     "originalLandingUrl": "https://falegnameriaellegi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7a2a0e3e-ab4f-36cf-9694-b0dfe2e4c083@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0ddcc920-e563-6e7f-c1b4-d8995c4c2c63@techpyre.eu>",
     "threadMessageIds": [
-      "<7a2a0e3e-ab4f-36cf-9694-b0dfe2e4c083@techpyre.eu>"
+      "<7a2a0e3e-ab4f-36cf-9694-b0dfe2e4c083@techpyre.eu>",
+      "<0ddcc920-e563-6e7f-c1b4-d8995c4c2c63@techpyre.eu>"
     ]
   },
   "audit": {

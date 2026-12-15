@@ -14,10 +14,11 @@
     "vatNumber": "05196410012",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=EdileVetro",
     "originalLandingUrl": "http://www.edilevetro.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a55f7976-a5e5-eff6-1bd7-828e615a9575@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2a763776-f8aa-9550-5493-5f0b68e43ad9@techpyre.eu>",
     "threadMessageIds": [
-      "<a55f7976-a5e5-eff6-1bd7-828e615a9575@techpyre.eu>"
+      "<a55f7976-a5e5-eff6-1bd7-828e615a9575@techpyre.eu>",
+      "<2a763776-f8aa-9550-5493-5f0b68e43ad9@techpyre.eu>"
     ]
   },
   "audit": {

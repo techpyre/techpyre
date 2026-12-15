@@ -14,10 +14,11 @@
     "vatNumber": "02334540248",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Studio%20Urso%20Panizzon",
     "originalLandingUrl": "https://www.studioursopanizzon.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<925951a1-eff5-e9a4-2a2e-b6e237839e1a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7457fce8-9ce7-dbab-b43d-8ccea8354a14@techpyre.eu>",
     "threadMessageIds": [
-      "<925951a1-eff5-e9a4-2a2e-b6e237839e1a@techpyre.eu>"
+      "<925951a1-eff5-e9a4-2a2e-b6e237839e1a@techpyre.eu>",
+      "<7457fce8-9ce7-dbab-b43d-8ccea8354a14@techpyre.eu>"
     ]
   },
   "audit": {

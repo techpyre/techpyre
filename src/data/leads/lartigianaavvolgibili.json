@@ -14,10 +14,11 @@
     "vatNumber": "01748030283",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=L'Artigiana%20Avvolgibili",
     "originalLandingUrl": "https://www.lartigianaavvolgibili.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<c3ba00e6-317f-b684-724e-edc767e45f8c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<752342cc-1524-9864-90e1-d6f2ff5fdcae@techpyre.eu>",
     "threadMessageIds": [
-      "<c3ba00e6-317f-b684-724e-edc767e45f8c@techpyre.eu>"
+      "<c3ba00e6-317f-b684-724e-edc767e45f8c@techpyre.eu>",
+      "<752342cc-1524-9864-90e1-d6f2ff5fdcae@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "04187870243",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Lem%20-%20tende%20e%20colori",
     "originalLandingUrl": "https://www.lem-tendecolori.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7565a35a-762d-9661-6bcb-855150c742a8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f2338774-9fc2-3ba6-bfcd-69efbf39527c@techpyre.eu>",
     "threadMessageIds": [
-      "<7565a35a-762d-9661-6bcb-855150c742a8@techpyre.eu>"
+      "<7565a35a-762d-9661-6bcb-855150c742a8@techpyre.eu>",
+      "<f2338774-9fc2-3ba6-bfcd-69efbf39527c@techpyre.eu>"
     ]
   },
   "audit": {

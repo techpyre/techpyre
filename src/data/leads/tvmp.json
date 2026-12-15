@@ -14,10 +14,11 @@
     "vatNumber": "00151510336",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=TVMP%20SRL",
     "originalLandingUrl": "http://www.tvmp.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d8ba994e-8dda-1a1e-e4fe-3a2fa9187801@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f2967e17-12eb-dd7a-14d9-7e45e8aeaaf3@techpyre.eu>",
     "threadMessageIds": [
-      "<d8ba994e-8dda-1a1e-e4fe-3a2fa9187801@techpyre.eu>"
+      "<d8ba994e-8dda-1a1e-e4fe-3a2fa9187801@techpyre.eu>",
+      "<f2967e17-12eb-dd7a-14d9-7e45e8aeaaf3@techpyre.eu>"
     ]
   },
   "audit": {

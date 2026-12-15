@@ -14,10 +14,11 @@
     "vatNumber": "00204210249",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cortese%20Fratelli",
     "originalLandingUrl": "http://www.cortesefratelli.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6bd6207c-417b-c59f-4c32-038c584c8bd7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<6b77321b-e05d-abc2-14b7-35eb6cfd594b@techpyre.eu>",
     "threadMessageIds": [
-      "<6bd6207c-417b-c59f-4c32-038c584c8bd7@techpyre.eu>"
+      "<6bd6207c-417b-c59f-4c32-038c584c8bd7@techpyre.eu>",
+      "<6b77321b-e05d-abc2-14b7-35eb6cfd594b@techpyre.eu>"
     ]
   },
   "audit": {

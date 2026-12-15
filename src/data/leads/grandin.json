@@ -14,10 +14,11 @@
     "vatNumber": "01587340025",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=GestionaleAuto.com%20S.r.l.",
     "originalLandingUrl": "http://www.grandin.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<5519ad5c-b3ef-4bcd-3a1b-e95ea8389239@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f0260504-3904-d742-ed10-d05860e4ef96@techpyre.eu>",
     "threadMessageIds": [
-      "<5519ad5c-b3ef-4bcd-3a1b-e95ea8389239@techpyre.eu>"
+      "<5519ad5c-b3ef-4bcd-3a1b-e95ea8389239@techpyre.eu>",
+      "<f0260504-3904-d742-ed10-d05860e4ef96@techpyre.eu>"
     ]
   },
   "audit": {

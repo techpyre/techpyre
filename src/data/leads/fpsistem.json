@@ -14,10 +14,11 @@
     "vatNumber": "04824070280",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=FP%20SISTEM%20DI%20FECCHIO%20FEDERICO",
     "originalLandingUrl": "http://www.fpsistem.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<a36a2b0f-1af5-e5f8-d626-8551d4db6a42@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b50317a0-f551-4b25-81eb-568a67a862e6@techpyre.eu>",
     "threadMessageIds": [
-      "<a36a2b0f-1af5-e5f8-d626-8551d4db6a42@techpyre.eu>"
+      "<a36a2b0f-1af5-e5f8-d626-8551d4db6a42@techpyre.eu>",
+      "<b50317a0-f551-4b25-81eb-568a67a862e6@techpyre.eu>"
     ]
   },
   "audit": {

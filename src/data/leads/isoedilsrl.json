@@ -14,10 +14,11 @@
     "vatNumber": "00764180261",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Isoedil",
     "originalLandingUrl": "http://www.isoedilsrl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1181d960-e2c5-e339-bf6e-3894e1045859@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b823f503-301a-913e-4e74-1cca434fe87a@techpyre.eu>",
     "threadMessageIds": [
-      "<1181d960-e2c5-e339-bf6e-3894e1045859@techpyre.eu>"
+      "<1181d960-e2c5-e339-bf6e-3894e1045859@techpyre.eu>",
+      "<b823f503-301a-913e-4e74-1cca434fe87a@techpyre.eu>"
     ]
   },
   "audit": {

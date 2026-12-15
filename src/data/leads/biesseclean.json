@@ -14,10 +14,11 @@
     "vatNumber": "04647770264",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Biesseclean%20Srl",
     "originalLandingUrl": "https://www.biesseclean.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b85ee2a7-df20-273d-5da8-15708fb356ed@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b685b1b9-98d0-1ea4-8ff4-8aa0b984fbf7@techpyre.eu>",
     "threadMessageIds": [
-      "<b85ee2a7-df20-273d-5da8-15708fb356ed@techpyre.eu>"
+      "<b85ee2a7-df20-273d-5da8-15708fb356ed@techpyre.eu>",
+      "<b685b1b9-98d0-1ea4-8ff4-8aa0b984fbf7@techpyre.eu>"
     ]
   },
   "audit": {

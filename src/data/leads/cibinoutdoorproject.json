@@ -14,10 +14,11 @@
     "vatNumber": "04217070277",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cibin%20Protezioni%20Solari",
     "originalLandingUrl": "http://www.cibinoutdoorproject.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<73a188ef-6664-936c-5f1d-d46b035273cb@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e0a3ad8d-b009-5b97-78e0-670c858e7e86@techpyre.eu>",
     "threadMessageIds": [
-      "<73a188ef-6664-936c-5f1d-d46b035273cb@techpyre.eu>"
+      "<73a188ef-6664-936c-5f1d-d46b035273cb@techpyre.eu>",
+      "<e0a3ad8d-b009-5b97-78e0-670c858e7e86@techpyre.eu>"
     ]
   },
   "audit": {

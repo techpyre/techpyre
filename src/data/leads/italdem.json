@@ -14,10 +14,11 @@
     "vatNumber": "07307030721",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Italdem",
     "originalLandingUrl": "http://www.italdem.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<74a7fc54-04d6-fc21-51f2-48285a7fbcb7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<924d8a6a-39c3-9be7-095b-cedd26175925@techpyre.eu>",
     "threadMessageIds": [
-      "<74a7fc54-04d6-fc21-51f2-48285a7fbcb7@techpyre.eu>"
+      "<74a7fc54-04d6-fc21-51f2-48285a7fbcb7@techpyre.eu>",
+      "<924d8a6a-39c3-9be7-095b-cedd26175925@techpyre.eu>"
     ]
   },
   "audit": {

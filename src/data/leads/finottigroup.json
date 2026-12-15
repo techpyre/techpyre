@@ -14,11 +14,12 @@
     "vatNumber": "01027900222",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ital%20Green%20Power",
     "originalLandingUrl": "https://www.finottigroup.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<7331c928-cbb2-1d45-d145-85cb7598bbac@techpyre.eu>",
     "threadMessageIds": [
       "<7331c928-cbb2-1d45-d145-85cb7598bbac@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Mon, 14 Dec 2026 09:21:12 +0100) su beatrice.sferi@finottigroup.it."
   },
   "audit": {
     "originalLcpSeconds": 10.3,

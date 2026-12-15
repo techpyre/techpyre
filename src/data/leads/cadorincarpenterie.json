@@ -14,10 +14,11 @@
     "vatNumber": "03090750260",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cadorin%20Carpenterie%20srl",
     "originalLandingUrl": "https://www.cadorincarpenterie.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<573ec111-6375-0b09-9a9e-5e733599ff3f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f72066be-8be1-4ff4-ea51-c39aaf83394b@techpyre.eu>",
     "threadMessageIds": [
-      "<573ec111-6375-0b09-9a9e-5e733599ff3f@techpyre.eu>"
+      "<573ec111-6375-0b09-9a9e-5e733599ff3f@techpyre.eu>",
+      "<f72066be-8be1-4ff4-ea51-c39aaf83394b@techpyre.eu>"
     ]
   },
   "audit": {

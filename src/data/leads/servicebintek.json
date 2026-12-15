@@ -14,10 +14,11 @@
     "vatNumber": "12655760010",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Service%20Bintek",
     "originalLandingUrl": "https://www.servicebintek.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d727abd4-45fb-b9d3-b0be-5849f0d1d58d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f3140721-485a-f676-01ef-f759808bf253@techpyre.eu>",
     "threadMessageIds": [
-      "<d727abd4-45fb-b9d3-b0be-5849f0d1d58d@techpyre.eu>"
+      "<d727abd4-45fb-b9d3-b0be-5849f0d1d58d@techpyre.eu>",
+      "<f3140721-485a-f676-01ef-f759808bf253@techpyre.eu>"
     ]
   },
   "audit": {

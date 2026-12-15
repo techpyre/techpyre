@@ -14,10 +14,11 @@
     "vatNumber": "04624550283",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Leader%20Service%20Serramenti%20%26%20Porte%20da%20Garage",
     "originalLandingUrl": "https://www.leaderserviceportegarage.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1e806b5c-7546-f70d-d7cd-783f7c64cdbd@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<47434bbc-2ed3-1f3b-ab42-bf3e5b15bf9d@techpyre.eu>",
     "threadMessageIds": [
-      "<1e806b5c-7546-f70d-d7cd-783f7c64cdbd@techpyre.eu>"
+      "<1e806b5c-7546-f70d-d7cd-783f7c64cdbd@techpyre.eu>",
+      "<47434bbc-2ed3-1f3b-ab42-bf3e5b15bf9d@techpyre.eu>"
     ]
   },
   "audit": {

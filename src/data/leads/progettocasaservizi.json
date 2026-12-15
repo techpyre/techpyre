@@ -14,10 +14,11 @@
     "vatNumber": "03449410277",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Progetto%20Casa",
     "originalLandingUrl": "http://www.progettocasaservizi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7a5eb97d-3338-434d-e873-cf8154e9ab7d@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<537e7ca8-d9a6-d3f8-e88c-6736e8c30d64@techpyre.eu>",
     "threadMessageIds": [
-      "<7a5eb97d-3338-434d-e873-cf8154e9ab7d@techpyre.eu>"
+      "<7a5eb97d-3338-434d-e873-cf8154e9ab7d@techpyre.eu>",
+      "<537e7ca8-d9a6-d3f8-e88c-6736e8c30d64@techpyre.eu>"
     ]
   },
   "audit": {

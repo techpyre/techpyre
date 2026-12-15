@@ -14,10 +14,11 @@
     "vatNumber": "04275720235",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=X-T9",
     "originalLandingUrl": "https://www.serramentidesignvr.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2219e8e7-9302-28dd-6a0a-18380588c552@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ec434f66-4e35-d684-fec0-2ba96d95a7e8@techpyre.eu>",
     "threadMessageIds": [
-      "<2219e8e7-9302-28dd-6a0a-18380588c552@techpyre.eu>"
+      "<2219e8e7-9302-28dd-6a0a-18380588c552@techpyre.eu>",
+      "<ec434f66-4e35-d684-fec0-2ba96d95a7e8@techpyre.eu>"
     ]
   },
   "audit": {

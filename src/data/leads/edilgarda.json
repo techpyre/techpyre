@@ -14,11 +14,12 @@
     "vatNumber": "03435820232",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=EdilGarda",
     "originalLandingUrl": "https://www.edilgarda.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<9a9dd219-28c0-8010-9dc1-9651d8b85065@techpyre.eu>",
     "threadMessageIds": [
       "<9a9dd219-28c0-8010-9dc1-9651d8b85065@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Mon, 14 Dec 2026 09:33:04 +0100) su info@edilgarda.it."
   },
   "audit": {
     "originalLcpSeconds": 15.9,

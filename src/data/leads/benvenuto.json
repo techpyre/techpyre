@@ -14,10 +14,11 @@
     "vatNumber": "03226890261",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Benvenuto%20Mastri%20Vetrai",
     "originalLandingUrl": "http://www.benvenuto.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8eb34924-4ad2-d635-6a58-d5095a164568@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e2ded640-d652-cb4e-a1a4-e824ed13ce80@techpyre.eu>",
     "threadMessageIds": [
-      "<8eb34924-4ad2-d635-6a58-d5095a164568@techpyre.eu>"
+      "<8eb34924-4ad2-d635-6a58-d5095a164568@techpyre.eu>",
+      "<e2ded640-d652-cb4e-a1a4-e824ed13ce80@techpyre.eu>"
     ]
   },
   "audit": {

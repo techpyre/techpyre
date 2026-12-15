@@ -14,10 +14,11 @@
     "vatNumber": "00205520265",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SERRAMENTI%20METALLICI%20PIAVE%20srl",
     "originalLandingUrl": "http://smpiave.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ee83ed5c-9380-b5ea-fba3-fb4980bf8ca5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3c28c5ba-fc19-1383-6f4d-c04a728ae03c@techpyre.eu>",
     "threadMessageIds": [
-      "<ee83ed5c-9380-b5ea-fba3-fb4980bf8ca5@techpyre.eu>"
+      "<ee83ed5c-9380-b5ea-fba3-fb4980bf8ca5@techpyre.eu>",
+      "<3c28c5ba-fc19-1383-6f4d-c04a728ae03c@techpyre.eu>"
     ]
   },
   "audit": {

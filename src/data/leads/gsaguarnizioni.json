@@ -14,11 +14,12 @@
     "vatNumber": "04234060988",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=GSA%20srls",
     "originalLandingUrl": "https://gsaguarnizioni.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<222e206c-0e54-39a7-fb6c-19a102e944f8@techpyre.eu>",
     "threadMessageIds": [
       "<222e206c-0e54-39a7-fb6c-19a102e944f8@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Mon, 14 Dec 2026 09:25:44 +0100) su info@gsaguarnizioni.it."
   },
   "audit": {
     "originalLcpSeconds": 14.1,

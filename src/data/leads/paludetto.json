@@ -14,10 +14,11 @@
     "vatNumber": "03685280277",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=FALEGNAMERIA%20ARTIGIANA%20PALUDETTO%20srl",
     "originalLandingUrl": "http://www.paludetto.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<9fd86e49-3c92-1166-566b-80cb21ad17ee@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b070d810-504e-703d-eac2-d8bd038edce8@techpyre.eu>",
     "threadMessageIds": [
-      "<9fd86e49-3c92-1166-566b-80cb21ad17ee@techpyre.eu>"
+      "<9fd86e49-3c92-1166-566b-80cb21ad17ee@techpyre.eu>",
+      "<b070d810-504e-703d-eac2-d8bd038edce8@techpyre.eu>"
     ]
   },
   "audit": {
