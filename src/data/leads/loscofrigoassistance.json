@@ -14,10 +14,11 @@
     "vatNumber": "01293490304",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Losco%20Frigoassistance%20S.r.l.",
     "originalLandingUrl": "http://www.loscofrigoassistance.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4f60b92b-adeb-f9ef-ada8-9b337bdca1ee@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<79f5772c-e2cb-d59e-2510-268ff67957d6@techpyre.eu>",
     "threadMessageIds": [
-      "<4f60b92b-adeb-f9ef-ada8-9b337bdca1ee@techpyre.eu>"
+      "<4f60b92b-adeb-f9ef-ada8-9b337bdca1ee@techpyre.eu>",
+      "<79f5772c-e2cb-d59e-2510-268ff67957d6@techpyre.eu>"
     ]
   },
   "audit": {

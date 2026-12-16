@@ -14,10 +14,11 @@
     "vatNumber": "12695080015",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=MONITORATO%20S.R.L.",
     "originalLandingUrl": "https://www.ipsnet.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0ff366c8-1586-47cf-9dd8-42158bb7212f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<20c33aaa-d7de-3b40-9472-b40c80bd336d@techpyre.eu>",
     "threadMessageIds": [
-      "<0ff366c8-1586-47cf-9dd8-42158bb7212f@techpyre.eu>"
+      "<0ff366c8-1586-47cf-9dd8-42158bb7212f@techpyre.eu>",
+      "<20c33aaa-d7de-3b40-9472-b40c80bd336d@techpyre.eu>"
     ]
   },
   "audit": {

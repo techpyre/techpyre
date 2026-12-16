@@ -14,10 +14,11 @@
     "vatNumber": "07826260015",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Gima%20Service%20S.r.l.",
     "originalLandingUrl": "http://www.gimaservicegroup.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<42bb514f-8490-5a4d-80d4-d729471df437@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f81f2270-e0c0-4601-bc1e-78323aaa85d1@techpyre.eu>",
     "threadMessageIds": [
-      "<42bb514f-8490-5a4d-80d4-d729471df437@techpyre.eu>"
+      "<42bb514f-8490-5a4d-80d4-d729471df437@techpyre.eu>",
+      "<f81f2270-e0c0-4601-bc1e-78323aaa85d1@techpyre.eu>"
     ]
   },
   "audit": {

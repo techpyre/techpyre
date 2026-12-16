@@ -14,10 +14,11 @@
     "vatNumber": "01904410303",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Tecno%20Impianti",
     "originalLandingUrl": "http://www.tecnoimpiantifvg.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7645c223-ae62-5ea6-3a94-70e538189976@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ac63cf3f-87a1-143b-9d50-eb83a88e3b9a@techpyre.eu>",
     "threadMessageIds": [
-      "<7645c223-ae62-5ea6-3a94-70e538189976@techpyre.eu>"
+      "<7645c223-ae62-5ea6-3a94-70e538189976@techpyre.eu>",
+      "<ac63cf3f-87a1-143b-9d50-eb83a88e3b9a@techpyre.eu>"
     ]
   },
   "audit": {

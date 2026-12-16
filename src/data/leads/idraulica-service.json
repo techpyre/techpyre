@@ -14,10 +14,11 @@
     "vatNumber": "02064890045",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=P.IVA%2002064890045",
     "originalLandingUrl": "https://www.idraulica-service.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f4cd4b67-675a-704a-be78-4b2e1688a950@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<08572146-339b-4354-a4a8-1cf589b84b4f@techpyre.eu>",
     "threadMessageIds": [
-      "<f4cd4b67-675a-704a-be78-4b2e1688a950@techpyre.eu>"
+      "<f4cd4b67-675a-704a-be78-4b2e1688a950@techpyre.eu>",
+      "<08572146-339b-4354-a4a8-1cf589b84b4f@techpyre.eu>"
     ]
   },
   "audit": {

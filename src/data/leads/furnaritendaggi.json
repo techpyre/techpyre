@@ -14,12 +14,13 @@
     "vatNumber": "02045700982",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Furnari%20Tendaggi",
     "originalLandingUrl": "http://www.furnaritendaggi.it",
-    "status": "CONTACTED_STEP_3",
-    "lastSentMessageId": "<a3489511-71e0-c2fe-4bcc-23546a8e5a45@techpyre.eu>",
+    "status": "CONTACTED_STEP_4",
+    "lastSentMessageId": "<4cb89733-5d5f-1260-1616-925ac2f7d578@techpyre.eu>",
     "threadMessageIds": [
       "<49925102-4b20-4521-a400-22521cfe0a33@techpyre.eu>",
       "<90554b93-84f8-9bf1-44a8-4e15dedda9f0@techpyre.eu>",
-      "<a3489511-71e0-c2fe-4bcc-23546a8e5a45@techpyre.eu>"
+      "<a3489511-71e0-c2fe-4bcc-23546a8e5a45@techpyre.eu>",
+      "<4cb89733-5d5f-1260-1616-925ac2f7d578@techpyre.eu>"
     ]
   },
   "audit": {

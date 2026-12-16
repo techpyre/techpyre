@@ -14,10 +14,11 @@
     "vatNumber": "03466470279",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vetreria%20Artistica%20Emmedue%20Murano",
     "originalLandingUrl": "https://www.emmeduemurano.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3bd23f1d-840b-bc19-3477-54e2822ea30f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<9ef1bccf-4d31-e501-a293-94b6bc766c2d@techpyre.eu>",
     "threadMessageIds": [
-      "<3bd23f1d-840b-bc19-3477-54e2822ea30f@techpyre.eu>"
+      "<3bd23f1d-840b-bc19-3477-54e2822ea30f@techpyre.eu>",
+      "<9ef1bccf-4d31-e501-a293-94b6bc766c2d@techpyre.eu>"
     ]
   },
   "audit": {

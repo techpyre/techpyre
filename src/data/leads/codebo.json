@@ -14,10 +14,11 @@
     "vatNumber": "04913590016",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Codebo'%20Spa",
     "originalLandingUrl": "http://www.codebo.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<6cc04433-3373-f1ce-540e-9f09cf3f57f4@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<27404cb1-9921-b341-f45e-e1025f2a7986@techpyre.eu>",
     "threadMessageIds": [
-      "<6cc04433-3373-f1ce-540e-9f09cf3f57f4@techpyre.eu>"
+      "<6cc04433-3373-f1ce-540e-9f09cf3f57f4@techpyre.eu>",
+      "<27404cb1-9921-b341-f45e-e1025f2a7986@techpyre.eu>"
     ]
   },
   "audit": {

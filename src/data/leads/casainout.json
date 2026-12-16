@@ -14,10 +14,11 @@
     "vatNumber": "05033140285",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Casa%20in%20%26%20Out",
     "originalLandingUrl": "https://www.casainout.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<52ea7a29-8935-1e90-8f7a-2ef35b1e74ce@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b9e2d37f-be1e-db46-3cf4-2aaf32143fd3@techpyre.eu>",
     "threadMessageIds": [
-      "<52ea7a29-8935-1e90-8f7a-2ef35b1e74ce@techpyre.eu>"
+      "<52ea7a29-8935-1e90-8f7a-2ef35b1e74ce@techpyre.eu>",
+      "<b9e2d37f-be1e-db46-3cf4-2aaf32143fd3@techpyre.eu>"
     ]
   },
   "audit": {

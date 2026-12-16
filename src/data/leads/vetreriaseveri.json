@@ -14,10 +14,11 @@
     "vatNumber": "00144530474",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vetreria%20Severi",
     "originalLandingUrl": "http://www.vetreriaseveri.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<fcea2ecb-f086-532f-8e3d-52ed4164bd28@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2d0a4e68-d78b-2226-d39a-bd723e4e81c8@techpyre.eu>",
     "threadMessageIds": [
-      "<fcea2ecb-f086-532f-8e3d-52ed4164bd28@techpyre.eu>"
+      "<fcea2ecb-f086-532f-8e3d-52ed4164bd28@techpyre.eu>",
+      "<2d0a4e68-d78b-2226-d39a-bd723e4e81c8@techpyre.eu>"
     ]
   },
   "audit": {

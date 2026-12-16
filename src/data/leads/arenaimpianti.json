@@ -14,10 +14,11 @@
     "vatNumber": "03993760986",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=ARENA%20IMPIANTI%20DI%20ARENA%20NICOLA",
     "originalLandingUrl": "https://www.arenaimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<928156b8-591a-3308-c027-5189b2bc3959@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<c27c42a3-8d38-8172-11e9-e57ec6ef9bb4@techpyre.eu>",
     "threadMessageIds": [
-      "<928156b8-591a-3308-c027-5189b2bc3959@techpyre.eu>"
+      "<928156b8-591a-3308-c027-5189b2bc3959@techpyre.eu>",
+      "<c27c42a3-8d38-8172-11e9-e57ec6ef9bb4@techpyre.eu>"
     ]
   },
   "audit": {

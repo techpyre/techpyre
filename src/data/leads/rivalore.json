@@ -14,10 +14,11 @@
     "vatNumber": "04835710239",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Rivalore%20Srl",
     "originalLandingUrl": "https://www.rivalore.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8bda6fab-12d3-8366-afe4-24167da12226@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<534ac214-c289-c1ea-79d8-56ae01f4490d@techpyre.eu>",
     "threadMessageIds": [
-      "<8bda6fab-12d3-8366-afe4-24167da12226@techpyre.eu>"
+      "<8bda6fab-12d3-8366-afe4-24167da12226@techpyre.eu>",
+      "<534ac214-c289-c1ea-79d8-56ae01f4490d@techpyre.eu>"
     ]
   },
   "audit": {

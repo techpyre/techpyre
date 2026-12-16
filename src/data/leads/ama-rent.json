@@ -14,10 +14,11 @@
     "vatNumber": "07016450822",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ama%20Rent",
     "originalLandingUrl": "https://ama-rent.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8e1d7407-d4b2-f750-57ad-1ed7f9c0d313@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b707c061-3fd1-093c-15bf-5b0eaf950382@techpyre.eu>",
     "threadMessageIds": [
-      "<8e1d7407-d4b2-f750-57ad-1ed7f9c0d313@techpyre.eu>"
+      "<8e1d7407-d4b2-f750-57ad-1ed7f9c0d313@techpyre.eu>",
+      "<b707c061-3fd1-093c-15bf-5b0eaf950382@techpyre.eu>"
     ]
   },
   "audit": {

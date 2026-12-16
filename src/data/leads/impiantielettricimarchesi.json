@@ -14,7 +14,11 @@
     "vatNumber": "02711370169",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Marchesi%20Pietro",
     "originalLandingUrl": "https://www.impiantielettricimarchesi.com",
-    "status": "NEW"
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<68d9d1a1-7a59-4410-8ad6-9ec86865612e@techpyre.eu>",
+    "threadMessageIds": [
+      "<68d9d1a1-7a59-4410-8ad6-9ec86865612e@techpyre.eu>"
+    ]
   },
   "audit": {
     "originalLcpSeconds": 7.7,

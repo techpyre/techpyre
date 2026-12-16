@@ -14,10 +14,11 @@
     "vatNumber": "01270900283",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=A.T.I.%20DAINESE%20DI%20DAINESE%20ROBERTO",
     "originalLandingUrl": "http://www.atidainese.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4221a9d9-a397-a42a-f629-692f7628b906@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ea971987-ee22-fbab-2fe2-5872192b39d9@techpyre.eu>",
     "threadMessageIds": [
-      "<4221a9d9-a397-a42a-f629-692f7628b906@techpyre.eu>"
+      "<4221a9d9-a397-a42a-f629-692f7628b906@techpyre.eu>",
+      "<ea971987-ee22-fbab-2fe2-5872192b39d9@techpyre.eu>"
     ]
   },
   "audit": {

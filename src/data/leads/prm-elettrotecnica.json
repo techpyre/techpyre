@@ -14,10 +14,11 @@
     "vatNumber": "02381170980",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=P.R.M.%20Elettrotecnica%20S.r.l.",
     "originalLandingUrl": "https://www.prm-elettrotecnica.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1ea709d2-25c5-8824-ecce-b0e1fbd5b2a9@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1b5414ba-5aec-b943-79af-2fd5e1a6425b@techpyre.eu>",
     "threadMessageIds": [
-      "<1ea709d2-25c5-8824-ecce-b0e1fbd5b2a9@techpyre.eu>"
+      "<1ea709d2-25c5-8824-ecce-b0e1fbd5b2a9@techpyre.eu>",
+      "<1b5414ba-5aec-b943-79af-2fd5e1a6425b@techpyre.eu>"
     ]
   },
   "audit": {

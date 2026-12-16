@@ -14,10 +14,11 @@
     "vatNumber": "03289920278",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Idrosanitaria%20Piave%20S.p.A.",
     "originalLandingUrl": "http://www.idrosanitaria.net",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<529738db-70a7-3c8c-0312-e67534b1d568@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<acc78c7c-1704-2ac5-22f9-08d8c39c2e96@techpyre.eu>",
     "threadMessageIds": [
-      "<529738db-70a7-3c8c-0312-e67534b1d568@techpyre.eu>"
+      "<529738db-70a7-3c8c-0312-e67534b1d568@techpyre.eu>",
+      "<acc78c7c-1704-2ac5-22f9-08d8c39c2e96@techpyre.eu>"
     ]
   },
   "audit": {

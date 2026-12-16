@@ -14,10 +14,11 @@
     "vatNumber": "05028290012",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=C.R.C.%20-%20CENTRO%20RICAMBI%20CARRELLI%20-%20S.R.L.",
     "originalLandingUrl": "https://www.crcricambi.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<ca87841b-4773-679f-3470-57aaf146345f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<844a75ca-0c80-084b-1b6f-79adbd744897@techpyre.eu>",
     "threadMessageIds": [
-      "<ca87841b-4773-679f-3470-57aaf146345f@techpyre.eu>"
+      "<ca87841b-4773-679f-3470-57aaf146345f@techpyre.eu>",
+      "<844a75ca-0c80-084b-1b6f-79adbd744897@techpyre.eu>"
     ]
   },
   "audit": {

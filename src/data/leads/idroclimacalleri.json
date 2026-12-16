@@ -14,10 +14,11 @@
     "vatNumber": "01839340047",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=IDROCLIMA%20sas%20di%20Calleri%20Franco%20%26%20C.",
     "originalLandingUrl": "https://www.idroclimacalleri.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8961d728-d9f9-e144-db01-96f02d400a80@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ca7ce7cf-a1b7-02c3-807b-0610c50c40f4@techpyre.eu>",
     "threadMessageIds": [
-      "<8961d728-d9f9-e144-db01-96f02d400a80@techpyre.eu>"
+      "<8961d728-d9f9-e144-db01-96f02d400a80@techpyre.eu>",
+      "<ca7ce7cf-a1b7-02c3-807b-0610c50c40f4@techpyre.eu>"
     ]
   },
   "audit": {

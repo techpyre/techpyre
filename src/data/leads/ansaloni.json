@@ -14,10 +14,11 @@
     "vatNumber": "01532830203",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ansaloni%20Contenitori",
     "originalLandingUrl": "https://www.ansaloni.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<370d97cb-8bdf-dd17-b4bc-c3622a56805e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<15731752-7ecb-2268-b9cd-46e03b704b51@techpyre.eu>",
     "threadMessageIds": [
-      "<370d97cb-8bdf-dd17-b4bc-c3622a56805e@techpyre.eu>"
+      "<370d97cb-8bdf-dd17-b4bc-c3622a56805e@techpyre.eu>",
+      "<15731752-7ecb-2268-b9cd-46e03b704b51@techpyre.eu>"
     ]
   },
   "audit": {

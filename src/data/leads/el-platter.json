@@ -3,9 +3,9 @@
   "archetype": "b2b-authority",
   "meta": {
     "companyName": "Elektro Platter Rene S.a.s",
-    "decisionMakerName": "Titolare Elektro Platter Rene S.a.s",
+    "decisionMakerName": "Direzione Elektro Platter Rene S.a.s",
     "decisionMakerFirstName": null,
-    "decisionMakerRole": null,
+    "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,
     "emailScore": 38,
     "targetEmail": "rene@el-platter.it",
@@ -14,7 +14,11 @@
     "vatNumber": "01509900211",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Elektro%20Platter%20Rene%20S.a.s",
     "originalLandingUrl": "http://el-platter.it",
-    "status": "NEW"
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<4166fc92-d723-0bc0-9819-a9ceb5be6e22@techpyre.eu>",
+    "threadMessageIds": [
+      "<4166fc92-d723-0bc0-9819-a9ceb5be6e22@techpyre.eu>"
+    ]
   },
   "audit": {
     "originalLcpSeconds": 8.2,
@@ -42,7 +46,7 @@
   "content": {
     "badgeTop": "Elektro Platter Rene S.a.s · Ingegneria e Automazione B2B (Renon)",
     "heroHeadline": "Elektro Platter Rene S.a.s: Automazione Industriale e Impianti Tecnologici a Renon",
-    "heroSubheadline": "Elektroanlagen Platter - Ihr Partner für Elektroinstallationen, Smart Home, Beleuchtung &amp; Photovoltaik in Südtirol. Effizient. Innovativ. Persönlich.",
+    "heroSubheadline": "Elektroanlagen Platter - Ihr Partner für Elektroinstallationen, Smart Home, Beleuchtung & Photovoltaik in Südtirol. Effizient. Innovativ. Persönlich.",
     "heroBullets": [
       "Studio elettrico, sviluppo software PLC e cablaggio quadri certificato",
       "Revamping macchinari e interconnessione verso gestionali aziendali MES/ERP",

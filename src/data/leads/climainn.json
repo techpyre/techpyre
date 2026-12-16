@@ -14,10 +14,11 @@
     "vatNumber": "01298720507",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Clima%20Inn",
     "originalLandingUrl": "http://www.climainn.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<cabf8875-f698-8cf0-5f2d-31cc83e5c283@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<cbe544aa-3337-c23d-46c0-7c0ebe91bb01@techpyre.eu>",
     "threadMessageIds": [
-      "<cabf8875-f698-8cf0-5f2d-31cc83e5c283@techpyre.eu>"
+      "<cabf8875-f698-8cf0-5f2d-31cc83e5c283@techpyre.eu>",
+      "<cbe544aa-3337-c23d-46c0-7c0ebe91bb01@techpyre.eu>"
     ]
   },
   "audit": {

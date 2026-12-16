@@ -14,10 +14,11 @@
     "vatNumber": "02965720234",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vega%20Serramenti%20Srl",
     "originalLandingUrl": "http://www.vegaserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0403a211-096e-7f34-5c69-39b682579ba0@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<2fca39d3-80ee-a7e1-b2b4-8bf300bf50a0@techpyre.eu>",
     "threadMessageIds": [
-      "<0403a211-096e-7f34-5c69-39b682579ba0@techpyre.eu>"
+      "<0403a211-096e-7f34-5c69-39b682579ba0@techpyre.eu>",
+      "<2fca39d3-80ee-a7e1-b2b4-8bf300bf50a0@techpyre.eu>"
     ]
   },
   "audit": {
