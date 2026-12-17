@@ -14,10 +14,11 @@
     "vatNumber": "03414560270",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Serramenti%20Design",
     "originalLandingUrl": "http://www.serramentidesign.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<86e39977-1236-2c66-674c-b94d6c32dbf8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<65cc3144-082e-1305-2859-e900c925eae7@techpyre.eu>",
     "threadMessageIds": [
-      "<86e39977-1236-2c66-674c-b94d6c32dbf8@techpyre.eu>"
+      "<86e39977-1236-2c66-674c-b94d6c32dbf8@techpyre.eu>",
+      "<65cc3144-082e-1305-2859-e900c925eae7@techpyre.eu>"
     ]
   },
   "audit": {

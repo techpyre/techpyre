@@ -3,9 +3,9 @@
   "archetype": "local-leadgen",
   "meta": {
     "companyName": "Collegno Tende",
-    "decisionMakerName": "Titolare Collegno Tende",
+    "decisionMakerName": "Direzione Collegno Tende",
     "decisionMakerFirstName": null,
-    "decisionMakerRole": null,
+    "decisionMakerRole": "Direzione Aziendale",
     "isGenericInbox": true,
     "emailScore": 20,
     "targetEmail": "collegnotende@gmail.com",
@@ -14,7 +14,11 @@
     "vatNumber": "11504310019",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Collegno%20Tende",
     "originalLandingUrl": "https://www.collegnotende.it",
-    "status": "NEW"
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<7a47a456-22d7-ac2b-62ab-fc6168e403a5@techpyre.eu>",
+    "threadMessageIds": [
+      "<7a47a456-22d7-ac2b-62ab-fc6168e403a5@techpyre.eu>"
+    ]
   },
   "audit": {
     "originalLcpSeconds": 25.5,

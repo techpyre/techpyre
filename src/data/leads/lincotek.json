@@ -14,10 +14,11 @@
     "vatNumber": "01958460345",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Lincotek%20Equipment%20S.p.A.",
     "originalLandingUrl": "http://lincotek.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2f7d9f02-ce27-10f0-b1b9-57b54507eeb5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<bf5915d7-6e5f-a26b-5f77-286bed74356d@techpyre.eu>",
     "threadMessageIds": [
-      "<2f7d9f02-ce27-10f0-b1b9-57b54507eeb5@techpyre.eu>"
+      "<2f7d9f02-ce27-10f0-b1b9-57b54507eeb5@techpyre.eu>",
+      "<bf5915d7-6e5f-a26b-5f77-286bed74356d@techpyre.eu>"
     ]
   },
   "audit": {

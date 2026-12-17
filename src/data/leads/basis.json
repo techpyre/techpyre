@@ -14,10 +14,11 @@
     "vatNumber": "02260860164",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Basis%20Orologi%20Industriali",
     "originalLandingUrl": "http://www.basis.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0a0d525e-2e09-b1bf-3392-af78c5ac4eb5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d4e8ebc5-22d9-c9ee-b0b4-76fc26956d9c@techpyre.eu>",
     "threadMessageIds": [
-      "<0a0d525e-2e09-b1bf-3392-af78c5ac4eb5@techpyre.eu>"
+      "<0a0d525e-2e09-b1bf-3392-af78c5ac4eb5@techpyre.eu>",
+      "<d4e8ebc5-22d9-c9ee-b0b4-76fc26956d9c@techpyre.eu>"
     ]
   },
   "audit": {

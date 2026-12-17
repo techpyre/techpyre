@@ -14,11 +14,12 @@
     "vatNumber": "03482740135",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=S.I.SE.CO.",
     "originalLandingUrl": "http://www.sisecosrl.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<f3a989bc-09a8-1810-3e33-35ba3e9a8355@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<e252a2c7-db14-055c-f3bd-7bbbbdfbfe79@techpyre.eu>",
     "threadMessageIds": [
       "<d1ac769a-5576-a48c-10a7-a82265d049b1@techpyre.eu>",
-      "<f3a989bc-09a8-1810-3e33-35ba3e9a8355@techpyre.eu>"
+      "<f3a989bc-09a8-1810-3e33-35ba3e9a8355@techpyre.eu>",
+      "<e252a2c7-db14-055c-f3bd-7bbbbdfbfe79@techpyre.eu>"
     ]
   },
   "audit": {

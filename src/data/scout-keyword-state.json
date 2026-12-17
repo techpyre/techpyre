@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:41:29.480Z",
+  "updatedAt": "2026-12-17T08:29:39.454Z",
   "keywords": {
     "serramenti legno alluminio bergamo": {
       "lastRunAt": "2026-12-02T08:47:30.802Z",
@@ -162,8 +162,8 @@
       "emptyStreak": 0
     },
     "compressori industriali vicenza": {
-      "lastRunAt": "2026-12-07T14:53:27.208Z",
-      "discoveredCount": 8,
+      "lastRunAt": "2026-12-17T08:20:45.504Z",
+      "discoveredCount": 6,
       "emptyStreak": 0
     },
     "persiane oscuranti alluminio verona": {
@@ -697,7 +697,7 @@
       "emptyStreak": 1
     },
     "vetrate panoramiche torino": {
-      "lastRunAt": "2026-12-16T08:40:04.732Z",
+      "lastRunAt": "2026-12-17T08:13:11.362Z",
       "discoveredCount": 1,
       "emptyStreak": 0
     },
@@ -707,7 +707,87 @@
       "emptyStreak": 0
     },
     "tende da sole motorizzate torino": {
-      "lastRunAt": "2026-12-16T08:41:29.480Z",
+      "lastRunAt": "2026-12-17T08:13:37.041Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "climatizzazione industriale bologna": {
+      "lastRunAt": "2026-12-17T08:14:23.842Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "serramenti legno alluminio torino": {
+      "lastRunAt": "2026-12-17T08:15:45.537Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "noleggio carrelli elevatori reggio emilia": {
+      "lastRunAt": "2026-12-17T08:16:31.601Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "porte blindate showroom torino": {
+      "lastRunAt": "2026-12-17T08:17:18.522Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "installazione condizionatori bologna": {
+      "lastRunAt": "2026-12-17T08:17:56.702Z",
+      "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "portoni sezionali torino": {
+      "lastRunAt": "2026-12-17T08:18:58.943Z",
+      "discoveredCount": 3,
+      "emptyStreak": 0
+    },
+    "facciate continue alluminio torino": {
+      "lastRunAt": "2026-12-17T08:22:15.553Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "scaffalature industriali reggio emilia": {
+      "lastRunAt": "2026-12-17T08:22:59.245Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "persiane oscuranti alluminio torino": {
+      "lastRunAt": "2026-12-17T08:23:20.823Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "efficientamento energetico aziende bologna": {
+      "lastRunAt": "2026-12-17T08:24:28.943Z",
+      "discoveredCount": 4,
+      "emptyStreak": 0
+    },
+    "serramenti pvc showroom torino": {
+      "lastRunAt": "2026-12-17T08:25:37.101Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "robotica industriale milano": {
+      "lastRunAt": "2026-12-17T08:26:49.433Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "infissi alluminio torino": {
+      "lastRunAt": "2026-12-17T08:27:44.749Z",
+      "discoveredCount": 2,
+      "emptyStreak": 0
+    },
+    "pergole bioclimatiche torino": {
+      "lastRunAt": "2026-12-17T08:28:24.445Z",
+      "discoveredCount": 1,
+      "emptyStreak": 0
+    },
+    "impianti fotovoltaici aziendali bologna": {
+      "lastRunAt": "2026-12-17T08:29:05.011Z",
+      "discoveredCount": 0,
+      "emptyStreak": 1
+    },
+    "tende da sole motorizzate cuneo": {
+      "lastRunAt": "2026-12-17T08:29:39.454Z",
       "discoveredCount": 3,
       "emptyStreak": 0
     }

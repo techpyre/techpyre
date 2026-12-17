@@ -14,10 +14,11 @@
     "vatNumber": "00685150351",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=B%26B%20injection%20moulding",
     "originalLandingUrl": "https://bebmoulding.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<7e3e49e0-5a9e-412b-9847-70e9abe1d476@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d06a5975-9a75-ed08-1842-065dcb04103e@techpyre.eu>",
     "threadMessageIds": [
-      "<7e3e49e0-5a9e-412b-9847-70e9abe1d476@techpyre.eu>"
+      "<7e3e49e0-5a9e-412b-9847-70e9abe1d476@techpyre.eu>",
+      "<d06a5975-9a75-ed08-1842-065dcb04103e@techpyre.eu>"
     ]
   },
   "audit": {

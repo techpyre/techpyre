@@ -14,10 +14,11 @@
     "vatNumber": "04591110657",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ceramiche%20Grimaldi%20S.r.l.",
     "originalLandingUrl": "http://www.ceramichegrimaldi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<644cc269-0675-812a-99d4-9ea32f7bd3c8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f600320f-e929-a12c-583b-ee43e4f3af52@techpyre.eu>",
     "threadMessageIds": [
-      "<644cc269-0675-812a-99d4-9ea32f7bd3c8@techpyre.eu>"
+      "<644cc269-0675-812a-99d4-9ea32f7bd3c8@techpyre.eu>",
+      "<f600320f-e929-a12c-583b-ee43e4f3af52@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "01699720247",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=B.Z.%20Srl.",
     "originalLandingUrl": "http://www.bz-srl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<51046276-de2b-db2e-b598-c544ae5b3c56@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b64a1c7f-86a5-138d-28bd-ee74b01d61eb@techpyre.eu>",
     "threadMessageIds": [
-      "<51046276-de2b-db2e-b598-c544ae5b3c56@techpyre.eu>"
+      "<51046276-de2b-db2e-b598-c544ae5b3c56@techpyre.eu>",
+      "<b64a1c7f-86a5-138d-28bd-ee74b01d61eb@techpyre.eu>"
     ]
   },
   "audit": {

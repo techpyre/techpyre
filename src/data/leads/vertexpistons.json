@@ -14,10 +14,11 @@
     "vatNumber": "02335970352",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Vertex",
     "originalLandingUrl": "http://www.vertexpistons.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<cfcdeda0-3252-e6a6-41c4-1c97d8160e69@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<74cb273d-143e-2cf2-358a-3e113afcaf9f@techpyre.eu>",
     "threadMessageIds": [
-      "<cfcdeda0-3252-e6a6-41c4-1c97d8160e69@techpyre.eu>"
+      "<cfcdeda0-3252-e6a6-41c4-1c97d8160e69@techpyre.eu>",
+      "<74cb273d-143e-2cf2-358a-3e113afcaf9f@techpyre.eu>"
     ]
   },
   "audit": {

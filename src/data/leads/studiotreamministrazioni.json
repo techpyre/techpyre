@@ -14,10 +14,11 @@
     "vatNumber": "06384330012",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=STUDIO%20TRE%20S.A.S.%20DI%20SOSSO%20MARCO%20%26%20C.",
     "originalLandingUrl": "http://www.studiotreamministrazioni.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2a67b5fd-c280-9e0e-eb74-50d11e0389b3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<86b0e5fc-a659-86fc-1dbe-b9c119820ba3@techpyre.eu>",
     "threadMessageIds": [
-      "<2a67b5fd-c280-9e0e-eb74-50d11e0389b3@techpyre.eu>"
+      "<2a67b5fd-c280-9e0e-eb74-50d11e0389b3@techpyre.eu>",
+      "<86b0e5fc-a659-86fc-1dbe-b9c119820ba3@techpyre.eu>"
     ]
   },
   "audit": {

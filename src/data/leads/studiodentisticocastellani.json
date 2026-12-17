@@ -14,10 +14,11 @@
     "vatNumber": "03459220236",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Castellani%20Dr.%20Stefano%20Studio%20Dentistico",
     "originalLandingUrl": "http://www.studiodentisticocastellani.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<97d8602d-61c7-ab4d-0e54-7e64b08590c1@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<6b46aad5-5b93-d3d0-a130-ee2a02a1e528@techpyre.eu>",
     "threadMessageIds": [
-      "<97d8602d-61c7-ab4d-0e54-7e64b08590c1@techpyre.eu>"
+      "<97d8602d-61c7-ab4d-0e54-7e64b08590c1@techpyre.eu>",
+      "<6b46aad5-5b93-d3d0-a130-ee2a02a1e528@techpyre.eu>"
     ]
   },
   "audit": {

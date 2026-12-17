@@ -14,10 +14,11 @@
     "vatNumber": "07065850484",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Beco%20Costruzioni%20srl",
     "originalLandingUrl": "https://www.becocostruzioni.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d2902169-9e83-0ae8-2ccd-28a8ecd0da73@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<dff65404-0c2b-544c-ab03-9805c4f671c6@techpyre.eu>",
     "threadMessageIds": [
-      "<d2902169-9e83-0ae8-2ccd-28a8ecd0da73@techpyre.eu>"
+      "<d2902169-9e83-0ae8-2ccd-28a8ecd0da73@techpyre.eu>",
+      "<dff65404-0c2b-544c-ab03-9805c4f671c6@techpyre.eu>"
     ]
   },
   "audit": {

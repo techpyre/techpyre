@@ -14,10 +14,11 @@
     "vatNumber": "00925710964",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Gpm%20Tregi",
     "originalLandingUrl": "http://www.gpmcarrelli.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f62e7d06-b415-d7f0-6b0d-1c61e1494385@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<be4dbbe6-d8d8-ceb3-8f65-67e00a7e22f6@techpyre.eu>",
     "threadMessageIds": [
-      "<f62e7d06-b415-d7f0-6b0d-1c61e1494385@techpyre.eu>"
+      "<f62e7d06-b415-d7f0-6b0d-1c61e1494385@techpyre.eu>",
+      "<be4dbbe6-d8d8-ceb3-8f65-67e00a7e22f6@techpyre.eu>"
     ]
   },
   "audit": {

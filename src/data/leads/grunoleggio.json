@@ -14,10 +14,11 @@
     "vatNumber": "00097950331",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Razza%20Noleggi",
     "originalLandingUrl": "https://www.grunoleggio.net",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<4c00560d-68b2-06f6-9ea2-82324f82cb3a@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ea04b540-4faa-1b4a-2bff-e8087f418060@techpyre.eu>",
     "threadMessageIds": [
-      "<4c00560d-68b2-06f6-9ea2-82324f82cb3a@techpyre.eu>"
+      "<4c00560d-68b2-06f6-9ea2-82324f82cb3a@techpyre.eu>",
+      "<ea04b540-4faa-1b4a-2bff-e8087f418060@techpyre.eu>"
     ]
   },
   "audit": {

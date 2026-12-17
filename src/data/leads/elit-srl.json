@@ -14,10 +14,11 @@
     "vatNumber": "01663860888",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=EL.IT%20SRL",
     "originalLandingUrl": "https://elit-srl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<9e97d77f-41f3-5f59-2ff7-11b7809d9f8e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<675ac589-6c7c-51f8-59ae-b4b24689503f@techpyre.eu>",
     "threadMessageIds": [
-      "<9e97d77f-41f3-5f59-2ff7-11b7809d9f8e@techpyre.eu>"
+      "<9e97d77f-41f3-5f59-2ff7-11b7809d9f8e@techpyre.eu>",
+      "<675ac589-6c7c-51f8-59ae-b4b24689503f@techpyre.eu>"
     ]
   },
   "audit": {

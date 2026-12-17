@@ -14,10 +14,11 @@
     "vatNumber": "05368920723",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Elettrotecnica%20Iurino",
     "originalLandingUrl": "https://www.elettrotecnicaiurino.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<c6194e2d-7165-d838-a2f9-ba361d5650e8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<78449b86-50cf-cdb1-e6f2-e3fc7cfb865d@techpyre.eu>",
     "threadMessageIds": [
-      "<c6194e2d-7165-d838-a2f9-ba361d5650e8@techpyre.eu>"
+      "<c6194e2d-7165-d838-a2f9-ba361d5650e8@techpyre.eu>",
+      "<78449b86-50cf-cdb1-e6f2-e3fc7cfb865d@techpyre.eu>"
     ]
   },
   "audit": {

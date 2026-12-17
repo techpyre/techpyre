@@ -14,10 +14,11 @@
     "vatNumber": "08571580011",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Metalsistem%20Piemonte",
     "originalLandingUrl": "https://metalsistempiemonte.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<0787c2bd-6819-7d9c-2755-24f9e68046c5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<fd4438bc-ed66-8a32-8356-2f8cc348600f@techpyre.eu>",
     "threadMessageIds": [
-      "<0787c2bd-6819-7d9c-2755-24f9e68046c5@techpyre.eu>"
+      "<0787c2bd-6819-7d9c-2755-24f9e68046c5@techpyre.eu>",
+      "<fd4438bc-ed66-8a32-8356-2f8cc348600f@techpyre.eu>"
     ]
   },
   "audit": {

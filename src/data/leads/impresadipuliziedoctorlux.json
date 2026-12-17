@@ -14,10 +14,11 @@
     "vatNumber": "01541670335",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Doctor%20Lux",
     "originalLandingUrl": "https://impresadipuliziedoctorlux.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<df3a91ab-c541-0349-4ab0-728dd0096e8e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5276e2cd-5035-0a28-ff0b-9d2bf44553f6@techpyre.eu>",
     "threadMessageIds": [
-      "<df3a91ab-c541-0349-4ab0-728dd0096e8e@techpyre.eu>"
+      "<df3a91ab-c541-0349-4ab0-728dd0096e8e@techpyre.eu>",
+      "<5276e2cd-5035-0a28-ff0b-9d2bf44553f6@techpyre.eu>"
     ]
   },
   "audit": {

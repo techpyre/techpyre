@@ -14,10 +14,11 @@
     "vatNumber": "02015860394",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Filippi%20Impianti%20di%20Filippi%20Andrea",
     "originalLandingUrl": "https://www.filippiimpianti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<75d843aa-32d1-bb0a-9bbe-28023eab598c@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5920147a-b6c3-5d0b-2628-92bacbf1ea24@techpyre.eu>",
     "threadMessageIds": [
-      "<75d843aa-32d1-bb0a-9bbe-28023eab598c@techpyre.eu>"
+      "<75d843aa-32d1-bb0a-9bbe-28023eab598c@techpyre.eu>",
+      "<5920147a-b6c3-5d0b-2628-92bacbf1ea24@techpyre.eu>"
     ]
   },
   "audit": {

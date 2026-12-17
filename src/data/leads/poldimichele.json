@@ -14,10 +14,11 @@
     "vatNumber": "01302230352",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Poldi%20Michele",
     "originalLandingUrl": "http://www.poldimichele.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<b3e8bc38-4e22-8590-48e3-3b108ad173a8@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<3c624815-59a6-8b5c-c8d7-cad1bb9c3303@techpyre.eu>",
     "threadMessageIds": [
-      "<b3e8bc38-4e22-8590-48e3-3b108ad173a8@techpyre.eu>"
+      "<b3e8bc38-4e22-8590-48e3-3b108ad173a8@techpyre.eu>",
+      "<3c624815-59a6-8b5c-c8d7-cad1bb9c3303@techpyre.eu>"
     ]
   },
   "audit": {

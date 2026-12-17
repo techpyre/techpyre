@@ -14,10 +14,11 @@
     "vatNumber": "01514940350",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Campana%20Mirco%20e%20Figli",
     "originalLandingUrl": "https://www.campanamirco.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f3ec792f-97de-268f-466b-f4e2a8df5ec4@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<5263abfc-0b55-fb24-14eb-8f9dce472c75@techpyre.eu>",
     "threadMessageIds": [
-      "<f3ec792f-97de-268f-466b-f4e2a8df5ec4@techpyre.eu>"
+      "<f3ec792f-97de-268f-466b-f4e2a8df5ec4@techpyre.eu>",
+      "<5263abfc-0b55-fb24-14eb-8f9dce472c75@techpyre.eu>"
     ]
   },
   "audit": {

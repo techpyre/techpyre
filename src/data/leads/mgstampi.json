@@ -14,10 +14,11 @@
     "vatNumber": "01560650358",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Cava.Mg%20S.r.l",
     "originalLandingUrl": "http://www.mgstampi.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<428dcaff-3e3f-b4ae-72c1-9b652fec9981@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<485fdc66-fe19-952c-6735-aa22af66b59a@techpyre.eu>",
     "threadMessageIds": [
-      "<428dcaff-3e3f-b4ae-72c1-9b652fec9981@techpyre.eu>"
+      "<428dcaff-3e3f-b4ae-72c1-9b652fec9981@techpyre.eu>",
+      "<485fdc66-fe19-952c-6735-aa22af66b59a@techpyre.eu>"
     ]
   },
   "audit": {

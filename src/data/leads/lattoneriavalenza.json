@@ -14,11 +14,12 @@
     "vatNumber": "04157090962",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=VALENZA%20SIMONE",
     "originalLandingUrl": "http://www.lattoneriavalenza.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<a5208fbc-f888-e4e7-2e87-00b94bbe265f@techpyre.eu>",
     "threadMessageIds": [
       "<a5208fbc-f888-e4e7-2e87-00b94bbe265f@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Wed, 16 Dec 2026 09:27:42 +0100) su info@lattoneriavalenza.it."
   },
   "audit": {
     "originalLcpSeconds": 9.2,

@@ -14,10 +14,11 @@
     "vatNumber": "01991130509",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Nobili%20Impianti%20Termoidraulica",
     "originalLandingUrl": "https://www.nobiliimpianti.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d0394fb4-4ee6-05f6-9929-f3ddc2579215@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<196dd0db-4db5-9ff5-891a-5078944ee478@techpyre.eu>",
     "threadMessageIds": [
-      "<d0394fb4-4ee6-05f6-9929-f3ddc2579215@techpyre.eu>"
+      "<d0394fb4-4ee6-05f6-9929-f3ddc2579215@techpyre.eu>",
+      "<196dd0db-4db5-9ff5-891a-5078944ee478@techpyre.eu>"
     ]
   },
   "audit": {

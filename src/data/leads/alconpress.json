@@ -14,10 +14,11 @@
     "vatNumber": "03997740240",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=AL.CON.PRESS.%20S.r.l.%20con%20unico%20socio",
     "originalLandingUrl": "http://www.alconpress.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1f51b605-390e-9325-e068-d92c75f451a5@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<1175c258-2ec8-abd3-e959-6c65852a67e0@techpyre.eu>",
     "threadMessageIds": [
-      "<1f51b605-390e-9325-e068-d92c75f451a5@techpyre.eu>"
+      "<1f51b605-390e-9325-e068-d92c75f451a5@techpyre.eu>",
+      "<1175c258-2ec8-abd3-e959-6c65852a67e0@techpyre.eu>"
     ]
   },
   "audit": {

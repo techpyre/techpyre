@@ -14,11 +14,12 @@
     "vatNumber": "01041090455",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Ascensori%20Servizi%20Mecherini",
     "originalLandingUrl": "https://www.ascensoriservizimecherini.it",
-    "status": "CONTACTED_STEP_2",
-    "lastSentMessageId": "<8567714d-084d-be6a-ed46-41577ca2f0de@techpyre.eu>",
+    "status": "CONTACTED_STEP_3",
+    "lastSentMessageId": "<5ea4b53d-63d6-d504-fed5-1ce2559fdac7@techpyre.eu>",
     "threadMessageIds": [
       "<d83811eb-a8bf-7d0e-ce64-cc523284914a@techpyre.eu>",
-      "<8567714d-084d-be6a-ed46-41577ca2f0de@techpyre.eu>"
+      "<8567714d-084d-be6a-ed46-41577ca2f0de@techpyre.eu>",
+      "<5ea4b53d-63d6-d504-fed5-1ce2559fdac7@techpyre.eu>"
     ]
   },
   "audit": {
