@@ -14,10 +14,11 @@
     "vatNumber": "02147330308",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=B.L.%20Metal%20Design%20snc",
     "originalLandingUrl": "http://www.blmetaldesign.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2fba9289-e575-be61-17c2-db61902d2d45@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<e7c5d5da-572f-e42f-c0d6-562602d03f11@techpyre.eu>",
     "threadMessageIds": [
-      "<2fba9289-e575-be61-17c2-db61902d2d45@techpyre.eu>"
+      "<2fba9289-e575-be61-17c2-db61902d2d45@techpyre.eu>",
+      "<e7c5d5da-572f-e42f-c0d6-562602d03f11@techpyre.eu>"
     ]
   },
   "audit": {

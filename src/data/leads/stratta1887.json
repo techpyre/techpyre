@@ -14,11 +14,12 @@
     "vatNumber": "07051030018",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Stratta%20Luigi",
     "originalLandingUrl": "https://www.stratta1887.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<5e6561e7-b62c-8091-475b-cc5c528cf4a1@techpyre.eu>",
     "threadMessageIds": [
       "<5e6561e7-b62c-8091-475b-cc5c528cf4a1@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Thu, 17 Dec 2026 09:19:36 +0100) su info@stratta1887.it."
   },
   "audit": {
     "originalLcpSeconds": 7.1,

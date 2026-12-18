@@ -14,10 +14,11 @@
     "vatNumber": "00158430306",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=CASANOVA%20E%20DEL%20FABBRO%20SERRAMENTI%20IN%20LEGNO",
     "originalLandingUrl": "http://www.casanovaedelfabbro.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<57f041ba-b3d2-d683-6fd1-6854d2b03da1@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<99c33ecf-7f7d-f822-5270-6d249922e105@techpyre.eu>",
     "threadMessageIds": [
-      "<57f041ba-b3d2-d683-6fd1-6854d2b03da1@techpyre.eu>"
+      "<57f041ba-b3d2-d683-6fd1-6854d2b03da1@techpyre.eu>",
+      "<99c33ecf-7f7d-f822-5270-6d249922e105@techpyre.eu>"
     ]
   },
   "audit": {

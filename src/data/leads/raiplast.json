@@ -14,10 +14,11 @@
     "vatNumber": "00885030262",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Raiplast%20S.r.l.",
     "originalLandingUrl": "http://www.raiplast.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<3bc5103e-991b-f43d-12cd-cfd50efeb798@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<57fd3a11-d9f9-a222-7740-27950ba4703c@techpyre.eu>",
     "threadMessageIds": [
-      "<3bc5103e-991b-f43d-12cd-cfd50efeb798@techpyre.eu>"
+      "<3bc5103e-991b-f43d-12cd-cfd50efeb798@techpyre.eu>",
+      "<57fd3a11-d9f9-a222-7740-27950ba4703c@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "00806980132",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Erretiplast",
     "originalLandingUrl": "http://www.erretiplast.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<8eed1ae1-ff0f-1aeb-53ea-1091c0e626c3@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<82386c0e-1fc5-f1f6-2cc2-9db1bc3d4b9f@techpyre.eu>",
     "threadMessageIds": [
-      "<8eed1ae1-ff0f-1aeb-53ea-1091c0e626c3@techpyre.eu>"
+      "<8eed1ae1-ff0f-1aeb-53ea-1091c0e626c3@techpyre.eu>",
+      "<82386c0e-1fc5-f1f6-2cc2-9db1bc3d4b9f@techpyre.eu>"
     ]
   },
   "audit": {

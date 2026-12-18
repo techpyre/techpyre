@@ -14,10 +14,11 @@
     "vatNumber": "07675090158",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Agenzia%20Arena%20snc",
     "originalLandingUrl": "http://www.agenziarena.net",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<1751330f-6ccb-76ad-527c-92aa29f37d60@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<859e8ee8-8827-bb9b-50a5-55699b78066c@techpyre.eu>",
     "threadMessageIds": [
-      "<1751330f-6ccb-76ad-527c-92aa29f37d60@techpyre.eu>"
+      "<1751330f-6ccb-76ad-527c-92aa29f37d60@techpyre.eu>",
+      "<859e8ee8-8827-bb9b-50a5-55699b78066c@techpyre.eu>"
     ]
   },
   "audit": {

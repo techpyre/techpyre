@@ -14,10 +14,11 @@
     "vatNumber": "00676100308",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Alfa%20Serramenti",
     "originalLandingUrl": "http://www.alfaserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f773840c-0af3-9d29-c32f-778ed2483f9b@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<8054404e-9344-3905-3693-f45a0181968e@techpyre.eu>",
     "threadMessageIds": [
-      "<f773840c-0af3-9d29-c32f-778ed2483f9b@techpyre.eu>"
+      "<f773840c-0af3-9d29-c32f-778ed2483f9b@techpyre.eu>",
+      "<8054404e-9344-3905-3693-f45a0181968e@techpyre.eu>"
     ]
   },
   "audit": {

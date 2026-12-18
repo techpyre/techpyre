@@ -14,10 +14,11 @@
     "vatNumber": "01223540939",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Officine%20Ongaro",
     "originalLandingUrl": "http://www.ongaroserramenti.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<2bf315df-13ed-b6f6-d65a-4cab3868d061@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b4d172d1-fcb3-6389-ee1f-520bfb6c06bf@techpyre.eu>",
     "threadMessageIds": [
-      "<2bf315df-13ed-b6f6-d65a-4cab3868d061@techpyre.eu>"
+      "<2bf315df-13ed-b6f6-d65a-4cab3868d061@techpyre.eu>",
+      "<b4d172d1-fcb3-6389-ee1f-520bfb6c06bf@techpyre.eu>"
     ]
   },
   "audit": {

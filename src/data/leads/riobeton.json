@@ -1,0 +1,151 @@
+{
+  "slug": "riobeton",
+  "archetype": "local-leadgen",
+  "meta": {
+    "companyName": "Frantoio Fondovalle Srl",
+    "decisionMakerName": "Direzione Frantoio Fondovalle Srl",
+    "decisionMakerFirstName": null,
+    "decisionMakerRole": "Direzione Aziendale",
+    "isGenericInbox": true,
+    "emailScore": 35,
+    "targetEmail": "info@riobeton.it",
+    "phone": "+39 059 703244",
+    "city": "Marzaglia",
+    "vatNumber": "00795690361",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Frantoio%20Fondovalle%20Srl",
+    "originalLandingUrl": "https://www.riobeton.it",
+    "status": "CONTACTED_STEP_1",
+    "lastSentMessageId": "<f1850dc9-9710-6368-1bc8-665291005d67@techpyre.eu>",
+    "threadMessageIds": [
+      "<f1850dc9-9710-6368-1bc8-665291005d67@techpyre.eu>"
+    ]
+  },
+  "audit": {
+    "originalLcpSeconds": 12.1,
+    "mobileScore": 15,
+    "renderBlockingCount": 49,
+    "runsAds": false,
+    "detectedTrackingSignals": [
+      "Google Tag Manager (Analytics)"
+    ],
+    "threeCriticalFlaws": [
+      "Perdita di richieste di preventivo su mobile: caricamento di 12.1s (49 risorse bloccanti) che spinge i visitatori da smartphone ad abbandonare la pagina prima di contattare l'ufficio commerciale.",
+      "Assenza di pre-qualifica automatica: il sito non filtra le richieste per tipologia di intervento, budget o tempistiche prima di inviarle ai referenti tecnici di Frantoio Fondovalle Srl.",
+      "Colli di bottiglia commerciali: le richieste arrivano come semplici email isolate senza instradamento automatico e senza tracciamento strutturato della trattativa."
+    ],
+    "activeAdHeadline": "Oltre 50 anni di esperienza al servizio dell’edilizia.",
+    "activeAdCopySummary": "Rio Beton S.p.A . è una realtà consolidata e un punto di riferimento nel settore dei materiali per l'edilizia e le infrastrutture, specializ..."
+  },
+  "theme": {
+    "primaryHex": "#1E3A8A",
+    "accentHex": "#2563EB",
+    "darkBgHex": "#0B1E36",
+    "borderRadius": "12px",
+    "headerBgMode": "light",
+    "headerBgHex": "#FFFFFF",
+    "logoBrightness": "dark"
+  },
+  "content": {
+    "badgeTop": "Frantoio Fondovalle Srl · Sicurezza e Protezione (Marzaglia)",
+    "heroHeadline": "Oltre 50 anni di esperienza al servizio dell’edilizia.",
+    "heroSubheadline": "Rio Beton S.p.A . è una realtà consolidata e un punto di riferimento nel settore dei materiali per l'edilizia e le infrastrutture, specializzata nella produzione e fornitura di calcestruzzo fresco preconfeziona",
+    "heroBullets": [
+      "Interventi tempestivi a domicilio con tecnici qualificati sul territorio",
+      "Sistemi di sicurezza e serrature certificate antiscasso di ultima generazione",
+      "Preventivo chiaro prima dell'uscita e garanzia diretta sui componenti"
+    ],
+    "ctaButtonText": "Calcola il Tuo Preventivo Rapido",
+    "trustMicrocopy": "Richiesta gratuita e senza impegno · Risposta rapida dal nostro ufficio tecnico",
+    "logoLocalPath": "/leads/riobeton/logo.png",
+    "heroImageLocalPath": "/leads/riobeton/hero.jpg",
+    "heroImageCaption": "Frantoio Fondovalle Srl · Sede operativa e realizzazioni (Marzaglia)",
+    "quiz": {
+      "question1": {
+        "title": "Di quale intervento di sicurezza hai bisogno?",
+        "options": [
+          "Installazione sistema antifurto o videosorveglianza",
+          "Sostituzione serratura europea o porta blindata",
+          "Assistenza tecnica urgente su porte e serrature"
+        ]
+      },
+      "question2": {
+        "title": "Dove va eseguito l'intervento?",
+        "options": [
+          "Appartamento o abitazione indipendente",
+          "Ufficio, negozio o studio professionale",
+          "Condominio o autorimessa"
+        ]
+      },
+      "finalStepTitle": "Richiesta registrata. Inserisci i tuoi recapiti per un contatto rapido dal tecnico:"
+    },
+    "valueProps": [
+      {
+        "title": "Analisi Punti Critici e Consulenza Diretta",
+        "description": "Verifichiamo accessi, serramenti e vulnerabilita dell'immobile a Marzaglia proponendo solo le protezioni realmente utili.",
+        "metric": "Sopralluogo Rapido"
+      },
+      {
+        "title": "Componenti Certificati Alta Sicurezza",
+        "description": "Frantoio Fondovalle Srl installa dispositivi affidabili per proteggere la tua famiglia e i tuoi beni senza falsi allarmi.",
+        "metric": "Alta Affidabilita"
+      },
+      {
+        "title": "Assistenza Diretta H24 sul Territorio",
+        "description": "Un referente locale reale sempre reperibile per configurazioni, manutenzioni e urgenze.",
+        "metric": "Pronto Intervento"
+      }
+    ],
+    "socialProof": {
+      "mainStatValue": "98%",
+      "mainStatLabel": "Interventi risolti alla prima uscita con garanzia scritta",
+      "reviewsSummary": "4.9/5 da famiglie e attivita a Marzaglia",
+      "testimonials": [
+        {
+          "name": "Roberto T.",
+          "location": "Marzaglia",
+          "quote": "Intervenuti in giornata per l'aggiornamento delle serrature. Lavoro pulito, veloce e prezzo assolutamente corretto.",
+          "roleOrContext": "Sicurezza abitazione"
+        },
+        {
+          "name": "Giulia N.",
+          "location": "Marzaglia e provincia",
+          "quote": "Sistema di allarme semplice da usare da smartphone e installato senza cavi a vista. Consigliatissimi.",
+          "roleOrContext": "Impianto antintrusione"
+        }
+      ]
+    }
+  },
+  "outreach": {
+    "emailSubject": "Alla c.a. Direzione Frantoio Fondovalle Srl - lentezza da smartphone (12.1s) e filtro richieste preventivo",
+    "emailPlainTextBody": "Buongiorno,\n\nda una verifica sul sito di Frantoio Fondovalle Srl, aprendolo da smartphone passano 12.1 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Frantoio Fondovalle Srl una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+    "followUpWithLinkBody": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Frantoio Fondovalle Srl, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/riobeton\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+    "step1FirstTouch": {
+      "dayOffset": 1,
+      "subject": "Alla c.a. Direzione Frantoio Fondovalle Srl - lentezza da smartphone (12.1s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nda una verifica sul sito di Frantoio Fondovalle Srl, aprendolo da smartphone passano 12.1 secondi prima che la pagina sia utilizzabile, frenando le richieste di preventivo di chi vi cerca da mobile.\n\nAbbiamo gia preparato per Frantoio Fondovalle Srl una bozza su misura che si apre in 0.3 secondi da telefono e filtra in automatico le richieste di preventivo.\n\nVi fa piacere se vi giro qui sotto il link di prova cosi la testate direttamente dal vostro smartphone senza impegno?\n\nRiccardo Granza - TechPyre Studio\nTel/WhatsApp: +39 379 115 9352\nriccardo.granza@techpyre.eu",
+      "inThread": false,
+      "requiresFollowUpCall": false
+    },
+    "step2FollowUpLink": {
+      "dayOffset": 4,
+      "subject": "Re: Alla c.a. Direzione Frantoio Fondovalle Srl - lentezza da smartphone (12.1s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nvi lascio qui sotto il link della bozza da 0.3 secondi preparata per Frantoio Fondovalle Srl, con simulatore di pre-qualifica richieste integrato in pagina:\n\nhttps://www.techpyre.eu/demo/riobeton\n\nPotete provarla direttamente dal telefono: se l'impostazione vi piace, scrivetemi pure su WhatsApp (o in risposta a questa email) per vedere come adattarla al vostro flusso commerciale.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu\n\nNota: la demo è una bozza privata visibile solo da questo link (non indicizzata su Google), creata su misura a solo scopo dimostrativo (art. 21 D.Lgs. 30/2005; Reg. UE 2016/679). Rimozione immediata su richiesta.",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step3ValueDropAndCallTrigger": {
+      "dayOffset": 8,
+      "subject": "Re: Alla c.a. Direzione Frantoio Fondovalle Srl - lentezza da smartphone (12.1s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nOltre ad azzerare i 12.1 secondi di attesa su mobile, il simulatore filtra le richieste fuori target prima di inviarle su WhatsApp o al vostro CRM.\n\nPer non disturbarvi con chiamate a freddo, se mi mandate anche solo un veloce messaggio su WhatsApp al +39 379 115 9352 (o rispondete qui sotto) vi giro subito in chat i dettagli per Frantoio Fondovalle Srl.\n\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    },
+    "step4Breakup": {
+      "dayOffset": 13,
+      "subject": "Re: Alla c.a. Direzione Frantoio Fondovalle Srl - lentezza da smartphone (12.1s) e filtro richieste preventivo",
+      "body": "Buongiorno,\n\nimmagino che ottimizzare i tempi mobile e la qualifica contatti di Frantoio Fondovalle Srl non sia una priorita in questo trimestre.\n\nVi lascio comunque attiva la demo (https://www.techpyre.eu/demo/riobeton) ancora per qualche giorno se voleste darci un'occhiata in futuro. Resto a disposizione su WhatsApp o via email se le priorita dovessero cambiare.\n\nUn cordiale saluto e buon lavoro,\nRiccardo Granza - TechPyre Studio\nWhatsApp/Tel: +39 379 115 9352\nriccardo.granza@techpyre.eu\nhttps://www.techpyre.eu",
+      "inThread": true,
+      "requiresFollowUpCall": false
+    }
+  }
+}

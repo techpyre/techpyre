@@ -14,10 +14,11 @@
     "vatNumber": "02551110303",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Giaiotti%20Falegnameria",
     "originalLandingUrl": "https://www.giaiottisrl.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<542f9f53-88e2-335b-0943-a198d828d6ac@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<87156484-d768-a411-1e36-d95dfab4b47c@techpyre.eu>",
     "threadMessageIds": [
-      "<542f9f53-88e2-335b-0943-a198d828d6ac@techpyre.eu>"
+      "<542f9f53-88e2-335b-0943-a198d828d6ac@techpyre.eu>",
+      "<87156484-d768-a411-1e36-d95dfab4b47c@techpyre.eu>"
     ]
   },
   "audit": {

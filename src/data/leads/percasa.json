@@ -14,10 +14,11 @@
     "vatNumber": "02106970300",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Percasa%20Serramenti%20ed%20Infissi",
     "originalLandingUrl": "http://www.percasa.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<822af154-6dde-3cfb-c5e2-95f32683e68f@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<0c34ff3b-4140-8bfb-133b-c5d7321c9e68@techpyre.eu>",
     "threadMessageIds": [
-      "<822af154-6dde-3cfb-c5e2-95f32683e68f@techpyre.eu>"
+      "<822af154-6dde-3cfb-c5e2-95f32683e68f@techpyre.eu>",
+      "<0c34ff3b-4140-8bfb-133b-c5d7321c9e68@techpyre.eu>"
     ]
   },
   "audit": {

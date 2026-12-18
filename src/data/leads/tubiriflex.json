@@ -14,10 +14,11 @@
     "vatNumber": "04433460245",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Tubiriflex%20Sas",
     "originalLandingUrl": "https://tubiriflex.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<25077bfe-6c96-d869-b690-b87fb23cda1e@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<ae0b0104-ab37-f587-1740-950c45c4e5b1@techpyre.eu>",
     "threadMessageIds": [
-      "<25077bfe-6c96-d869-b690-b87fb23cda1e@techpyre.eu>"
+      "<25077bfe-6c96-d869-b690-b87fb23cda1e@techpyre.eu>",
+      "<ae0b0104-ab37-f587-1740-950c45c4e5b1@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "00578760985",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Metal",
     "originalLandingUrl": "http://www.metalstampi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<f47c2740-8487-ed94-8ed6-e682b02478bc@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<7d99d6a6-6910-0d16-d83f-0c9e251e340e@techpyre.eu>",
     "threadMessageIds": [
-      "<f47c2740-8487-ed94-8ed6-e682b02478bc@techpyre.eu>"
+      "<f47c2740-8487-ed94-8ed6-e682b02478bc@techpyre.eu>",
+      "<7d99d6a6-6910-0d16-d83f-0c9e251e340e@techpyre.eu>"
     ]
   },
   "audit": {

@@ -14,10 +14,11 @@
     "vatNumber": "03662730260",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=SUPERNASTRI%20srl",
     "originalLandingUrl": "https://www.supernastri.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<04183028-14ab-5930-cf3e-3ef8a30f5df7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<63b5ddfe-ecdd-dc7d-9612-9ccb1ff97e61@techpyre.eu>",
     "threadMessageIds": [
-      "<04183028-14ab-5930-cf3e-3ef8a30f5df7@techpyre.eu>"
+      "<04183028-14ab-5930-cf3e-3ef8a30f5df7@techpyre.eu>",
+      "<63b5ddfe-ecdd-dc7d-9612-9ccb1ff97e61@techpyre.eu>"
     ]
   },
   "audit": {

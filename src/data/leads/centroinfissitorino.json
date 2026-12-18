@@ -14,11 +14,12 @@
     "vatNumber": "12659940014",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Centro%20Infissi",
     "originalLandingUrl": "https://centroinfissitorino.it",
-    "status": "CONTACTED_STEP_1",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<f3aa4f70-b758-4f91-53cc-fc7257d0d747@techpyre.eu>",
     "threadMessageIds": [
       "<f3aa4f70-b758-4f91-53cc-fc7257d0d747@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Thu, 17 Dec 2026 09:28:35 +0100) su info@centroinfissitorino.it."
   },
   "audit": {
     "originalLcpSeconds": 10.1,

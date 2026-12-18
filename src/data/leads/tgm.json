@@ -14,12 +14,13 @@
     "vatNumber": "02447680162",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Tgm%20-%20Tecnomachines",
     "originalLandingUrl": "https://tgm.it",
-    "status": "CONTACTED_STEP_2",
+    "status": "INVALID_TICKET_INBOX",
     "lastSentMessageId": "<5d24deee-aff7-9318-78af-9a800a7b0d54@techpyre.eu>",
     "threadMessageIds": [
       "<0ec56e87-449b-6459-c66b-6bacc7600c04@techpyre.eu>",
       "<5d24deee-aff7-9318-78af-9a800a7b0d54@techpyre.eu>"
-    ]
+    ],
+    "notes": "Auto-triage IMAP bounce (Thu, 17 Dec 2026 09:02:55 +0100) su info@tgm.it."
   },
   "audit": {
     "originalLcpSeconds": 12.8,

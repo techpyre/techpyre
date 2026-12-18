@@ -14,10 +14,11 @@
     "vatNumber": "04184590281",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Novathermo%20srl.",
     "originalLandingUrl": "https://novathermopd.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<172a60b4-23ce-8c2f-f8a6-ab53978ad4f7@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<aff34603-232d-bbd1-6079-9fab34adec8f@techpyre.eu>",
     "threadMessageIds": [
-      "<172a60b4-23ce-8c2f-f8a6-ab53978ad4f7@techpyre.eu>"
+      "<172a60b4-23ce-8c2f-f8a6-ab53978ad4f7@techpyre.eu>",
+      "<aff34603-232d-bbd1-6079-9fab34adec8f@techpyre.eu>"
     ]
   },
   "audit": {

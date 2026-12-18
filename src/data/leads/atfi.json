@@ -14,10 +14,11 @@
     "vatNumber": "00615160371",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=A.T.F.I.%20soc.coop.a.r.l.",
     "originalLandingUrl": "https://www.atfi.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d57de5fb-ca1c-5e0e-c534-cf6506499d56@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<d1292579-6fd2-d305-99c7-e39a0547fa76@techpyre.eu>",
     "threadMessageIds": [
-      "<d57de5fb-ca1c-5e0e-c534-cf6506499d56@techpyre.eu>"
+      "<d57de5fb-ca1c-5e0e-c534-cf6506499d56@techpyre.eu>",
+      "<d1292579-6fd2-d305-99c7-e39a0547fa76@techpyre.eu>"
     ]
   },
   "audit": {

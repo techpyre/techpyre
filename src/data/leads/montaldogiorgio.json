@@ -14,10 +14,11 @@
     "vatNumber": "02215120045",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=MONTALDO%20GIORGIO%20Srl",
     "originalLandingUrl": "http://www.montaldogiorgio.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<97a8ceb8-9225-d24a-4a42-50b90f57a1ce@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<f27374be-c33b-af4e-cf13-692ce8a0a851@techpyre.eu>",
     "threadMessageIds": [
-      "<97a8ceb8-9225-d24a-4a42-50b90f57a1ce@techpyre.eu>"
+      "<97a8ceb8-9225-d24a-4a42-50b90f57a1ce@techpyre.eu>",
+      "<f27374be-c33b-af4e-cf13-692ce8a0a851@techpyre.eu>"
     ]
   },
   "audit": {

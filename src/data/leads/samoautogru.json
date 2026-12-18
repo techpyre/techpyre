@@ -14,10 +14,11 @@
     "vatNumber": "00240890244",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Sa-Mo",
     "originalLandingUrl": "http://www.samoautogru.it",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<d6f72228-40b1-374b-cc35-02c8eaffa2db@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<51abf046-e9fb-2ffb-78d3-af1bdbe86fdd@techpyre.eu>",
     "threadMessageIds": [
-      "<d6f72228-40b1-374b-cc35-02c8eaffa2db@techpyre.eu>"
+      "<d6f72228-40b1-374b-cc35-02c8eaffa2db@techpyre.eu>",
+      "<51abf046-e9fb-2ffb-78d3-af1bdbe86fdd@techpyre.eu>"
     ]
   },
   "audit": {

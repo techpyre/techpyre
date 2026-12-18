@@ -14,10 +14,11 @@
     "vatNumber": "03055270304",
     "adLibraryUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=IT&q=Rotterplast",
     "originalLandingUrl": "https://rotterplast.com",
-    "status": "CONTACTED_STEP_1",
-    "lastSentMessageId": "<06f1089b-a7d8-5245-1eba-a1bba4cfa64b@techpyre.eu>",
+    "status": "CONTACTED_STEP_2",
+    "lastSentMessageId": "<b29dfb70-e218-d3ba-6591-852fde627b64@techpyre.eu>",
     "threadMessageIds": [
-      "<06f1089b-a7d8-5245-1eba-a1bba4cfa64b@techpyre.eu>"
+      "<06f1089b-a7d8-5245-1eba-a1bba4cfa64b@techpyre.eu>",
+      "<b29dfb70-e218-d3ba-6591-852fde627b64@techpyre.eu>"
     ]
   },
   "audit": {
